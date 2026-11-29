@@ -1,6 +1,6 @@
 ---
 title: Project
-description: No Fuss Computings Project User Documentation for Django ITSM
+description: Projects Documentation for Centurion ERP by No Fuss Computing
 date: 2024-06-17
 template: project.html
 about: https://github.com/nofusscomputing/centurion_erp
@@ -9,77 +9,59 @@ about: https://github.com/nofusscomputing/centurion_erp
 Projects enable the grouping and management of tasks within a single location/item.
 
 
-## Fields
+## Features
 
-- Reference Number
+- [Project Tasks](./project_task.md)
 
-    _External Reference Number imported from. **Import user only.**_
 
-- External System
+## Details
 
-    _External System imported from. **Import user only.**_
+The fields that show on this tab are the details of a project. Available fields are:
 
-- Description
+- Status Section
 
-    _Description of the project. [Markdown](../core/markdown.md) is supported._
+    - `State`, _Optional_ - [State](./project_state.md) of the project
 
-- Priority
+    - `Duration`, _Read-Only_ - This field automagically calculates the time spent on the project. This is derived from the time spent on tasks assigned to to the project.
 
-    _Priority of the project_
+    - `Completed`, _Read-Only_ - This field automagically calculates the percentage of the project tasks completed.
 
-- State
+    - `Priority`, _Optional_ - Priority of the project.
 
-    _[State](./project_state.md) of the project_
+    - `estimation`, _Read-Only_ - This field automagically calculates the time etimation for the project. This is derived from the time estimation on tasks assigned to to the project.
 
-- Type
+- Details Section
 
-    _[Project Type](./project_type.md)_
+    - `Project Code`, _Optional_ - Reference code for the project.
 
-- Completed
+    - `Name`, _Required_ - The name for the prorject.
 
-    _This field automagically calculates the percentage of the project tasks completed_
+    - `Type`, _Optional_ - [Project Type](./project_type.md).
 
-- Duration
+    - `Planned Start Date`, _Optional_ - When the project is scheduled to start.
 
-    _This field automagically calculates the time spent on the project. This is derived from the time spent on tasks assigned to to the project._
+    - `Planned Finish Date`, _Optional_ - when the project is scheduled to finish.
 
-- Code
+    - `Real Start Date`, _Optional_ - When the project actually started.
 
-    _Reference code for the project_
+    - `Real Finish Date`, _Optional_ - When the project actually finished.
 
-- Planned Start Date
+- Unnamed Section
 
-    _When the project is scheduled to start_
+    - `Manager User`, _Optional_ - Who is the assigned project manager user.
 
-- Planned Finish Date
+    - `Manager Team`, _Optional_ - which team is aassigned as the project manager.
 
-    _When the project is scheduled to finish_
+- Unnamed Section
 
-- Real Start Date
+    - `Description`, _Optional_ - Description of the project. [Markdown](../core/markdown.md) is supported.
 
-    _When the project actually started_
 
-- Real Finish Date
+## Tasks
 
-    _When the project actually finished_
-
-- Manager User
-
-    _Who is the assigned project manager user_
-
-- Manager Team
-
-    _which team is aassigned as the project manager_
-
-- Team Members
-
-    _Users who are the Project Team Members_
+A Project can have tasks added to it. Be it a [project task](./project_task.md) or any other [ticket](../core/tickets.md) type available. To assign a ticket to a project, when editing the ticket select the desired project.
 
 
 ## Milestones
 
-Projects can have milestones created. These milestones can then be assigned to [project tasks](./project_task.md).
-
-## Tasks
-
-A Project can have tasks added to it. be it a [project task](./project_task.md) or any other ticket type available. To assign a ticket to a project, when editing the ticket select the desired project.
+Projects can have milestones created. These milestones can then be assigned to any [ticket](../core/tickets.md). type
