@@ -268,6 +268,7 @@ class Project(
                             'completed',
                             'priority',
                             'estimation_project',
+                            'estimation_children',
                         ]
                     },
                     {
@@ -443,6 +444,26 @@ class Project(
 
 
         return int(estimation_project)
+
+
+
+    @property
+    def estimation_children(self) -> int:
+
+        children = self.children.all()
+        estimation_children = self.estimation_project
+
+        for child_project in children:
+
+            estimation_children += child_project.estimation_project
+
+
+        if len(children) > 0:
+
+            return int(estimation_children)
+
+
+        return None
 
 
     @property
