@@ -1,5 +1,7 @@
 ## Version v1.38.0
 
+- Projects can now have sub-projects.
+
 
 ## Version v1.37.0
 

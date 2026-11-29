@@ -1,5 +1,6 @@
 from django.conf import settings
 from django.contrib.auth.models import Group
+from django.core.exceptions import ValidationError
 from django.db import models
 
 from access.fields import AutoLastModifiedField
@@ -90,7 +91,17 @@ class Project(
         help_text = 'External system this item derives',
         null = True,
         verbose_name = 'External System',
-    ) 
+    )
+
+    parent = models.ForeignKey(
+        to = 'self',
+        blank = True,
+        help_text = 'Parent project this project belongs to.',
+        null = True,
+        on_delete = models.PROTECT,
+        related_name = 'children',
+        verbose_name = 'Parent Project',
+    )
 
     name = models.CharField(
         blank = False,
@@ -210,6 +221,23 @@ class Project(
     modified = AutoLastModifiedField()
 
 
+
+    def clean_fields(self, exclude=None):
+
+        if self.parent is not None:
+
+            if self.pk == self.parent.pk:
+
+                raise ValidationError(
+                    message = {'parent': 'Can not set self as parent'},
+                    code = 'self_not_parent'
+                )
+
+
+        return super().clean_fields( exclude = exclude )
+
+
+
     page_layout: dict = {
         "dataset": {
             "columns": [
@@ -233,12 +261,14 @@ class Project(
                         "layout": "double",
                         "left": [
                             'state',
-                            'completed',
-                            'priority',
+                            'duration_project',
+                            'duration_children',
                         ],
                         "right": [
+                            'completed',
+                            'priority',
                             'estimation_project',
-                            'duration_project',
+                            'estimation_children',
                         ]
                     },
                     {
@@ -247,6 +277,7 @@ class Project(
                         "left": [
                             'organization',
                             'code',
+                            'parent',
                             'name',
                             'project_type',
                         ],
@@ -255,7 +286,6 @@ class Project(
                             'planned_finish_date',
                             'real_start_date',
                             'real_finish_date',
-                            'duration_project',
                             'created',
                             'modified',
                         ]
@@ -274,6 +304,16 @@ class Project(
                         "fields": [
                             'description'
                         ]
+                    }
+                ]
+            },
+            {
+                "name": "Sub Projects",
+                "slug": "children",
+                "sections": [
+                    {
+                        "layout": "table",
+                        "field": "children",
                     }
                 ]
             },
@@ -362,6 +402,25 @@ class Project(
 
 
     @property
+    def duration_children(self) -> int:
+
+        children = self.children.all()
+        duration_children = self.duration_project
+
+        for child_project in children:
+
+            duration_children += child_project.duration_project
+
+
+        if len(children) > 0:
+
+            return int(duration_children)
+
+
+        return None
+
+
+    @property
     def estimation_project(self) -> int:
 
         estimation_project: int = 0
@@ -385,6 +444,26 @@ class Project(
 
 
         return int(estimation_project)
+
+
+
+    @property
+    def estimation_children(self) -> int:
+
+        children = self.children.all()
+        estimation_children = self.estimation_project
+
+        for child_project in children:
+
+            estimation_children += child_project.estimation_project
+
+
+        if len(children) > 0:
+
+            return int(estimation_children)
+
+
+        return None
 
 
     @property
