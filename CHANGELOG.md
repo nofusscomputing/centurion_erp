@@ -1,3 +1,26 @@
+## 1.38.0 (2026-11-29)
+
+### Features
+
+- Next Release (v1.38.0 expected)
+- **project_management**: Add field estimation children to projects
+- **project_management**: Add field duration children to projects
+- **project_management**: Add `Sub-Projects` tab to project details
+- **project_management**: Add parent field to project details
+- **project_management**: Prevent a project from setting itself as parent
+- **project_management**: Add parent field to project model serializer
+- **project_management**: Add parent field to project model
+
+### Refactoring
+
+- **project_management**: projects parent field to use children as related name
+
+### Tests
+
+- **project_management**: SKIPPED, project functional test case. Ensure child estimation correct.
+- **project_management**: project functional test case. Ensure child duration correct
+- **project_management**: Field test cases for parent field for model projects
+
 ## 1.37.1 (2026-11-28)
 
 ### Fixes
