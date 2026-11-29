@@ -34,6 +34,8 @@ The fields that show on this tab are the details of a project. Available fields 
 
     - `Project Code`, _Optional_ - Reference code for the project.
 
+    - `Parent Project`, _Optional_ - The parent project that this project belongs to.
+
     - `Name`, _Required_ - The name for the prorject.
 
     - `Type`, _Optional_ - [Project Type](./project_type.md).
