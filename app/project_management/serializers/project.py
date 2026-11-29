@@ -72,6 +72,7 @@ class ProjectModelSerializer(
                     'model_name': 'ticketbase'
                 }
             ),
+            'children': f'{item.get_url( many = True)}?parent={item.pk}'
         })
 
 
@@ -91,12 +92,15 @@ class ProjectModelSerializer(
             'external_system',
             'organization',
             'display_name',
+            'parent',
             'name',
             'description',
             'priority',
             'state',
             'estimation_project',
             'duration_project',
+            'duration_children',
+            'estimation_children',
             'completed',
             'project_type',
             'code',
@@ -117,6 +121,8 @@ class ProjectModelSerializer(
             'id',
             'estimation_project',
             'duration_project',
+            'duration_children',
+            'estimation_children',
             'completed',
             'display_name',
             'external_ref',
@@ -152,6 +158,8 @@ class ProjectViewSerializer(ProjectModelSerializer):
     manager_user = UserBaseSerializer( many = False, read_only = True )
 
     organization = TenantBaseSerializer( many = False, read_only = True )
+
+    parent = ProjectBaseSerializer( many = False, read_only = True )
 
     state = ProjectStateBaseSerializer( many = False, read_only = True )
 
