@@ -1,6 +1,6 @@
 ---
 title: Project
-description: No Fuss Computings Project User Documentation for Django ITSM
+description: Projects Documentation for Centurion ERP by No Fuss Computing
 date: 2024-06-17
 template: project.html
 about: https://github.com/nofusscomputing/centurion_erp
@@ -9,77 +9,65 @@ about: https://github.com/nofusscomputing/centurion_erp
 Projects enable the grouping and management of tasks within a single location/item.
 
 
-## Fields
+## Features
 
-- Reference Number
+- [Project Tasks](./project_task.md)
 
-    _External Reference Number imported from. **Import user only.**_
 
-- External System
+## Details
 
-    _External System imported from. **Import user only.**_
+The fields that show on this tab are the details of a project. Available fields are:
 
-- Description
+- Status Section
 
-    _Description of the project. [Markdown](../core/markdown.md) is supported._
+    - `State`, _Optional_ - [State](./project_state.md) of the project
 
-- Priority
+    - `Duration Project`, _Read-Only_ - This field automagically calculates the time spent on the project. This is derived from the time spent on tickets assigned to the project.
 
-    _Priority of the project_
+    - `Duration Children`, _Read-Only_ - This field automagically calculates the time spent on the project and all sub-projects. This is derived from the time spent on tickets assigned to the project and its children.
 
-- State
+    - `Completed`, _Read-Only_ - This field automagically calculates the percentage of the project tasks completed.
 
-    _[State](./project_state.md) of the project_
+    - `Priority`, _Optional_ - Priority of the project.
 
-- Type
+    - `Estimation Project`, _Read-Only_ - This field automagically calculates the time estimation for the project. This is derived from the time estimation on tickets assigned to to the project.
 
-    _[Project Type](./project_type.md)_
+    - `Estimation Children`, _Read-Only_ - This field automagically calculates the time estimation for the project and sub-projects. This is derived from the time estimation on tickets assigned to to the project and sub-projects.
 
-- Completed
+- Details Section
 
-    _This field automagically calculates the percentage of the project tasks completed_
+    - `Project Code`, _Optional_ - Reference code for the project.
 
-- Duration
+    - `Parent Project`, _Optional_ - The parent project that this project belongs to.
 
-    _This field automagically calculates the time spent on the project. This is derived from the time spent on tasks assigned to to the project._
+    - `Name`, _Required_ - The name for the prorject.
 
-- Code
+    - `Type`, _Optional_ - [Project Type](./project_type.md).
 
-    _Reference code for the project_
+    - `Planned Start Date`, _Optional_ - When the project is scheduled to start.
 
-- Planned Start Date
+    - `Planned Finish Date`, _Optional_ - when the project is scheduled to finish.
 
-    _When the project is scheduled to start_
+    - `Real Start Date`, _Optional_ - When the project actually started.
 
-- Planned Finish Date
+    - `Real Finish Date`, _Optional_ - When the project actually finished.
 
-    _When the project is scheduled to finish_
+- Unnamed Section
 
-- Real Start Date
+    - `Manager User`, _Optional_ - Who is the assigned project manager user.
 
-    _When the project actually started_
+    - `Manager Team`, _Optional_ - which team is aassigned as the project manager.
 
-- Real Finish Date
+- Unnamed Section
 
-    _When the project actually finished_
+    - `Description`, _Optional_ - Description of the project. [Markdown](../core/markdown.md) is supported.
 
-- Manager User
 
-    _Who is the assigned project manager user_
+## Tasks
 
-- Manager Team
-
-    _which team is aassigned as the project manager_
-
-- Team Members
-
-    _Users who are the Project Team Members_
+A Project can have tasks added to it. Be it a [project task](./project_task.md) or any other [ticket](../core/tickets.md) type available. To assign a ticket to a project, when editing the ticket select the desired project.
 
 
 ## Milestones
 
-Projects can have milestones created. These milestones can then be assigned to [project tasks](./project_task.md).
-
-## Tasks
-
-A Project can have tasks added to it. be it a [project task](./project_task.md) or any other ticket type available. To assign a ticket to a project, when editing the ticket select the desired project.
+Projects can have milestones created. These milestones can then be assigned to any [ticket](../core/tickets.md). type
