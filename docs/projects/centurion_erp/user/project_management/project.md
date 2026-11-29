@@ -22,13 +22,17 @@ The fields that show on this tab are the details of a project. Available fields 
 
     - `State`, _Optional_ - [State](./project_state.md) of the project
 
-    - `Duration`, _Read-Only_ - This field automagically calculates the time spent on the project. This is derived from the time spent on tasks assigned to to the project.
+    - `Duration Project`, _Read-Only_ - This field automagically calculates the time spent on the project. This is derived from the time spent on tickets assigned to the project.
+
+    - `Duration Children`, _Read-Only_ - This field automagically calculates the time spent on the project and all sub-projects. This is derived from the time spent on tickets assigned to the project and its children.
 
     - `Completed`, _Read-Only_ - This field automagically calculates the percentage of the project tasks completed.
 
     - `Priority`, _Optional_ - Priority of the project.
 
-    - `estimation`, _Read-Only_ - This field automagically calculates the time etimation for the project. This is derived from the time estimation on tasks assigned to to the project.
+    - `Estimation Project`, _Read-Only_ - This field automagically calculates the time estimation for the project. This is derived from the time estimation on tickets assigned to to the project.
+
+    - `Estimation Children`, _Read-Only_ - This field automagically calculates the time estimation for the project and sub-projects. This is derived from the time estimation on tickets assigned to to the project and sub-projects.
 
 - Details Section
 
