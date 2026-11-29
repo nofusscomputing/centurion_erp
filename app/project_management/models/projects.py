@@ -99,7 +99,7 @@ class Project(
         help_text = 'Parent project this project belongs to.',
         null = True,
         on_delete = models.PROTECT,
-        related_name = 'threads',
+        related_name = 'children',
         verbose_name = 'Parent Project',
     )
 
