@@ -261,12 +261,13 @@ class Project(
                         "layout": "double",
                         "left": [
                             'state',
-                            'priority',
+                            'duration_project',
+                            'duration_children',
                         ],
                         "right": [
                             'completed',
+                            'priority',
                             'estimation_project',
-                            'duration_project',
                         ]
                     },
                     {
@@ -397,6 +398,25 @@ class Project(
 
 
         return int(duration_project)
+
+
+    @property
+    def duration_children(self) -> int:
+
+        children = self.children.all()
+        duration_children = self.duration_project
+
+        for child_project in children:
+
+            duration_children += child_project.duration_project
+
+
+        if len(children) > 0:
+
+            return int(duration_children)
+
+
+        return None
 
 
     @property
