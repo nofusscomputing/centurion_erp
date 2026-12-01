@@ -301,7 +301,7 @@ pytest-django==4.11.1
     # via -r tools/requirements_dev.in
 pytest-mock==3.14.0
     # via -r tools/requirements_dev.in
-pytest-simplified==1.0.0rc4
+pytest-simplified==1.0.0rc5
     # via -r tools/requirements_dev.in
 python-dateutil==4.0.0
     # via
