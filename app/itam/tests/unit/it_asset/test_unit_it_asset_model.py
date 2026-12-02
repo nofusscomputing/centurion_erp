@@ -39,7 +39,7 @@ class ITAssetModelTestCases(
             },
             'model_tag': {
                 'type': str,
-                'value': 'device'
+                'value': 'it_asset'
             },
             'url_model_name': {
                 'type': str,
