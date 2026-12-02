@@ -35,7 +35,8 @@ class ViewsetTestCases(
             'filterset_fields': {
                 'value': [
                     'organization',
-                    'publisher'
+                    'publisher',
+                    'operatingsystemversion',
                 ]
             },
             'model': {
