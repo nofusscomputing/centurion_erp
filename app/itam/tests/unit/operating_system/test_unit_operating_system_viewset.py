@@ -30,8 +30,7 @@ class ViewsetTestCases(
                 'type': type(None),
             },
             'documentation': {
-                'type': str,
-                'value': 'itam/operating_system'
+                'type': type(None),
             },
             'filterset_fields': {
                 'value': [
