@@ -101,10 +101,6 @@ drf-spectacular-sidecar==2026.10.1
     # via
     #   -r requirements.txt
     #   drf-spectacular
-greenlet==3.5.6
-    # via
-    #   -r requirements.txt
-    #   sqlalchemy
 idna==3.20
     # via
     #   -r requirements.txt
@@ -210,8 +206,6 @@ social-auth-core==4.9.1
     # via
     #   -r requirements.txt
     #   social-auth-app-django
-sqlalchemy==2.0.31
-    # via -r requirements.txt
 sqlparse==0.6.1
     # via
     #   -r requirements.txt
@@ -221,7 +215,6 @@ typing-extensions==4.16.0
     #   -r requirements.txt
     #   click-repl
     #   referencing
-    #   sqlalchemy
 tzdata==2026.5
     # via -r requirements.txt
 tzlocal==5.4.5
