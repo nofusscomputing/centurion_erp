@@ -51,6 +51,10 @@ class AuthenticatedUserPermissionsReadOnlyModelViewSetPyTest(
     @property
     def parameterized_class_attributes(self):
         return {
+            '_log': {
+                'type': type(None),
+                'value': None
+            },
             '_model_documentation': {
                 'type': type(None),
                 'value': None
