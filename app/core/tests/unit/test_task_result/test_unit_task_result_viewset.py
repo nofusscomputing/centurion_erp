@@ -1,43 +1,143 @@
 import pytest
 
-from django.test import Client, TestCase
-
-from rest_framework.reverse import reverse
-
-from api.tests.unit.viewset.test_unit_authenticated_viewset import AuthUserReadOnlyModelViewSetInheritedCases
+from api.tests.unit.viewset.test_unit_authenticated_viewset import (
+    AuthUserReadOnlyModelViewSetInheritedCases
+)
 
 from core.viewsets.celery_log import ViewSet
 
+from django_celery_results.models import TaskResult
 
 
-@pytest.mark.skip(reason = 'see #895, tests being refactored')
-class TaskResultViewsetList(
+
+@pytest.mark.tickets
+@pytest.mark.model_ticketbase
+class ViewsetTestCases(
     AuthUserReadOnlyModelViewSetInheritedCases,
-    # TestCase,
 ):
 
-    viewset = ViewSet
 
-    route_name = 'v2:_api_v2_celery_log'
-
-
-    @classmethod
-    def setUpTestData(self):
-        """Setup Test
-
-        1. make list request
-        """
-
-        super().setUpTestData()
+    @pytest.fixture( scope = 'function' )
+    def viewset(self):
+        return ViewSet
 
 
-        client = Client()
-        
-        url = reverse(
-            self.route_name + '-list',
-            kwargs = self.kwargs
-        )
+    @property
+    def parameterized_class_attributes(self):
+        return {
+            '_log': {
+                'type': type(None),
+            },
+            '_model_documentation': {
+                'type': type(None),
+            },
+            'back_url': {
+                'type': type(None),
+            },
+            'documentation': {
+                'type': type(None),
+            },
+            'filterset_fields': {
+                'value': [
+                    'periodic_task_name',
+                    'result',
+                    'status',
+                    'task_name',
+                    'worker',
+                ]
+            },
+            'layout': {
+                'value': {
+                    'dataset': {
+                        "columns": [
+                            [
+                                'task_id',
+                                'task_name',
+                                'status',
+                                'date_done',
+                                'date_created',
+                            ]
+                        ]
+                    },
+                    "detail": [
+                        {
+                            "name": "Details",
+                            "slug": "details",
+                            "sections": [
+                                {
+                                    "layout": "double",
+                                    "left": [
+                                        'task_id',
+                                        'periodic_task_name',
+                                        'task_name',
+                                        'status',
+                                    ],
+                                    "right": [
+                                        'worker',
+                                        'task_kwargs',
+                                        'date_created',
+                                        'date_done',
+                                        'result',
+                                    ]
+                                },
+                                {
+                                    "layout": "single",
+                                    "fields": [
+                                        "task_args"
+                                    ]
+                                }
+                            ]
+                        },
+                    ],
+                    'table': [
+                        'id',
+                        'task_id',
+                        'task_name',
+                        'status',
+                        'date_done',
+                        'date_created',
+                    ]
+                }
+            },
+            'model': {
+                'value': TaskResult
+            },
+            'model_documentation': {
+                'type': type(None),
+            },
+            'search_fields': {
+                'value': [
+                    'result',
+                    'task_args',
+                    'task_name',
+                    'worker',
+                ]
+            },
+            'serializer_class': {
+                'type': type(None),
+            },
+            'view_description': {
+                'value': 'Task Logs'
+            },
+            'view_name': {
+                'value': 'Celery Task Results',
+            },
+            'view_serializer_name': {
+                'type': type(None),
+            },
+        }
 
-        client.force_login(self.view_user)
 
-        self.http_options_response_list = client.options(url)
+
+class TaskResultViewsetInheritedCases(
+    ViewsetTestCases,
+):
+    pass
+
+
+@pytest.mark.module_core
+class TaskResultViewsetPyTest(
+    ViewsetTestCases,
+):
+
+    pass

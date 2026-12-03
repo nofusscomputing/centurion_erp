@@ -22,11 +22,11 @@ billiard==4.3.2
     # via
     #   -r requirements.txt
     #   celery
-celery==5.4.0
+celery==5.7.0
     # via
     #   -r requirements.txt
     #   django-celery-results
-certifi==2026.10.23
+certifi==2026.11.20
     # via
     #   -r requirements.txt
     #   requests
@@ -34,7 +34,7 @@ cffi==2.1.1
     # via
     #   -r requirements.txt
     #   cryptography
-charset-normalizer==3.5.2
+charset-normalizer==3.5.3
     # via
     #   -r requirements.txt
     #   requests
@@ -57,7 +57,7 @@ click-repl==0.4.1
     # via
     #   -r requirements.txt
     #   celery
-cryptography==50.0.2
+cryptography==51.0.0
     # via
     #   -r requirements.txt
     #   pyjwt
@@ -78,7 +78,7 @@ django==5.1.15
     #   drf-spectacular
     #   drf-spectacular-sidecar
     #   social-auth-app-django
-django-celery-results==2.5.1
+django-celery-results==2.6.0
     # via -r requirements.txt
 django-cors-headers==4.9.0
     # via -r requirements.txt
@@ -167,7 +167,7 @@ pyjwt[crypto]==2.15.1
     # via
     #   -r requirements.txt
     #   social-auth-core
-python-dateutil==4.0.0
+python-dateutil==2.9.0.post0
     # via
     #   -r requirements.txt
     #   celery
@@ -177,7 +177,7 @@ python3-openid==3.2.0
     #   social-auth-core
 pytz==2026.5
     # via -r requirements.txt
-pyyaml==6.0.3
+pyyaml==6.0.4
     # via
     #   -r requirements.txt
     #   drf-spectacular
@@ -200,6 +200,10 @@ rpds-py==2026.9.1
     #   -r requirements.txt
     #   jsonschema
     #   referencing
+six==1.17.0
+    # via
+    #   -r requirements.txt
+    #   python-dateutil
 social-auth-app-django==5.6.0
     # via -r requirements.txt
 social-auth-core==4.9.1
@@ -219,10 +223,11 @@ typing-extensions==4.16.0
     #   referencing
     #   sqlalchemy
 tzdata==2026.5
+    # via -r requirements.txt
+tzlocal==5.4.5
     # via
     #   -r requirements.txt
     #   celery
-    #   python-dateutil
 uritemplate==4.2.0
     # via
     #   -r requirements.txt
@@ -239,7 +244,7 @@ vine==5.1.0
     #   amqp
     #   celery
     #   kombu
-wcwidth==0.9.4
+wcwidth==0.9.5
     # via
     #   -r requirements.txt
     #   prompt-toolkit
