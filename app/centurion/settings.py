@@ -53,7 +53,7 @@ CELERY_BROKER_URL = 'amqp://admin:admin@127.0.0.1:5672/itsm'
 # }
 
 CELERY_BROKER_POOL_LIMIT = 3 # broker_pool_limit
-CELERY_CACHE_BACKEND = 'django-cache'
+CELERY_CACHE_BACKEND = 'database'
 CELERY_ENABLE_UTC = True
 
 CELERY_RESULT_BACKEND = 'django-db'
