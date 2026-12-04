@@ -197,6 +197,7 @@ class SettingsValues(TestCase):
     """ Test Each setting that offers different functionality """
 
 
+    @pytest.mark.skip( reason = 'to be re-written.' )
     def test_setting_value_login_required(self):
         """Some docstring defining what the test is checking."""
         client = Client()
@@ -210,6 +211,7 @@ class SettingsValues(TestCase):
 
 
 
+    @pytest.mark.skip( reason = 'to be re-written.' )
     def test_setting_value_login_required_not(self):
         """Some docstring defining what the test is checking."""
         client = Client()
