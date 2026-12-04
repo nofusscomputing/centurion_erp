@@ -15,6 +15,8 @@ import logging
 import os
 import sys
 
+from kombu import Queue
+
 from pathlib import Path
 from split_settings.tools import optional, include
 
@@ -42,6 +44,11 @@ DOCS_ROOT = 'https://nofusscomputing.com/projects/centurion_erp/user/'
 CELERY_ACCEPT_CONTENT = ['json']
 CELERY_BROKER_CONNECTION_RETRY_ON_STARTUP = True # broker_connection_retry_on_startup
 CELERY_BROKER_URL = 'amqp://admin:admin@127.0.0.1:5672/itsm'
+# CELERY_BROKER_URL = 'redis://127.0.0.1:6379/0'
+
+CELERY_BROKER_TRANSPORT_OPTIONS = {
+    "polling_interval": 1,
+}
 
 # https://docs.celeryq.dev/en/stable/userguide/configuration.html#broker-use-ssl
 # import ssl
@@ -54,6 +61,9 @@ CELERY_BROKER_URL = 'amqp://admin:admin@127.0.0.1:5672/itsm'
 
 CELERY_BROKER_POOL_LIMIT = 3 # broker_pool_limit
 CELERY_CACHE_BACKEND = 'database'
+
+CELERY_DATABASE_CREATE_TABLES_AT_STARTUP = False
+
 CELERY_ENABLE_UTC = True
 
 CELERY_RESULT_BACKEND = 'django-db'
@@ -61,9 +71,16 @@ CELERY_RESULT_EXTENDED = True
 CELERY_TASK_SERIALIZER = 'json'
 
 CELERY_TIMEZONE = 'UTC'
-CELERY_TASK_DEFAULT_EXCHANGE = 'ITSM' # task_default_exchange
+CELERY_TASK_CREATE_MISSING_QUEUES = True
+CELERY_TASK_DEFAULT_EXCHANGE = 'CENTURION' # task_default_exchange
 CELERY_TASK_DEFAULT_PRIORITY = 10 # 1-10=LOW-HIGH task_default_priority
-# CELERY_TASK_DEFAULT_QUEUE = 'background'
+CELERY_TASK_DEFAULT_QUEUE = 'default'
+CELERY_TASK_DEFAULT_ROUTING_KEY = 'default'
+
+CELERY_TASK_QUEUES = (
+    Queue( name = "default", exchange = 'CENTURION' ),
+)
+
 CELERY_TASK_TIME_LIMIT = 3600 # task_time_limit
 CELERY_TASK_TRACK_STARTED = True # task_track_started
 
