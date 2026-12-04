@@ -4,85 +4,50 @@ from django.conf import settings as django_settings
 from django.shortcuts import reverse
 from django.test import TestCase, Client
 
-from django.conf import settings
+from centurion import settings
+
+from pytest_simplified.suites.attributes import ClassAttributesTestCases
 
 
 
+class SettingsDefaultTestCases(
+    ClassAttributesTestCases
+):
+
+    @pytest.fixture( scope = 'class')
+    def test_class(self):
+        return settings
 
 
-class SettingsDefault(TestCase):
-    """ Test Settings file default values """
+    @property
+    def parameterized_class_attributes(self):
+
+        return {
+            'DEBUG': {
+                'type': bool,
+                'value': False
+            },
+            'LOGIN_REQUIRED': {
+                'type': bool,
+                'value': True
+            },
+            'METRICS_ENABLED': {
+                'type': bool,
+                'value': False
+            },
+            'USE_TZ': {
+                'type': bool,
+                'value': True
+            },
+
+        }
 
 
-    def test_setting_default_debug_off(self):
-        """ Ensure that debug is off within settings by default
-
-            Debug is only required during development with this setting must always remain off within the committed code.
-        """
-
-        assert not settings.DEBUG
-
-
-    def test_setting_default_debug_off_type(self):
-        """ Settings attribute type check
-
-        setting `DEBUG` must be of type bool
-        """
-
-        assert type(settings.DEBUG) is bool
-
-
-
-    def test_setting_default_login_required(self):
-        """ By default login should be required
-        """
-
-        assert settings.LOGIN_REQUIRED
-
-
-    def test_setting_default_login_required_type(self):
-        """ Settings attribute type check
-
-        setting `LOGIN_REQUIRED` must be of type bool
-        """
-
-        assert type(settings.LOGIN_REQUIRED) is bool
-
-
-
-    def test_setting_default_metrics_off(self):
-        """ Ensure that metrics is off within settings by default
-
-            Metrics is only required when user turns it on
-        """
-
-        assert not settings.METRICS_ENABLED
-
-
-    def test_setting_default_metrics_off_type(self):
-        """ Settings attribute type check
-
-        setting `METRICS_ENABLED` must be of type bool
-        """
-
-        assert type(settings.METRICS_ENABLED) is bool
-
-
-
-    def test_setting_default_use_tz(self):
-        """ Ensure that 'USE_TZ = True' is within settings
-        """
-
-        assert settings.USE_TZ
-
-
-    def test_setting_default_use_tz_type(self):
-        """ Settings attribute type check
-
-        setting `USE_TZ` must be of type bool
-        """
-
-        assert type(settings.USE_TZ) is bool
+class SettingsPyTest(
+    SettingsCeleryTestCases,
+    SettingsDefaultTestCases
+):
+    pass
 
 
 
