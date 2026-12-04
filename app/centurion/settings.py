@@ -73,7 +73,7 @@ CELERY_TASK_SERIALIZER = 'json'
 CELERY_TIMEZONE = 'UTC'
 CELERY_TASK_CREATE_MISSING_QUEUES = True
 CELERY_TASK_DEFAULT_EXCHANGE = 'CENTURION' # task_default_exchange
-CELERY_TASK_DEFAULT_PRIORITY = 10 # 1-10=LOW-HIGH task_default_priority
+CELERY_TASK_DEFAULT_PRIORITY = 5 # 1-10=LOW-HIGH task_default_priority
 CELERY_TASK_DEFAULT_QUEUE = 'default'
 CELERY_TASK_DEFAULT_ROUTING_KEY = 'default'
 
@@ -81,6 +81,7 @@ CELERY_TASK_QUEUES = (
     Queue( name = "default", exchange = 'CENTURION' ),
 )
 
+CELERY_TASK_SEND_SENT_EVENT = True
 CELERY_TASK_TIME_LIMIT = 3600 # task_time_limit
 CELERY_TASK_TRACK_STARTED = True # task_track_started
 
@@ -89,7 +90,6 @@ CELERY_WORKER_CONCURRENCY = 2 # worker_concurrency -  Default: Number of CPU cor
 CELERY_WORKER_DEDUPLICATE_SUCCESSFUL_TASKS = True # worker_deduplicate_successful_tasks
 CELERY_WORKER_MAX_TASKS_PER_CHILD = 1 # worker_max_tasks_per_child
 # CELERY_WORKER_MAX_MEMORY_PER_CHILD = 10000 # 10000=10mb worker_max_memory_per_child - Default: No limit. Type: int (kilobytes)
-CELERY_TASK_SEND_SENT_EVENT = True
 CELERY_WORKER_SEND_TASK_EVENTS = True # worker_send_task_events
 
 FEATURE_FLAGGING_ENABLED = True # Turn Feature Flagging on/off
