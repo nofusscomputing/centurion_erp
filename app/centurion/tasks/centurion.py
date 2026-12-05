@@ -13,6 +13,7 @@ class CenturionTask(
         Task: Celery Task
     """
 
+    priority = 5
 
 
     #
