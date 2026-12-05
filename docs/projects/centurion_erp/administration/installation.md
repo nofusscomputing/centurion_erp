@@ -28,7 +28,7 @@ Basic installation steps are as follows:
 
 1. Deploy a UI container for Centurion ERP
 
-1. Deploy a Worker container for Centurion ERP
+1. Deploy a [Worker container](./tasks.md#workers) for Centurion ERP
 
 1. Deploy a reverse proxy _(Nginx / Apache, or any other proxy capable of being a HTTPS reverse proxy)_
 
@@ -72,7 +72,7 @@ Centurion ERP is not a monolithic application. ALL components have been broken i
 
 - API
 
-- Worker
+- [Worker](./tasks.md#workers)
 
 - UI
 

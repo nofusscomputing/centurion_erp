@@ -42,7 +42,6 @@ celery==5.7.0
 # Redis as broker
 #
 # celery[redis]==5.7.0
-# kombu[pgmq]==5.7.0
 
 #
 # PostgreSQL as broker
