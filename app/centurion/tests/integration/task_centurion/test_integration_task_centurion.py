@@ -12,24 +12,24 @@ from centurion import celery_app
 class CenturionTaskTestCases:
 
 
-    @pytest.fixture
-    def celery_worker(self):
+    # @pytest.fixture
+    # def celery_worker(self):
 
-        celery_app.loader.import_default_modules()
+    #     celery_app.loader.import_default_modules()
 
-        with start_worker(
-            app = celery_app,
-            concurrency = 1,
-            pool = "solo",
-            perform_ping_check = False,
-            shutdown_timeout = 30,
-        ) as worker:
+    #     with start_worker(
+    #         app = celery_app,
+    #         concurrency = 1,
+    #         pool = "solo",
+    #         perform_ping_check = False,
+    #         shutdown_timeout = 30,
+    #     ) as worker:
 
-            yield worker
+    #         yield worker
 
 
     @pytest.mark.django_db(transaction=True)
-    def test_send_task(self, celery_worker):
+    def test_send_task(self):
         """ Broker Integration Test
 
         Test to ensure that the broker can:
