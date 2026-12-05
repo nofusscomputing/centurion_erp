@@ -9,6 +9,7 @@ from pytest_simplified.suites.functions import (
     ClassFunctionsTestCases
 )
 
+from centurion import celery_app
 from centurion.tasks import CenturionTask
 
 
@@ -62,6 +63,22 @@ class CenturionTaskTestCases(
     def test_is_celery_task(self, test_class):
 
         assert issubclass(test_class, Task)
+
+
+
+    @pytest.mark.parametrize(
+    "task_name,task",
+    [
+            pytest.param(name, task, id=name)
+            for name, task in celery_app.tasks.items()
+            if not name.startswith("celery.")
+        ]
+    )
+    def test_registered_tasks_inherit_centurion_task(self, task_name, task):
+        """Ensure tasks are CenturionTask
+        The base class for all tasks as part of centurion must be `CenturionTask`
+        """
+        assert isinstance(task, CenturionTask)
 
 
 
