@@ -40,7 +40,7 @@ class CenturionTaskTestCases:
         """
 
         result = celery_app.send_task(
-            name = "centurion.celery.DebugTask",
+            name = "centurion_erp.centurion.celery.DebugTask",
             kwargs = {
                 "test": True,
                 "type": 'integration',
