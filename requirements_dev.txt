@@ -37,12 +37,12 @@ black==26.10.1
     # via -r tools/requirements_dev.in
 build==1.6.1
     # via pip-tools
-celery==5.4.0
+celery==5.7.0
     # via
     #   -r requirements.txt
     #   -r requirements_production.txt
     #   django-celery-results
-certifi==2026.10.23
+certifi==2026.11.20
     # via
     #   -r requirements.txt
     #   -r requirements_production.txt
@@ -52,7 +52,7 @@ cffi==2.1.1
     #   -r requirements.txt
     #   -r requirements_production.txt
     #   cryptography
-charset-normalizer==3.5.2
+charset-normalizer==3.5.3
     # via
     #   -r requirements.txt
     #   -r requirements_production.txt
@@ -94,7 +94,7 @@ coverage[toml]==7.8.0
     # via
     #   -r tools/requirements_dev.in
     #   pytest-cov
-cryptography==50.0.2
+cryptography==51.0.0
     # via
     #   -r requirements.txt
     #   -r requirements_production.txt
@@ -123,7 +123,7 @@ django==5.1.15
     #   drf-spectacular
     #   drf-spectacular-sidecar
     #   social-auth-app-django
-django-celery-results==2.5.1
+django-celery-results==2.6.0
     # via
     #   -r requirements.txt
     #   -r requirements_production.txt
@@ -164,11 +164,6 @@ drf-spectacular-sidecar==2026.10.1
     #   -r requirements.txt
     #   -r requirements_production.txt
     #   drf-spectacular
-greenlet==3.5.6
-    # via
-    #   -r requirements.txt
-    #   -r requirements_production.txt
-    #   sqlalchemy
 idna==3.20
     # via
     #   -r requirements.txt
@@ -233,7 +228,7 @@ oauthlib==4.0.1
     #   -r requirements_production.txt
     #   requests-oauthlib
     #   social-auth-core
-packaging==26.3
+packaging==26.4
     # via
     #   black
     #   build
@@ -245,7 +240,7 @@ pathspec==1.1.1
     # via black
 pip-tools==7.6.2
     # via -r tools/requirements_dev.in
-platformdirs==4.14.7
+platformdirs==4.14.9
     # via
     #   black
     #   pylint
@@ -269,9 +264,9 @@ pycparser==3.12
     #   -r requirements.txt
     #   -r requirements_production.txt
     #   cffi
-pydantic==2.14.3
+pydantic==2.14.4
     # via check-wheel-contents
-pydantic-core==2.50.4
+pydantic-core==2.50.5
     # via pydantic
 pygments==2.20.0
     # via
@@ -303,7 +298,7 @@ pytest-mock==3.14.0
     # via -r tools/requirements_dev.in
 pytest-simplified==1.0.0rc5
     # via -r tools/requirements_dev.in
-python-dateutil==4.0.0
+python-dateutil==2.9.0.post0
     # via
     #   -r requirements.txt
     #   -r requirements_production.txt
@@ -319,7 +314,7 @@ pytz==2026.5
     # via
     #   -r requirements.txt
     #   -r requirements_production.txt
-pyyaml==6.0.3
+pyyaml==6.0.4
     # via
     #   -r requirements.txt
     #   -r requirements_production.txt
@@ -350,6 +345,11 @@ rpds-py==2026.9.1
     #   -r requirements_production.txt
     #   jsonschema
     #   referencing
+six==1.17.0
+    # via
+    #   -r requirements.txt
+    #   -r requirements_production.txt
+    #   python-dateutil
 social-auth-app-django==5.6.0
     # via
     #   -r requirements.txt
@@ -359,10 +359,6 @@ social-auth-core==4.9.1
     #   -r requirements.txt
     #   -r requirements_production.txt
     #   social-auth-app-django
-sqlalchemy==2.0.31
-    # via
-    #   -r requirements.txt
-    #   -r requirements_production.txt
 sqlparse==0.6.1
     # via
     #   -r requirements.txt
@@ -371,7 +367,7 @@ sqlparse==0.6.1
     #   django-debug-toolbar
 termcolor==2.5.0
     # via commitizen
-tomlkit==0.15.2
+tomlkit==0.15.3
     # via
     #   commitizen
     #   pylint
@@ -383,7 +379,6 @@ typing-extensions==4.16.0
     #   pydantic
     #   pydantic-core
     #   referencing
-    #   sqlalchemy
     #   typing-inspection
 typing-inspection==0.4.5
     # via pydantic
@@ -391,8 +386,11 @@ tzdata==2026.5
     # via
     #   -r requirements.txt
     #   -r requirements_production.txt
+tzlocal==5.4.5
+    # via
+    #   -r requirements.txt
+    #   -r requirements_production.txt
     #   celery
-    #   python-dateutil
 uritemplate==4.2.0
     # via
     #   -r requirements.txt
@@ -412,7 +410,7 @@ vine==5.1.0
     #   amqp
     #   celery
     #   kombu
-wcwidth==0.9.4
+wcwidth==0.9.5
     # via
     #   -r requirements.txt
     #   -r requirements_production.txt

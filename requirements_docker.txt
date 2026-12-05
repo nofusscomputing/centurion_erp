@@ -26,12 +26,12 @@ billiard==4.3.2
     #   -r requirements.txt
     #   -r requirements_production.txt
     #   celery
-celery==5.4.0
+celery==5.7.0
     # via
     #   -r requirements.txt
     #   -r requirements_production.txt
     #   django-celery-results
-certifi==2026.10.23
+certifi==2026.11.20
     # via
     #   -r requirements.txt
     #   -r requirements_production.txt
@@ -41,7 +41,7 @@ cffi==2.1.1
     #   -r requirements.txt
     #   -r requirements_production.txt
     #   cryptography
-charset-normalizer==3.5.2
+charset-normalizer==3.5.3
     # via
     #   -r requirements.txt
     #   -r requirements_production.txt
@@ -69,7 +69,7 @@ click-repl==0.4.1
     #   -r requirements.txt
     #   -r requirements_production.txt
     #   celery
-cryptography==50.0.2
+cryptography==51.0.0
     # via
     #   -r requirements.txt
     #   -r requirements_production.txt
@@ -93,7 +93,7 @@ django==5.1.15
     #   drf-spectacular
     #   drf-spectacular-sidecar
     #   social-auth-app-django
-django-celery-results==2.5.1
+django-celery-results==2.6.0
     # via
     #   -r requirements.txt
     #   -r requirements_production.txt
@@ -132,11 +132,6 @@ drf-spectacular-sidecar==2026.10.1
     #   -r requirements.txt
     #   -r requirements_production.txt
     #   drf-spectacular
-greenlet==3.5.6
-    # via
-    #   -r requirements.txt
-    #   -r requirements_production.txt
-    #   sqlalchemy
 idna==3.20
     # via
     #   -r requirements.txt
@@ -215,7 +210,7 @@ pyjwt[crypto]==2.15.1
     #   -r requirements.txt
     #   -r requirements_production.txt
     #   social-auth-core
-python-dateutil==4.0.0
+python-dateutil==2.9.0.post0
     # via
     #   -r requirements.txt
     #   -r requirements_production.txt
@@ -229,7 +224,7 @@ pytz==2026.5
     # via
     #   -r requirements.txt
     #   -r requirements_production.txt
-pyyaml==6.0.3
+pyyaml==6.0.4
     # via
     #   -r requirements.txt
     #   -r requirements_production.txt
@@ -257,6 +252,11 @@ rpds-py==2026.9.1
     #   -r requirements_production.txt
     #   jsonschema
     #   referencing
+six==1.17.0
+    # via
+    #   -r requirements.txt
+    #   -r requirements_production.txt
+    #   python-dateutil
 social-auth-app-django==5.6.0
     # via
     #   -r requirements.txt
@@ -266,10 +266,6 @@ social-auth-core==4.9.1
     #   -r requirements.txt
     #   -r requirements_production.txt
     #   social-auth-app-django
-sqlalchemy==2.0.31
-    # via
-    #   -r requirements.txt
-    #   -r requirements_production.txt
 sqlparse==0.6.1
     # via
     #   -r requirements.txt
@@ -283,13 +279,15 @@ typing-extensions==4.16.0
     #   -r requirements_production.txt
     #   click-repl
     #   referencing
-    #   sqlalchemy
 tzdata==2026.5
     # via
     #   -r requirements.txt
     #   -r requirements_production.txt
+tzlocal==5.4.5
+    # via
+    #   -r requirements.txt
+    #   -r requirements_production.txt
     #   celery
-    #   python-dateutil
 uritemplate==4.2.0
     # via
     #   -r requirements.txt
@@ -309,7 +307,7 @@ vine==5.1.0
     #   amqp
     #   celery
     #   kombu
-wcwidth==0.9.4
+wcwidth==0.9.5
     # via
     #   -r requirements.txt
     #   -r requirements_production.txt
