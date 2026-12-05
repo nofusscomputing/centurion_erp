@@ -55,6 +55,12 @@ class ViewSet(AuthUserReadOnlyModelViewSet):
             "columns": [
                 [
                     'task_id',
+                    # {
+                    #     "field": 'task_name',
+                    #     "type": "link",
+                    #     "key": "_self"
+                    # },
+                    'id',
                     'task_name',
                     'status',
                     'date_done',
@@ -70,6 +76,7 @@ class ViewSet(AuthUserReadOnlyModelViewSet):
                     {
                         "layout": "double",
                         "left": [
+                            'id',
                             'task_id',
                             'periodic_task_name',
                             'task_name',

@@ -52,6 +52,7 @@ class ViewsetTestCases(
                         "columns": [
                             [
                                 'task_id',
+                                'id',
                                 'task_name',
                                 'status',
                                 'date_done',
@@ -67,6 +68,7 @@ class ViewsetTestCases(
                                 {
                                     "layout": "double",
                                     "left": [
+                                        'id',
                                         'task_id',
                                         'periodic_task_name',
                                         'task_name',
