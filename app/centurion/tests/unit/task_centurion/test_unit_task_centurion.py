@@ -33,7 +33,7 @@ class CenturionTaskTestCases(
         return {
             'run': {
                 'function': True,
-                'arg_names': [ 'self', 'kwargs' ],
+                'arg_names': [ 'self', 'args', 'kwargs' ],
             },
             'before_start': {
                 'function': True,
@@ -96,4 +96,9 @@ class CenturionTaskInheritedCases(
 class CenturionTaskPyTest(
     CenturionTaskTestCases
 ):
-    pass
+
+
+    def test_task_exists_debug(self):
+        """ Ensure debug task exists"""
+
+        assert 'centurion.celery.DebugTask' in celery_app.tasks
