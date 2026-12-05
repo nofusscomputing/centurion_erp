@@ -233,3 +233,26 @@ for further information.
 
     ```
 
+- Starting celery worker
+
+    ``` sh
+    cd app;
+
+    PROMETHEUS_MULTIPROC_DIR=prometheus celery -A centurion worker -l INFO
+    ```
+
+- Launch rabbitMQ container for dev / testing
+
+    ``` sh
+
+    docker run --detach \
+        --restart always \
+        --name rabbitmq \
+        --env RABBITMQ_DEFAULT_USER=admin \
+        --env RABBITMQ_DEFAULT_PASS=admin \
+        --env RABBITMQ_DEFAULT_VHOST=itsm \
+        --publish 5672:5672 \
+        --publish 15672:15672 \
+        harbor.earth.nww/docker/rabbitmq:4.0.9-management-alpine
+
+    ```

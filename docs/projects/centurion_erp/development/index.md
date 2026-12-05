@@ -25,6 +25,8 @@ Centurion ERP is a Django Application. We have added a lot of little tid bits th
 
 - [Serializers](./serializers.md)
 
+- [Tasks](./tasks.md)
+
 - [Templates](./templates.md)
 
 - [Testing](./testing.md)

@@ -30,9 +30,32 @@ drf-spectacular[sidecar]==0.29.0
 # ##################################################
 #  Celery
 # ##################################################
-celery==5.4.0
-django-celery-results==2.5.1
-sqlalchemy==2.0.31
+#
+# SoF Celery
+#
+
+# Default broker is RabbitMQ, so no extras required
+celery==5.7.0
+# sqlalchemy==2.0.31    # Celery: Database backend, possibly old requirement.
+
+#
+# Redis as broker
+#
+# celery[redis]==5.7.0
+
+#
+# PostgreSQL as broker
+#
+# celery[sqlalchemy]==5.7.0
+# kombu[pgmq]==5.7.0
+
+#
+# EoF Celery
+#
+
+
+django-celery-results==2.6.0
+
 
 
 # ##################################################

@@ -21,6 +21,8 @@ This documentation is targeted towards those whom administer the applications de
 
 - [Monitoring](./monitoring.md)
 
+- [Tasks](./tasks.md)
+
 
 ## Ansible Automation Platform / AWX
 
