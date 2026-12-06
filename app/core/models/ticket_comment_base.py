@@ -185,7 +185,7 @@ class TicketCommentBase(
 
     is_closed = models.BooleanField(
         blank = False,
-        default = False,
+        default = True,
         help_text = 'Is this comment considered Closed?',
         null = False,
         verbose_name = 'Comment Closed',

@@ -118,5 +118,7 @@ class TicketCommentTask(
 
             self.is_closed = True
 
+            self.date_closed = self.real_finish_date
+
 
         super().clean_fields(exclude = exclude)
