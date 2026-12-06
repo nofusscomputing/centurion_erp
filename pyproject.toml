@@ -166,6 +166,11 @@ omit = [
     "app/core/lib/markdown.py",
 
     #
+    # Not Unit / Function Tested, only Integration
+    #
+    "app/centurion/celery.py",
+
+    #
     # Centurion Feature Flag
     #    - is bypassed during tests.
     #
