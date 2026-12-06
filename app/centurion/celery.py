@@ -20,7 +20,7 @@ os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'centurion.settings')
 # namespace. in addition src dir would also need to be renamed.
 os.chdir(path=f'{os.path.dirname(__file__)}/../')
 
-worker = Celery('app')
+worker = Celery('centurion_erp')
 
 worker.config_from_object(f'django.conf:settings', namespace='CELERY')
 

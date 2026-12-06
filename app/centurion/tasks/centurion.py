@@ -23,7 +23,7 @@ class CenturionTask(
     def run(self,
         *args,
         **kwargs
-    ):
+    ) -> None:
 
         super().run( *args, **kwargs )
 
