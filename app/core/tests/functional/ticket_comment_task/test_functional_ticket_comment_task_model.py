@@ -91,6 +91,7 @@ class TicketCommentTaskModelTestCases(
         comment.
         """
 
+        ticket_comment.is_closed = False
         ticket_comment.save()
 
         ticket.status = model_ticketbase.TicketStatus.NEW
@@ -132,6 +133,7 @@ class TicketCommentTaskModelTestCases(
         comment.
         """
 
+        ticket_comment.is_closed = False
         ticket_comment.save()
 
         ticket.status = model_ticketbase.TicketStatus.NEW
@@ -224,6 +226,7 @@ class TicketCommentTaskModelTestCases(
         to `done`
         """
 
+        ticket_comment.is_closed = False
         ticket_comment.save()
 
         assert ticket_comment.is_closed == False, "is_closed must be false for test to continue."
