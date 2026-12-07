@@ -20,3 +20,9 @@ def model_kwargs(request, kwargs_ticketcommentactionfieldedit):
     request.cls.kwargs_create_item = kwargs_ticketcommentactionfieldedit()
 
     yield kwargs_ticketcommentactionfieldedit
+
+
+@pytest.fixture( scope = 'class')
+def model_serializer(serializer_ticketcommentactionfieldedit):
+
+    yield serializer_ticketcommentactionfieldedit

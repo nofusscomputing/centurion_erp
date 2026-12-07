@@ -20,3 +20,9 @@ def model_kwargs(request, kwargs_ticketcommentsolution):
     request.cls.kwargs_create_item = kwargs_ticketcommentsolution()
 
     yield kwargs_ticketcommentsolution
+
+
+@pytest.fixture( scope = 'class')
+def model_serializer(serializer_ticketcommentsolution):
+
+    yield serializer_ticketcommentsolution

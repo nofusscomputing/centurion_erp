@@ -399,6 +399,10 @@ class ModelSerializer(
         if attrs.get('parent', None):
 
             attrs['parent'].is_closed = bool( attrs.get('close_thread', False) )
+
+            if not bool( attrs.get('close_thread', False) ):
+                attrs['parent'].date_closed = None
+
             attrs['parent'].save()
 
 
