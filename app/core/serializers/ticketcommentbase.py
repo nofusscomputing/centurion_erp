@@ -243,6 +243,18 @@ class ModelSerializer(
                     'source',
                 ]
 
+
+            if(
+                getattr(kwargs['context'].get('view'), 'action', '') in [ 'partial_update', 'update']
+                and not (
+                    self.context['view']._has_import
+                    or self.context['view']._has_triage
+                )
+            ):
+
+                self.fields.fields['private'].write_only = True
+
+
             self.Meta.read_only_fields = read_only_fields
 
 
