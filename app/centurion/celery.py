@@ -4,6 +4,7 @@ import os
 from django.conf import settings
 
 from celery import Celery, signals
+from .tasks import CenturionTask
 
 from pathlib import Path
 
@@ -19,16 +20,19 @@ os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'centurion.settings')
 # namespace. in addition src dir would also need to be renamed.
 os.chdir(path=f'{os.path.dirname(__file__)}/../')
 
-worker = Celery('app')
+worker = Celery('centurion_erp')
 
 worker.config_from_object(f'django.conf:settings', namespace='CELERY')
 
 worker.autodiscover_tasks()
 
 
-@worker.task(bind=True, ignore_result=True)
-def debug_task(self):
-    print(f'Request: {self!r}')
+class DebugTask(CenturionTask):
+
+    def run(self, *args, **kwargs):
+        print(f'Debug: args {args}, kwargs {kwargs}')
+
+worker.register_task(task=DebugTask())
 
 
 

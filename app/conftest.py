@@ -2,6 +2,7 @@ import datetime
 import inspect
 import logging
 import os
+from unittest.mock import Mock
 import pytest
 import random
 import sqlite3
@@ -548,6 +549,9 @@ def fake_view():
 
 
     class MockView:
+
+        def get_log(self, *args, **kwargs):
+            return Mock()
 
         class MockRequest:
 

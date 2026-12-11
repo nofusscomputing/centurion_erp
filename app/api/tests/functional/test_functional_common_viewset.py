@@ -322,7 +322,7 @@ class CommonViewSetTestCases:
         """
 
 
-        if model == model()._base_model:
+        if model == getattr(model(), '_base_model', '-there_-is_no_-such_-value'):
             pytest.xfail( reason = 'model is a base model, Test is N/A.' )
 
 
@@ -342,7 +342,7 @@ class CommonViewSetTestCases:
         """
 
 
-        if model != model()._base_model:
+        if model != getattr(model(), '_base_model', '-there_-is_no_-such_-value'):
             pytest.xfail( reason = 'model is not a base model, Test is N/A.' )
 
 
@@ -377,7 +377,7 @@ class CommonViewSetTestCases:
         """
 
 
-        if model != model()._base_model:
+        if model != getattr(model(), '_base_model', '-there_-is_no_-such_-value'):
             pytest.xfail( reason = 'model is not a base model' )
 
         urls = viewset_mock_request.get_meta_urls()

@@ -364,6 +364,7 @@ test-integration:
 			docker exec -i postgres psql -Uadmin -c "\l" > "${START_PWD}/test/volumes/log/postgres-database.log";
 			docker exec -i postgres psql -Uadmin -d itsm -c "\dt" > "${START_PWD}/test/volumes/log/postgres-tables.log";
 			docker logs rabbitmq > "${START_PWD}/test/volumes/log/docker-log-rabbitmq.log";
+			docker logs worker > "${START_PWD}/test/volumes/log/docker-log-worker.log";
 			export exit_code=10;
 
 		fi;
@@ -389,6 +390,8 @@ test-integration:
 		docker exec -i postgres psql -Uadmin -c "\l" > "${START_PWD}/test/volumes/log/postgres-database.log";
 		docker exec -i postgres psql -Uadmin -d itsm -c "\dt" > "${START_PWD}/test/volumes/log/postgres-tables.log";
 		docker logs rabbitmq > "${START_PWD}/test/volumes/log/docker-log-rabbitmq.log";
+		docker logs worker > "${START_PWD}/test/volumes/log/docker-log-worker.log";
+		docker logs worker > "${START_PWD}/test/volumes/log/docker-log-worker.log";
 		export exit_code=20;
 
 	fi;
@@ -407,6 +410,7 @@ test-integration:
 	docker exec -i postgres psql -Uadmin -c "\l" > "${START_PWD}/test/volumes/log/postgres-database.log";
 	docker exec -i postgres psql -Uadmin -d itsm -c "\dt" > "${START_PWD}/test/volumes/log/postgres-tables.log";
 	docker logs rabbitmq > "${START_PWD}/test/volumes/log/docker-log-rabbitmq.log";
+	docker logs worker > "${START_PWD}/test/volumes/log/docker-log-worker.log";
 	export exit_code=0;
 	cd "${START_PWD}/test";
 	rm -f requirements_dev.txt;

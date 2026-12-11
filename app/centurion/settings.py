@@ -15,6 +15,8 @@ import logging
 import os
 import sys
 
+from kombu import Queue
+
 from pathlib import Path
 from split_settings.tools import optional, include
 
@@ -42,6 +44,11 @@ DOCS_ROOT = 'https://nofusscomputing.com/projects/centurion_erp/user/'
 CELERY_ACCEPT_CONTENT = ['json']
 CELERY_BROKER_CONNECTION_RETRY_ON_STARTUP = True # broker_connection_retry_on_startup
 CELERY_BROKER_URL = 'amqp://admin:admin@127.0.0.1:5672/itsm'
+# CELERY_BROKER_URL = 'redis://127.0.0.1:6379/0'
+
+CELERY_BROKER_TRANSPORT_OPTIONS = {
+    "polling_interval": 1,
+}
 
 # https://docs.celeryq.dev/en/stable/userguide/configuration.html#broker-use-ssl
 # import ssl
@@ -53,7 +60,10 @@ CELERY_BROKER_URL = 'amqp://admin:admin@127.0.0.1:5672/itsm'
 # }
 
 CELERY_BROKER_POOL_LIMIT = 3 # broker_pool_limit
-CELERY_CACHE_BACKEND = 'django-cache'
+CELERY_CACHE_BACKEND = 'database'
+
+CELERY_DATABASE_CREATE_TABLES_AT_STARTUP = False
+
 CELERY_ENABLE_UTC = True
 
 CELERY_RESULT_BACKEND = 'django-db'
@@ -61,9 +71,17 @@ CELERY_RESULT_EXTENDED = True
 CELERY_TASK_SERIALIZER = 'json'
 
 CELERY_TIMEZONE = 'UTC'
-CELERY_TASK_DEFAULT_EXCHANGE = 'ITSM' # task_default_exchange
-CELERY_TASK_DEFAULT_PRIORITY = 10 # 1-10=LOW-HIGH task_default_priority
-# CELERY_TASK_DEFAULT_QUEUE = 'background'
+CELERY_TASK_CREATE_MISSING_QUEUES = True
+CELERY_TASK_DEFAULT_EXCHANGE = 'CENTURION' # task_default_exchange
+CELERY_TASK_DEFAULT_PRIORITY = 5 # 1-10=LOW-HIGH task_default_priority
+CELERY_TASK_DEFAULT_QUEUE = 'default'
+CELERY_TASK_DEFAULT_ROUTING_KEY = 'default'
+
+CELERY_TASK_QUEUES = (
+    Queue( name = "default", exchange = 'CENTURION' ),
+)
+
+CELERY_TASK_SEND_SENT_EVENT = True
 CELERY_TASK_TIME_LIMIT = 3600 # task_time_limit
 CELERY_TASK_TRACK_STARTED = True # task_track_started
 
@@ -72,7 +90,6 @@ CELERY_WORKER_CONCURRENCY = 2 # worker_concurrency -  Default: Number of CPU cor
 CELERY_WORKER_DEDUPLICATE_SUCCESSFUL_TASKS = True # worker_deduplicate_successful_tasks
 CELERY_WORKER_MAX_TASKS_PER_CHILD = 1 # worker_max_tasks_per_child
 # CELERY_WORKER_MAX_MEMORY_PER_CHILD = 10000 # 10000=10mb worker_max_memory_per_child - Default: No limit. Type: int (kilobytes)
-CELERY_TASK_SEND_SENT_EVENT = True
 CELERY_WORKER_SEND_TASK_EVENTS = True # worker_send_task_events
 
 FEATURE_FLAGGING_ENABLED = True # Turn Feature Flagging on/off
@@ -223,9 +240,24 @@ RUNNING_TESTS = 'test' in str(sys.argv)
 # django setting.
 CACHES = {
     'default': {
-        'BACKEND': 'django.core.cache.backends.db.DatabaseCache',
-        'LOCATION': 'my_cache_table',
-    }
+        "BACKEND": "django.core.cache.backends.db.DatabaseCache",
+        "LOCATION": "django_cache",
+        "TIMEOUT": 300,
+        "OPTIONS": {
+            "MAX_ENTRIES": 10000,
+            "CULL_FREQUENCY": 3,
+        },
+    },
+
+    "database": {
+        "BACKEND": "django.core.cache.backends.db.DatabaseCache",
+        "LOCATION": "django_cache",
+        "TIMEOUT": 300,
+        "OPTIONS": {
+            "MAX_ENTRIES": 10000,
+            "CULL_FREQUENCY": 3,
+        },
+    },
 }
 
 #
@@ -329,7 +361,6 @@ TEMPLATES = [
                 'django.contrib.messages.context_processors.messages',
                 'social_django.context_processors.backends',
                 'social_django.context_processors.login_redirect',
-                'centurion.context_processors.base.common',
             ],
         },
     },

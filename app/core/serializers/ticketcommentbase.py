@@ -106,6 +106,12 @@ class ModelSerializer(
 
     body = centurion_field.MarkdownField( required = True )
 
+    close_thread = serializers.BooleanField(
+        default = False,
+        help_text = 'Close this thread on submitting reply',
+        label = 'Close Thread',
+    )
+
 
     class Meta:
 
@@ -120,6 +126,7 @@ class ModelSerializer(
             'external_system',
             'category',
             'body',
+            'close_thread',
             'private',
             'duration',
             'estimation',
@@ -236,6 +243,18 @@ class ModelSerializer(
                     'source',
                 ]
 
+
+            if(
+                getattr(kwargs['context'].get('view'), 'action', '') in [ 'partial_update', 'update']
+                and not (
+                    self.context['view']._has_import
+                    or self.context['view']._has_triage
+                )
+            ):
+
+                self.fields.fields['private'].write_only = True
+
+
             self.Meta.read_only_fields = read_only_fields
 
 
@@ -335,7 +354,7 @@ class ModelSerializer(
 
                 attrs['parent_id'] = int(self.context['view'].kwargs['parent_id'])
 
-                comment = self.Meta.model.objects.filter( id = attrs['parent_id'] )
+                attrs['parent'] = self.Meta.model()._base_model.objects.get( id = attrs['parent_id'] )
 
 
         else:
@@ -386,6 +405,22 @@ class ModelSerializer(
         elif self.context['view'].action in [ 'partial_update', 'update' ]:
 
             attrs = self.validate_update_comment( attrs )
+
+
+
+        if attrs.get('parent', None):
+
+            attrs['parent'].is_closed = bool( attrs.get('close_thread', False) )
+
+            if not bool( attrs.get('close_thread', False) ):
+                attrs['parent'].date_closed = None
+
+            attrs['parent'].save()
+
+
+        if attrs.get('close_thread', None) != None:
+
+            del attrs['close_thread']
 
 
         attrs = super().validate( attrs = attrs )

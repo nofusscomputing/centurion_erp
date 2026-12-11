@@ -397,6 +397,12 @@ from .model_softwareversion import (
     serializer_softwareversion,
 )
 
+from .model_taskresult import (
+    kwargs_taskresult,
+    model_taskresult,
+    serializer_taskresult,
+)
+
 from .model_ticketbase import (
     kwargs_ticketbase,
     model_ticketbase,

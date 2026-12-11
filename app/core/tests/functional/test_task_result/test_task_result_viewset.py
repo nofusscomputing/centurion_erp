@@ -1,551 +1,150 @@
-import django
 import pytest
+import random
 
-from django.contrib.auth.models import Permission
-from django.contrib.contenttypes.models import ContentType
-from django.shortcuts import reverse
-from django.test import Client, TestCase
-from django import urls
+from rest_framework.permissions import OperandHolder
+from rest_framework.reverse import reverse
+from rest_framework.test import APIClient
 
-from django_celery_results.models import TaskResult
-
-from access.models.tenant import Tenant as Organization
-from access.models.team import Team
-from access.models.team_user import TeamUsers
-
-from api.tests.abstract.api_permissions_viewset import (
-    APIPermissionAdd,
-    APIPermissionChange,
-    APIPermissionDelete,
-    APIPermissionView
+from api.tests.functional.test_functional_common_viewset import (
+    CommonReadOnlyModelViewSetInheritedCases,
 )
-
-from settings.models.user_settings import UserSettings
-
-User = django.contrib.auth.get_user_model()
+from core.viewsets.celery_log import ViewSet
 
 
 
-class TaskResultPermissionsAPI(
-    TestCase,
-    APIPermissionAdd,
-    APIPermissionChange,
-    APIPermissionDelete,
-    APIPermissionView
+@pytest.mark.model_taskresult
+class ViewsetTestCases(
+    CommonReadOnlyModelViewSetInheritedCases,
 ):
-    """These tests are custom tests of test of the same name.
-    
-    This model is View Only for any authenticated user.
-    """
-
-    model = TaskResult
-
-    app_namespace = 'v2'
-    
-    url_name = '_api_v2_celery_log'
-
-    change_data = {'device_model_is_global': True}
-
-    delete_data = {}
-
-    @classmethod
-    def setUpTestData(self):
-        """Setup Test
-
-        1. Create an organization for user and item
-        . create an organization that is different to item
-        2. Create a team
-        3. create teams with each permission: view, add, change, delete
-        4. create a user per team
-        """
-
-        organization = Organization.objects.create(name='test_org')
-
-        self.organization = organization
-
-        different_organization = Organization.objects.create(name='test_different_organization')
-
-        self.different_organization = different_organization
 
 
-        view_permissions = Permission.objects.get(
-                codename = 'view_' + self.model._meta.model_name,
-                content_type = ContentType.objects.get(
-                    app_label = self.model._meta.app_label,
-                    model = self.model._meta.model_name,
-                )
+    @pytest.fixture( scope = 'function' )
+    def viewset(self):
+        return ViewSet
+
+
+
+    @pytest.fixture( scope = 'function' )
+    def viewset_mock_request(self, django_db_blocker, viewset,
+        clean_model_from_db, api_request_permissions,
+        model_user, kwargs_user, organization_one, organization_two,
+        model_instance, model_kwargs, model, model_ticketcommentbase,
+        settings
+    ):
+
+        with django_db_blocker.unblock():
+
+            user = api_request_permissions['user']['view']
+
+            kwargs = kwargs_user()
+            kwargs['username'] = 'username.two' + str(
+                random.randint(1,99) + random.randint(1,99) + random.randint(1,99) )
+            user2 = model_user.objects.create( **kwargs )
+
+            self.user = user
+
+            kwargs = model_kwargs()
+            if 'organization' in kwargs:
+                kwargs['organization'] = organization_one
+            if 'user' in kwargs and not issubclass(model, model_ticketcommentbase):
+                kwargs['user'] = user2
+            user_tenancy_item = model_instance( kwargs_create = kwargs )
+
+            kwargs = model_kwargs()
+            if 'organization' in kwargs:
+                kwargs['organization'] = organization_two
+            if 'user' in kwargs and not issubclass(model, model_ticketcommentbase):
+                kwargs['user'] = user
+            other_tenancy_item = model_instance( kwargs_create = kwargs )
+
+
+        settings.SITE_URL = 'http://testserver'
+
+        client = APIClient()
+        client.force_authenticate(user=user)
+
+        url = reverse(
+                viewname = 'v2:_api_v2_celery_log-list',
+                request = None,
+                kwargs = {}
             )
 
-        view_team = Team.objects.create(
-            team_name = 'view_team',
-            organization = organization,
-        )
 
-        view_team.permissions.set([view_permissions])
-
-
-
-        add_permissions = Permission.objects.get(
-                codename = 'add_' + self.model._meta.model_name,
-                content_type = ContentType.objects.get(
-                    app_label = self.model._meta.app_label,
-                    model = self.model._meta.model_name,
-                )
-            )
-
-        add_team = Team.objects.create(
-            team_name = 'add_team',
-            organization = organization,
-        )
-
-        add_team.permissions.set([add_permissions])
-
-
-
-        change_permissions = Permission.objects.get(
-                codename = 'change_' + self.model._meta.model_name,
-                content_type = ContentType.objects.get(
-                    app_label = self.model._meta.app_label,
-                    model = self.model._meta.model_name,
-                )
-            )
-
-        change_team = Team.objects.create(
-            team_name = 'change_team',
-            organization = organization,
-        )
-
-        change_team.permissions.set([change_permissions])
-
-
-
-        delete_permissions = Permission.objects.get(
-                codename = 'delete_' + self.model._meta.model_name,
-                content_type = ContentType.objects.get(
-                    app_label = self.model._meta.app_label,
-                    model = self.model._meta.model_name,
-                )
-            )
-
-        delete_team = Team.objects.create(
-            team_name = 'delete_team',
-            organization = organization,
-        )
-
-        delete_team.permissions.set([delete_permissions])
-
-
-        self.no_permissions_user = User.objects.create_user(username="test_no_permissions", password="password")
-
-
-        self.view_user = User.objects.create_user(username="test_user_view", password="password")
-        teamuser = TeamUsers.objects.create(
-            team = view_team,
-            user = self.view_user
-        )
-
-        # self.item = self.model.objects.get( id = 1 )
-
-        # self.item.default_organization = self.organization
-
-        # self.item.save()
-
-
-        self.item = self.model.objects.create(
-            task_id = 'd15233ee-a14d-4135-afe5-e406b1b61330',
-            task_name = 'itam.tasks.process_inventory',
-            task_args = '{"random": "value"}',
-            task_kwargs = 'sdas',
-            status = "SUCCESS",
-            worker = "debug-itsm@laptop2",
-            content_type = "application/json",
-            content_encoding = "utf-8",
-            result = "finished...",
-            traceback = "a trace",
-            meta = 'meta',
-            periodic_task_name = 'a name',
-        )
-
-
-        self.url_view_kwargs = {'pk': self.item.id}
-
-        self.add_data = {
-            'name': 'team-post',
-            'organization': self.organization.id,
-        }
-
-
-        self.add_user = User.objects.create_user(username="test_user_add", password="password")
-        teamuser = TeamUsers.objects.create(
-            team = add_team,
-            user = self.add_user
-        )
-
-        self.change_user = User.objects.create_user(username="test_user_change", password="password")
-        teamuser = TeamUsers.objects.create(
-            team = change_team,
-            user = self.change_user
-        )
-
-        self.delete_user = User.objects.create_user(username="test_user_delete", password="password")
-        teamuser = TeamUsers.objects.create(
-            team = delete_team,
-            user = self.delete_user
-        )
-
-
-        self.different_organization_user = User.objects.create_user(username="test_different_organization_user", password="password")
-
-
-        different_organization_team = Team.objects.create(
-            team_name = 'different_organization_team',
-            organization = different_organization,
-        )
-
-        different_organization_team.permissions.set([
-            view_permissions,
-            add_permissions,
-            change_permissions,
-            delete_permissions,
-        ])
-
-        TeamUsers.objects.create(
-            team = different_organization_team,
-            user = self.different_organization_user
-        )
-
-
-    def test_returned_data_from_user_and_global_organizations_only(self):
-        """Check items returned
-
-        This test case is a over-ride of a test case with the same name.
-        This model is not a tenancy model making this test not-applicable.
-
-        Items returned from the query Must be from the users organization and
-        global ONLY!
-        """
-        pass
-
-
-    def test_add_no_permission_denied(self):
-        """ Check correct permission for add
-
-        Attempt to add as user with no permissions
-        """
-
-        client = Client()
-        if self.url_kwargs:
-
-            url = reverse(self.app_namespace + ':' + self.url_name + '-list', kwargs = self.url_kwargs)
-
-        else:
-
-            url = reverse(self.app_namespace + ':' + self.url_name + '-list')
-
-
-        client.force_login(self.no_permissions_user)
-        response = client.post(url, data=self.add_data)
-
-        assert response.status_code == 405
-
-
-    # @pytest.mark.skip(reason="ToDO: figure out why fails")
-    def test_add_different_organization_denied(self):
-        """ Check correct permission for add
-
-        attempt to add as user from different organization
-        """
-
-        client = Client()
-        if self.url_kwargs:
-
-            url = reverse(self.app_namespace + ':' + self.url_name + '-list', kwargs = self.url_kwargs)
-
-        else:
-
-            url = reverse(self.app_namespace + ':' + self.url_name + '-list')
-
-
-        client.force_login(self.different_organization_user)
-        response = client.post(url, data=self.add_data)
-
-        assert response.status_code == 405
-
-
-    def test_add_permission_view_denied(self):
-        """ Check correct permission for add
-
-        Attempt to add a user with view permission
-        """
-
-        client = Client()
-        if self.url_kwargs:
-
-            url = reverse(self.app_namespace + ':' + self.url_name + '-list', kwargs = self.url_kwargs)
-
-        else:
-
-            url = reverse(self.app_namespace + ':' + self.url_name + '-list')
-
-
-        client.force_login(self.view_user)
-        response = client.post(url, data=self.add_data)
-
-        assert response.status_code == 405
-
-
-
-
-    def test_add_has_permission(self):
-        """ Check correct permission for add 
-
-        Attempt to add as user with permission
-        """
-
-        client = Client()
-        if self.url_kwargs:
-
-            url = reverse(self.app_namespace + ':' + self.url_name + '-list', kwargs = self.url_kwargs)
-
-        else:
-
-            url = reverse(self.app_namespace + ':' + self.url_name + '-list')
-
-
-        client.force_login(self.add_user)
-        response = client.post(url, data=self.add_data)
-
-        assert response.status_code == 405
-
-
-
-
-
-
-    def test_change_no_permission_denied(self):
-        """ Ensure permission view cant make change
-
-        Attempt to make change as user without permissions
-        """
-
-        client = Client()
-        url = reverse(self.app_namespace + ':' + self.url_name + '-detail', kwargs=self.url_view_kwargs)
-
-
-        client.force_login(self.no_permissions_user)
-        response = client.patch(url, data=self.change_data, content_type='application/json')
-
-        assert response.status_code == 405
-
-
-    def test_change_different_organization_denied(self):
-        """ Ensure permission view cant make change
-
-        Attempt to make change as user from different organization
-        """
-
-        client = Client()
-        url = reverse(self.app_namespace + ':' + self.url_name + '-detail', kwargs=self.url_view_kwargs)
-
-
-        client.force_login(self.different_organization_user)
-        response = client.patch(url, data=self.change_data, content_type='application/json')
-
-        assert response.status_code == 405
-
-
-    def test_change_permission_view_denied(self):
-        """ Ensure permission view cant make change
-
-        Attempt to make change as user with view permission
-        """
-
-        client = Client()
-        url = reverse(self.app_namespace + ':' + self.url_name + '-detail', kwargs=self.url_view_kwargs)
-
-
-        client.force_login(self.view_user)
-        response = client.patch(url, data=self.change_data, content_type='application/json')
-
-        assert response.status_code == 405
-
-
-    def test_change_permission_add_denied(self):
-        """ Ensure permission view cant make change
-
-        Attempt to make change as user with add permission
-        """
-
-        client = Client()
-        url = reverse(self.app_namespace + ':' + self.url_name + '-detail', kwargs=self.url_view_kwargs)
-
-
-        client.force_login(self.add_user)
-        response = client.patch(url, data=self.change_data, content_type='application/json')
-
-        assert response.status_code == 405
-
-
-
-    def test_change_has_permission(self):
-        """ Check correct permission for change
-
-        Make change with user who has change permission
-        """
-
-        client = Client()
-        url = reverse(self.app_namespace + ':' + self.url_name + '-detail', kwargs=self.url_view_kwargs)
-
-
-        client.force_login(self.change_user)
-        response = client.patch(url, data=self.change_data, content_type='application/json')
-
-        assert response.status_code == 405
-
-
-
-
-    def test_delete_no_permission_denied(self):
-        """ Check correct permission for delete
-
-        Attempt to delete as user with no permissons
-        """
-
-        client = Client()
-        url = reverse(self.app_namespace + ':' + self.url_name + '-detail', kwargs=self.url_view_kwargs)
-
-
-        client.force_login(self.no_permissions_user)
-        response = client.delete(url, data=self.delete_data)
-
-        assert response.status_code == 405
-
-
-    def test_delete_different_organization_denied(self):
-        """ Check correct permission for delete
-
-        Attempt to delete as user from different organization
-        """
-
-        client = Client()
-        url = reverse(self.app_namespace + ':' + self.url_name + '-detail', kwargs=self.url_view_kwargs)
-
-
-        client.force_login(self.different_organization_user)
-        response = client.delete(url, data=self.delete_data)
-
-        assert response.status_code == 405
-
-
-
-
-    def test_delete_permission_view_denied(self):
-        """ Check correct permission for delete
-
-        Attempt to delete as user with veiw permission only
-        """
-
-        client = Client()
-        url = reverse(self.app_namespace + ':' + self.url_name + '-detail', kwargs=self.url_view_kwargs)
-
-
-        client.force_login(self.view_user)
-        response = client.delete(url, data=self.delete_data)
-
-        assert response.status_code == 405
-
-
-    def test_delete_permission_add_denied(self):
-        """ Check correct permission for delete
-
-        Attempt to delete as user with add permission only
-        """
-
-        client = Client()
-        url = reverse(self.app_namespace + ':' + self.url_name + '-detail', kwargs=self.url_view_kwargs)
-
-
-        client.force_login(self.add_user)
-        response = client.delete(url, data=self.delete_data)
-
-        assert response.status_code == 405
-
-
-    def test_delete_permission_change_denied(self):
-        """ Check correct permission for delete
-
-        Attempt to delete as user with change permission only
-        """
-
-        client = Client()
-        url = reverse(self.app_namespace + ':' + self.url_name + '-detail', kwargs=self.url_view_kwargs)
-
-
-        client.force_login(self.change_user)
-        response = client.delete(url, data=self.delete_data)
-
-        assert response.status_code == 405
-
-
-
-
-
-
-
-    def test_delete_has_permission(self):
-        """ Check correct permission for delete
-
-        Delete item as user with delete permission
-        """
-
-        client = Client()
-        url = reverse(self.app_namespace + ':' + self.url_name + '-detail', kwargs=self.url_view_kwargs)
-
-
-        client.force_login(self.delete_user)
-        response = client.delete(url, data=self.delete_data)
-
-        assert response.status_code == 405
-
-
-    def test_view_no_permission_denied(self):
-        """ Check correct permission for view
-
-        Attempt to view with user missing permission
-        """
-
-        client = Client()
-        url = reverse(self.app_namespace + ':' + self.url_name + '-detail', kwargs=self.url_view_kwargs)
-
-
-        client.force_login(self.no_permissions_user)
         response = client.get(url)
 
-        assert response.status_code == 200
+        view_set = response.renderer_context['view']
 
 
-    def test_view_different_organizaiton_denied(self):
-        """ Check correct permission for view
+        yield view_set
 
-        Attempt to view with user from different organization
-        """
+        del view_set.request
+        del view_set
+        del self.user
 
-        client = Client()
-        url = reverse(self.app_namespace + ':' + self.url_name + '-detail', kwargs=self.url_view_kwargs)
-
-
-        client.force_login(self.different_organization_user)
-        response = client.get(url)
-
-        assert response.status_code == 200
+        clean_model_from_db(model)
+        clean_model_from_db(model_user)
 
 
-    def test_returned_results_only_user_orgs(self):
-        """Test not required
 
-        this test is not required as a task result
-        is not a tenancy object that a user has any CRUD
-        op to.
-        """
+    @pytest.mark.xfail( reason = 'Model is not a tenancy model.' )
+    def test_function_get_queryset_filtered_results_action_list_user_tenancies_only(self,
+        viewset_mock_request, organization_one, organization_two, model,
+        api_request_permissions,
+    ):
 
-        pass
+        viewset = viewset_mock_request
+
+        viewset.action = 'list'
+
+        viewset.allowed_methods = [ 'GET' ]
+
+        # if not viewset.model:
+        #     pytest.xfail( reason = 'no model exists, assuming viewset is a base/mixin viewset.' )
+
+        only_user_results_returned = True
+
+        for permission_class in viewset.permission_classes:
+
+            if isinstance(permission_class, OperandHolder):
+                permission_class = permission_class.op1_class
+
+
+            permission_class().has_permission(request = viewset.request, view = viewset)
+
+        queryset = viewset.get_queryset()
+
+        assert len(model.objects.all()) >= 2, 'multiple objects must exist for test to work'
+        assert len( queryset ) > 0, 'Empty queryset returned. Test not possible'
+        if model._meta.model_name != 'tenant':
+            assert len(model.objects.filter( organization = organization_one)) > 0, \
+                'objects in user org required for test to work.'
+            assert len(model.objects.filter( organization = organization_two)) > 0, \
+                'objects in different org required for test to work.'
+
+
+        for result in queryset:
+
+
+            if result.get_tenant() not in [
+                api_request_permissions['tenancy']['global'],    # Global tenancy
+                organization_one
+            ]:
+                only_user_results_returned = False
+
+        assert only_user_results_returned
+
+
+
+class TaskResultViewsetInheritedCases(
+    ViewsetTestCases,
+):
+    pass
+
+
+
+@pytest.mark.module_core
+class TaskResultViewsetPyTest(
+    ViewsetTestCases,
+):
+
+    pass
