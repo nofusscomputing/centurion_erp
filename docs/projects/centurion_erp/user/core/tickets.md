@@ -11,7 +11,6 @@ A ticket within Centurion ERP is an item of work. Its intent is to capture all o
 
 ## Features
 
-- Commenting
 
 - Change Tracking
 
@@ -21,9 +20,17 @@ A ticket within Centurion ERP is an item of work. Its intent is to capture all o
 
 - Parent / Child Tickets
 
-- Project
+- Project linking
 
 - Slash commands
+
+- Ticket Comments
+
+    Features for ticket comments are as follows:
+
+    - Private comments
+
+    - threaded comments.
 
 - Ticket Dependencies
 
@@ -163,6 +170,10 @@ When all of the incomplete criteria is complete, you can set the ticket to `Solv
 
 Ticket comments support [markdown](./markdown.md) as well as slash commands. Comments are broken down into different types, they are:
 
+- Action
+
+    It is not possible to create this type of comment. These comments will show on a ticket when an action against the ticket occurs, i.e. changing a field. An action comment can be considered a comment that notates what occured to a ticket and by whom as part of its history.
+
 - Standard
 
     A typical comment that has the ability to track time spent, have a category assigned as well as a source for the comment.
@@ -186,6 +197,11 @@ Ticket comments support [markdown](./markdown.md) as well as slash commands. Com
     - Populating the "real finished date" will set the comment status to "done."
 
     - Marking a task as "Done" will set the comment as "closed." This is unless the task has threads that are still "open."
+
+
+### Private ticket comments
+
+Private ticket comments can be created. Once a comment is set as private, only the person whom created it and a user with the triage permission for the ticket can view the comment.
 
 
 ## Ticket Change Tracking

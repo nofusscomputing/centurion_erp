@@ -155,7 +155,7 @@ class TicketCommentBaseModelTestCases(
             },
             "is_closed": {
                 'blank': False,
-                'default': False,
+                'default': True,
                 'field_type': models.fields.BooleanField,
                 'null': False,
                 'unique': False,

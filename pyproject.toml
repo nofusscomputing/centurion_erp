@@ -166,6 +166,11 @@ omit = [
     "app/core/lib/markdown.py",
 
     #
+    # Not Unit / Function Tested, only Integration
+    #
+    "app/centurion/celery.py",
+
+    #
     # Centurion Feature Flag
     #    - is bypassed during tests.
     #
@@ -1499,9 +1504,12 @@ markers = [
     "module_core: Selects all tests from module core.",
     "module_devops: Selects all tests from module devops.",
     "module_human_resources: Selects all tests from module human resources.",
+    "model_incidentticket: Selects all tests for ticket submodel incident",
     "module_itam: Selects all tests from module ITAM.",
+    "model_itassetrelationships: Selects all tests for model itassetrelationships",
     "module_itim: Selects all tests from module ITIM.",
     "module_itops: Selects all tests from module IT OPS.",
+    "model_problemticket: Selects all tests for ticket submodel problem",
     "module_project_management: Selects all tests from module Project Management.",
     "module_settings: Selects all tests from module settings.",
     "note_models: Selects all centurion model note models",
@@ -1514,12 +1522,13 @@ markers = [
     "permissions_user: selects all permission tests related to logged in user.",
     "regression: selects all tests for regression.",
     "serializer: Selects all serializer tests",
-    "tenancy_models: Selects Tenancy models.",
-    "tickets: Selects all tests for tickets",
     "signal_action_comment: Selects all tests for signal action_comment.",
     "slash_command: Selects all test for Ticket/Ticket Comment slash commands.",
     "slash_command_dependency: Selects all tests for slash command ticket dependencies.",
     "slash_command_linked_model: Selects all test for Ticket/Ticket Comment slash command /link.",
+    "tenancy_models: Selects Tenancy models.",
+    "tickets: Selects all tests for tickets",
+    "task: Select all task related tests.",
     "unit: Selects all Unit Tests.",
     "viewset: Selects all ViewSet Tests.",
 ]

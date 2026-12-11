@@ -185,7 +185,7 @@ class TicketCommentBase(
 
     is_closed = models.BooleanField(
         blank = False,
-        default = False,
+        default = True,
         help_text = 'Is this comment considered Closed?',
         null = False,
         verbose_name = 'Comment Closed',
@@ -213,11 +213,6 @@ class TicketCommentBase(
 
         if not self.is_template:
 
-            if(
-                self.pk is None
-                and self._meta.model_name == 'ticketcommentbase'
-            ):
-                self.is_closed = True
 
             if self.is_closed and self.date_closed is None:
 
@@ -426,14 +421,3 @@ class TicketCommentBase(
             if hasattr(self.ticket, '_ticket_comments'):
 
                 del self.ticket._ticket_comments
-
-            if self.parent:
-
-                if(
-                    self.parent.is_closed
-                    and self._meta.model_name not in [ 'ticketcommentaction', 'ticketcommentsolution' ]
-                    and not issubclass(self.__class__, action_comment_model)
-                ):
-
-                    self.parent.is_closed = False
-                    self.parent.save()

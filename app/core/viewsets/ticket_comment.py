@@ -1,6 +1,7 @@
 import importlib
 
 from django.apps import apps
+from django.db import models
 
 from drf_spectacular.utils import extend_schema, extend_schema_view, OpenApiParameter, OpenApiTypes, OpenApiResponse, PolymorphicProxySerializer
 
@@ -409,6 +410,20 @@ class ViewSet(
         if self._queryset is None:
 
             self._queryset = super().get_queryset()
+
+            self._queryset = self._queryset.filter(
+                models.Q(private = self._has_triage)
+                |
+                (
+                    models.Q(user = self.request.user.get_entity())
+                        &
+                    models.Q(private = True)
+                )
+                |
+                models.Q(private = False)
+
+            )
+
 
             if 'parent_id' in self.kwargs:
 

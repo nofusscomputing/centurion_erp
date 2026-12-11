@@ -205,6 +205,7 @@ class TicketCommentBaseModelTestCases:
         Test to ensure that the parent comment for a thread always has a status of open.
         """
 
+        ticket_comment.is_closed = False
         ticket_comment.save()
 
         ticket_comment.ticket.status = TicketBase.TicketStatus.NEW
@@ -237,6 +238,7 @@ class TicketCommentBaseModelTestCases:
         and that the closed date is not set.
         """
 
+        ticket_comment.is_closed = False
         ticket_comment.save()
 
         ticket_comment.ticket.status = TicketBase.TicketStatus.NEW

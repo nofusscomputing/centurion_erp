@@ -1,5 +1,6 @@
 import pytest
 
+from itim.models.ticket_incident import IncidentTicket
 from itim.tests.unit.ticket_slm.test_unit_ticket_slm_viewset import (
     SLMTicketBaseViewsetInheritedCases
 )
@@ -10,7 +11,16 @@ from itim.tests.unit.ticket_slm.test_unit_ticket_slm_viewset import (
 class IncidentTicketViewSetTestCases(
     SLMTicketBaseViewsetInheritedCases
 ):
-    pass
+
+
+    @property
+    def parameterized_class_attributes(self):
+        return {
+            'model': {
+                'value': IncidentTicket
+            },
+        }
+
 
 
 
