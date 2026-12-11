@@ -1,3 +1,41 @@
+## 1.39.0 (2026-12-11)
+
+### Features
+
+- **core**: Functional test cases for private ticket commenting
+- **core**: Add ability to create a private ticket comment
+- **core**: Add as part of serializer for core.TicketCommentBase to denote if a thread is closed
+- **core**: Default is_closed field to True for core.TicketCommentBase
+- **core**: Add Task loader for Installed apps
+- **base**: set default task priority to 5
+- **base**: Use celery task naming for CenturionTask base
+- Add CenturionTask base class
+
+### Fixes
+
+- set celery cache backend to `database`
+- correctly configure default cache table
+- **core**: Add meta.urls.self to metadata
+
+### Refactoring
+
+- **base**: Convert debug task to CenturionTask
+- partial migrate settings to pytest
+- Add default queue for celery
+
+### Tests
+
+- **core**: Functional test cases for closing ticket thread
+- **base**: Integration Test cases for CenturionTask base class
+- **base**: Integration Test suite to ensure worker metrics are working
+- **base**: Integration Test case to ensure that tasks run and broker conf
+- **base**: Unit Test case to ensure debug test exists
+- **base**: Unit Test case to ensure All centurion tasks have base CenturionBase
+- Unit Test Suite for Centurion Task base class
+- Unit Test Suite for Celery settings
+- **core**: update celery task unit test suite
+- **core**: update celery task functional test suite
+
 ## 1.38.0 (2026-11-29)
 
 ### Features
