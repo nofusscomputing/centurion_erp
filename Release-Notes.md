@@ -2,6 +2,8 @@
 
 - Updated development environment. Only effects those whom develop Centurion. Of particular note, the commands have changed for launching and "manage" command.
 
+- Added new module **Cohort**
+
 
 ## Version v1.39.0
 
