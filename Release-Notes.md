@@ -1,5 +1,7 @@
 ## Version 1.40.0
 
+- Added new module **Cohort**
+
 
 ## Version v1.39.0
 
