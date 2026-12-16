@@ -1,3 +1,6 @@
+## Version 1.40.0
+
+
 ## Version v1.39.0
 
 - Tasks System refactored to bring it into production readiness. This included adding tests to the system to ensure continued functioning.
