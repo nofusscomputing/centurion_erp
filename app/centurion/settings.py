@@ -326,6 +326,7 @@ INSTALLED_APPS = [
     'centurion_erp.human_resources',
     'centurion_erp.itops',
     'centurion_erp.accounting',
+    'cohort.apps.CohortConfig',
 ]
 
 MIDDLEWARE = [
