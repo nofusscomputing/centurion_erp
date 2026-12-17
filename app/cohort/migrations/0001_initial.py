@@ -127,15 +127,6 @@ class Migration(migrations.Migration):
                         to="cohort.event",
                     ),
                 ),
-                (
-                    "job",
-                    models.ForeignKey(
-                        editable=False,
-                        on_delete=django.db.models.deletion.CASCADE,
-                        related_name="events",
-                        to="cohort.job",
-                    ),
-                ),
             ],
             options={
                 "verbose_name": "Event",
