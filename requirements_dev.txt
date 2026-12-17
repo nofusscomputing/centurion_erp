@@ -11,6 +11,8 @@ amqp==5.4.2
     #   kombu
 annotated-types==0.8.0
     # via pydantic
+ansible-runner==2.4.3
+    # via -r tools/requirements_dev.in
 argcomplete==3.4.0
     # via commitizen
 asgiref==3.13.0
@@ -60,7 +62,7 @@ charset-normalizer==3.5.3
     #   requests
 check-wheel-contents==0.6.3
     # via -r tools/requirements_dev.in
-click==8.5.1
+click==8.3.3
     # via
     #   -r requirements.txt
     #   -r requirements_production.txt
@@ -71,6 +73,7 @@ click==8.5.1
     #   click-plugins
     #   click-repl
     #   pip-tools
+    #   receptorctl
 click-didyoumean==0.3.1
     # via
     #   -r requirements.txt
@@ -201,6 +204,8 @@ linkify-it-py==2.2.0
     #   -r requirements.txt
     #   -r requirements_production.txt
     #   markdown-it-py
+lockfile==0.12.2
+    # via python-daemon
 markdown-it-py[linkify,plugins]==3.0.0
     # via
     #   -r requirements.txt
@@ -230,6 +235,7 @@ oauthlib==4.0.1
     #   social-auth-core
 packaging==26.4
     # via
+    #   ansible-runner
     #   black
     #   build
     #   check-wheel-contents
@@ -238,6 +244,8 @@ packaging==26.4
     #   wheel
 pathspec==1.1.1
     # via black
+pexpect==4.9.0
+    # via ansible-runner
 pip-tools==7.6.2
     # via -r tools/requirements_dev.in
 platformdirs==4.14.9
@@ -259,6 +267,8 @@ prompt-toolkit==3.0.53
     #   questionary
 psycopg2==2.9.13
     # via -r requirements_production.txt
+ptyprocess==0.7.0
+    # via pexpect
 pycparser==3.12
     # via
     #   -r requirements.txt
@@ -298,11 +308,14 @@ pytest-mock==3.14.0
     # via -r tools/requirements_dev.in
 pytest-simplified==1.0.0rc5
     # via -r tools/requirements_dev.in
+python-daemon==3.1.2
+    # via ansible-runner
 python-dateutil==2.9.0.post0
     # via
     #   -r requirements.txt
     #   -r requirements_production.txt
     #   celery
+    #   receptorctl
 python3-openid==3.2.0
     # via
     #   -r requirements.txt
@@ -318,10 +331,16 @@ pyyaml==6.0.4
     # via
     #   -r requirements.txt
     #   -r requirements_production.txt
+    #   ansible-runner
     #   commitizen
     #   drf-spectacular
+    #   receptorctl
 questionary==2.1.1
     # via commitizen
+receptorctl==1.6.11
+    # via
+    #   -r requirements.txt
+    #   -r requirements_production.txt
 referencing==0.37.0
     # via
     #   -r requirements.txt

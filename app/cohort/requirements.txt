@@ -1,0 +1,12 @@
+
+#
+# Min ver `>=2.22` as first version to report secrets so they are not logged.
+# ref: https://github.com/ansible/ansible/pull/87457
+#
+# ansible-core==2.22
+# ansible-core==2.19
+
+ansible-runner==2.4.3
+
+# Don't install as not required.
+receptorctl==1.6.11

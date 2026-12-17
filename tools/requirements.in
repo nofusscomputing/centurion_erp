@@ -57,6 +57,13 @@ celery==5.7.0
 django-celery-results==2.6.0
 
 
+#
+# Cohort
+#
+
+# Control of Cohorts
+receptorctl==1.6.11
+
 
 # ##################################################
 #  Metrics
