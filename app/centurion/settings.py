@@ -326,6 +326,7 @@ INSTALLED_APPS = [
     'human_resources.apps.HumanResourcesConfig',
     'itops.apps.ItOpsConfig',
     'accounting.apps.AccountingConfig',
+    'cohort.apps.CohortConfig',
 ]
 
 MIDDLEWARE = [
