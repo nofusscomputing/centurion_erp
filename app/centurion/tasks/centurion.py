@@ -2,7 +2,7 @@ from celery import Task
 
 from django.conf import settings
 
-from centurion.logging import CenturionLogger
+from ..logging import CenturionLogger
 
 
 
