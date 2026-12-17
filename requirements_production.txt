@@ -38,13 +38,14 @@ charset-normalizer==3.5.3
     # via
     #   -r requirements.txt
     #   requests
-click==8.5.1
+click==8.3.3
     # via
     #   -r requirements.txt
     #   celery
     #   click-didyoumean
     #   click-plugins
     #   click-repl
+    #   receptorctl
 click-didyoumean==0.3.1
     # via
     #   -r requirements.txt
@@ -167,6 +168,7 @@ python-dateutil==2.9.0.post0
     # via
     #   -r requirements.txt
     #   celery
+    #   receptorctl
 python3-openid==3.2.0
     # via
     #   -r requirements.txt
@@ -177,6 +179,9 @@ pyyaml==6.0.4
     # via
     #   -r requirements.txt
     #   drf-spectacular
+    #   receptorctl
+receptorctl==1.6.11
+    # via -r requirements.txt
 referencing==0.37.0
     # via
     #   -r requirements.txt
