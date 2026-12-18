@@ -20,7 +20,7 @@ class CohortWork:
 
     _job = None
 
-    _log: CenturionLogger
+    _log: CenturionLogger = None
 
 
     @property
@@ -32,7 +32,7 @@ class CohortWork:
 
 
 
-    _receptor: ReceptorControl
+    _receptor: ReceptorControl = None
 
     _results: BytesIO = None
 
@@ -147,4 +147,15 @@ class CohortWork:
 
 
     def __exit__(self, exc_type, exc_value, traceback) -> None:
+
         self.close()
+
+        for varname in [
+            '_job',
+            '_log',
+            '_receptor',
+            '_results',
+            '_work_type',
+        ]:
+
+            setattr(self, varname, None)
