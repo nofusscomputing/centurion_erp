@@ -23,6 +23,7 @@ def permission_queryset():    # pragma: no cover
         'access',
         'accounting',
         'assistance',
+        'cohort',
         'config_management',
         'core',
         'devops',

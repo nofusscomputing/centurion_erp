@@ -92,7 +92,10 @@
                 "-n",
                 "debug-itsm@%h"
             ],
-            "cwd": "${workspaceFolder}/app"
+            "cwd": "${workspaceFolder}/app",
+            "env": {
+                "PROMETHEUS_MULTIPROC_DIR":"prometheus"
+            }
         },
         {
             "name": "Debug pytest (collect)",

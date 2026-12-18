@@ -147,6 +147,7 @@ urlpatterns += [
     path(route = "/access", view = include("access.urls_api")),
     path(route = "/accounting", view = include("accounting.urls")),
     path(route = "/assistance", view = include("assistance.urls_api")),
+    path(route = "/cohort", view = include("cohort.urls_api")),
     path(route = "/config_management", view = include("config_management.urls_api")),
     path(route = "/core", view = include("core.urls_api")),
     path(route = "/devops", view = include("devops.urls")),
