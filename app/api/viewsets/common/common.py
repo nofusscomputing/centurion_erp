@@ -1343,7 +1343,22 @@ class CommonReadOnlyModelViewSet(
 ):
 
 
-    pass
+
+    def get_serializer_class(self):
+
+        serializer_name = self.model._meta.model_name
+
+        serializer_module = importlib.import_module(
+            self.model._meta.app_label + '.serializers.' + str(
+                serializer_name
+            )
+        )
+
+        self.serializer_class = getattr(serializer_module, 'ViewSerializer')
+
+
+        return self.serializer_class
+
 
 
 
