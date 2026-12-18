@@ -29,7 +29,7 @@ if [ "$1" == "" ]; then
 
         fi;
 
-        IS_WORKER = 'true'
+        IS_WORKER='true'
 
 
     else
