@@ -9,6 +9,9 @@ from access.serializers.organization import TenantBaseSerializer
 from cohort.models import (
     Event
 )
+from cohort.serializers.job import (
+    BaseSerializer as CohortJobBaseSerializer
+)
 
 from itam.serializers.assetbase_itasset import (
     BaseSerializer as ITAssetBaseSerializer
@@ -68,6 +71,8 @@ class ViewSerializer(
         read_only_fields = []
 
 
+
+    job = CohortJobBaseSerializer( many = False, read_only = True )
 
     host = ITAssetBaseSerializer( many = False, read_only = True )
 

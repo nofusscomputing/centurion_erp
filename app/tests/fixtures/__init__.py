@@ -256,6 +256,7 @@ from .model_itassetrelationships import (
 from .model_job import (
     model_job,
     kwargs_job,
+    serializer_job,
 )
 
 from .model_knowledgebase import (
