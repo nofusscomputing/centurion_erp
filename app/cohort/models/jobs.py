@@ -59,7 +59,6 @@ class Job(CenturionModel):
         verbose_name = 'Job Name',
     )
 
-    # started DTG
     started = models.DateTimeField(
         default = None,
         editable = False,
@@ -68,7 +67,6 @@ class Job(CenturionModel):
         verbose_name = 'Started',
     )
 
-    # finished DTG
     finished = models.DateTimeField(
         default = None,
         editable = False,
@@ -88,7 +86,6 @@ class Job(CenturionModel):
         max_length = 30,
     )
 
-    # launched_by    # user who started job
     launched_by = models.ForeignKey(
         to = settings.AUTH_USER_MODEL,
         blank = False,
