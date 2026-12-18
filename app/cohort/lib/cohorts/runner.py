@@ -120,14 +120,21 @@ class CohortRunner(CohortWork):
 
     def _clean_private_data_directory(self) -> None:
 
-        self._log.info( msg = f'Cohort Job {self._job.id} Cleaning job directory' )
+        self._log.debug( msg = f'Cohort Job {self._job.id} Cleaning job directory' )
 
         for directory in [ 'env', 'inventory' ]:
 
             directory = Path(f'{self._data_dir}/{directory}')
 
             for file in directory.iterdir():
+
                 if file.is_file() or file.is_symlink():
+
+                    self._log.info(
+                        msg = f'Cohort Job {self._job.id} removing file {file.name} ' \
+                            'from job directory.'
+                        )
+
                     file.unlink()
 
 
@@ -247,13 +254,23 @@ class CohortRunner(CohortWork):
 
         self._clean_private_data_directory()
 
-        result = worker.send_task(
-            name = 'cohort.tasks.post_job_runner.CohortWorkRunnerPost',
-            kwargs = {
-                "job_id": self._job.id
-            },
-            queue = 'cohort'
-        )
+        events = self._job.events.exclude( parent_uuid = None )
+
+        if len(events):
+
+            self._log.debug( msg = f'Cohort Job {self._job.id} linking parent_uuid to db entry.' )
+
+        for event in events:
+
+            parent_event = self._job.events.model.objects.filter( uuid = event.parent_uuid )
+
+            if len(parent_event) == 1:
+
+                parent_event = parent_event.first()
+
+                event.parent = parent_event
+                event.parent_uuid = None
+                event.save()
 
 
 
