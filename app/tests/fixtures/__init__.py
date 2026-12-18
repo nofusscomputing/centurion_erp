@@ -252,6 +252,11 @@ from .model_itassetrelationships import (
     serializer_itassetrelationships,
 )
 
+from .model_job import (
+    model_job,
+    kwargs_job,
+)
+
 from .model_knowledgebase import (
     kwargs_knowledgebase,
     model_knowledgebase,
