@@ -247,22 +247,6 @@ class CohortRunner(CohortWork):
         #     / "fact_cache"
         # )
 
-        # import traceback
-        # for fact_file in fact_cache.iterdir():
-
-        #     if fact_file.is_file():
-
-        #         with fact_file.open(encoding="utf-8") as file:
-
-        #             facts = json.load(file)
-
-
-        #         hostname = str(fact_file.name).split('_')[1]
-
-        #         print("\n\n")
-        #         print(f"{hostname}: {facts}")
-
-        #         print("***********************************************************************")
 
 
         self._clean_private_data_directory()
