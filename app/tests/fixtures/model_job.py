@@ -1,14 +1,11 @@
 import pytest
-# import random
-
-# from datetime import datetime
 
 from cohort.models import Job
-# from itim.serializers.cluster import (
-#     ClusterBaseSerializer,
-#     ClusterModelSerializer,
-#     ClusterViewSerializer
-# )
+
+from cohort.serializers import (
+    CohortJobBaseSerializer,
+    CohortJobViewSerializer,
+)
 
 
 
@@ -40,7 +37,7 @@ def kwargs_job(kwargs_centurionmodel, django_db_blocker,
             'finished': '2026-12-17T05:04:32.605878+00:00',
             'status': model_job.StatusChoices.SUCCESS,
             'launched_by': user.user,
-            'task': '',
+            'task': None,
             'unit_id': 'nodeidrandom',
         }
 
@@ -51,11 +48,11 @@ def kwargs_job(kwargs_centurionmodel, django_db_blocker,
 
 
 
-# @pytest.fixture( scope = 'class')
-# def serializer_job():
+@pytest.fixture( scope = 'class')
+def serializer_job():
 
-#     yield {
-#         'base': ClusterBaseSerializer,
-#         'model': ClusterModelSerializer,
-#         'view': ClusterViewSerializer
-#     }
+    yield {
+        'base': CohortJobBaseSerializer,
+        'model': None,
+        'view': CohortJobViewSerializer
+    }
