@@ -9,6 +9,10 @@ amqp==5.4.2
     #   -r requirements.txt
     #   -r requirements_production.txt
     #   kombu
+ansible-runner==2.4.3
+    # via
+    #   -r requirements.txt
+    #   -r requirements_production.txt
 asgiref==3.13.0
     # via
     #   -r requirements.txt
@@ -164,6 +168,11 @@ linkify-it-py==2.2.0
     #   -r requirements.txt
     #   -r requirements_production.txt
     #   markdown-it-py
+lockfile==0.12.2
+    # via
+    #   -r requirements.txt
+    #   -r requirements_production.txt
+    #   python-daemon
 markdown-it-py[linkify,plugins]==3.0.0
     # via
     #   -r requirements.txt
@@ -185,6 +194,16 @@ oauthlib==4.0.1
     #   -r requirements_production.txt
     #   requests-oauthlib
     #   social-auth-core
+packaging==26.4
+    # via
+    #   -r requirements.txt
+    #   -r requirements_production.txt
+    #   ansible-runner
+pexpect==4.9.0
+    # via
+    #   -r requirements.txt
+    #   -r requirements_production.txt
+    #   ansible-runner
 prometheus-client==0.21.1
     # via
     #   -r requirements.txt
@@ -197,6 +216,11 @@ prompt-toolkit==3.0.53
     #   click-repl
 psycopg2==2.9.13
     # via -r requirements_production.txt
+ptyprocess==0.7.0
+    # via
+    #   -r requirements.txt
+    #   -r requirements_production.txt
+    #   pexpect
 pycparser==3.12
     # via
     #   -r requirements.txt
@@ -211,6 +235,11 @@ pyjwt[crypto]==2.15.1
     #   -r requirements.txt
     #   -r requirements_production.txt
     #   social-auth-core
+python-daemon==3.1.2
+    # via
+    #   -r requirements.txt
+    #   -r requirements_production.txt
+    #   ansible-runner
 python-dateutil==2.9.0.post0
     # via
     #   -r requirements.txt
@@ -230,6 +259,7 @@ pyyaml==6.0.4
     # via
     #   -r requirements.txt
     #   -r requirements_production.txt
+    #   ansible-runner
     #   drf-spectacular
     #   receptorctl
 receptorctl==1.6.11

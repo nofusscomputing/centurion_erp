@@ -64,6 +64,11 @@ django-celery-results==2.6.0
 # Control of Cohorts
 receptorctl==1.6.11
 
+#
+# Required to run a Cohort
+#
+ansible-runner==2.4.3
+
 
 # ##################################################
 #  Metrics
