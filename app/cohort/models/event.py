@@ -34,7 +34,51 @@ class Event(CenturionModel):
 
     app_namespace = 'cohort'
 
-    page_layout = []
+    page_layout: dict = {
+        "dataset":{
+            "columns": [
+                [
+                    {
+                        "field": "display_name",
+                        "type": "link",
+                        "key": "_self"
+                    },
+                    "id",
+                    'parent',
+                    "uuid",
+                    "job",
+                    "host",
+                ],
+                [
+                    "organization",
+                    "event_created",
+                ]
+            ]
+        },
+        "detail": [
+            {
+                "name": "Details",
+                "slug": "details",
+                "sections": [
+                    {
+                        "layout": "double",
+                        "left": [
+                            "id",
+                            'parent',
+                            "uuid",
+                            "job",
+                            "host",
+                        ],
+                        "right": [
+                            "organization",
+                            "event_created",
+                        ]
+                    },
+                ]
+            }
+        ],
+        "table": []
+    }
 
 
     class EventChoices(models.TextChoices):
@@ -193,3 +237,8 @@ class Event(CenturionModel):
 
 
         return super().clean_fields(exclude)
+
+
+    def __str__(self):
+
+        return f'Job {self.job.id} event {self.id}'
