@@ -21,7 +21,47 @@ class Job(CenturionModel):
 
     app_namespace = 'cohort'
 
-    page_layout = []
+    page_layout: dict = {
+        "dataset":{
+            "columns": [
+                [
+                    {
+                        "field": "name",
+                        "type": "link",
+                        "key": "_self"
+                    },
+                    "id",
+                ],
+                [
+                    'status',
+                ]
+            ]
+        },
+        "detail": [
+            {
+                "name": "Details",
+                "slug": "details",
+                "sections": [
+                    {
+                        "layout": "double",
+                        "left": [
+                            "id",
+                            'name',
+                            "launched_by",
+                            "unit_id",
+                        ],
+                        "right": [
+                            "organization",
+                            "started",
+                            "finished",
+                        ]
+                    },
+                ]
+            }
+        ],
+        "table": []
+    }
+
 
 
     class StatusChoices(models.TextChoices):
@@ -119,3 +159,8 @@ class Job(CenturionModel):
     # vars    # ansible variales
 
     # artifacts    # post run artifacts
+
+
+    def __str__(self) -> str:
+
+        return f'Job {self.id}'
