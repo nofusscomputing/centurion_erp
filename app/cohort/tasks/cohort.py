@@ -33,7 +33,7 @@ class CohortTask(CenturionTask):
                 job.save()
 
 
-            self._log.info( msg = f'{self.request.correlation_id} Task Job is {job.id}')
+            self._log.info( msg = f'{self.request.correlation_id} Cohort Job is {job.id}')
 
             self._job = job
 
