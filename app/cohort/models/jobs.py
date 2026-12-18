@@ -42,6 +42,10 @@ class Job(CenturionModel):
 
     class Meta:
 
+        ordering = (
+            'id',
+        )
+
         verbose_name = 'Cohort Job'
 
         verbose_name_plural = 'Cohort Jobs'
