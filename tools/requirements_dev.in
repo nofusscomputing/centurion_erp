@@ -32,9 +32,3 @@ pytest-simplified==1.0.0rc5
 # ##################################################
 
 coverage==7.8.0
-
-
-#
-# Required to run a Cohort
-#
-ansible-runner==2.4.3

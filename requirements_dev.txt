@@ -12,7 +12,9 @@ amqp==5.4.2
 annotated-types==0.8.0
     # via pydantic
 ansible-runner==2.4.3
-    # via -r tools/requirements_dev.in
+    # via
+    #   -r requirements.txt
+    #   -r requirements_production.txt
 argcomplete==3.4.0
     # via commitizen
 asgiref==3.13.0
@@ -205,7 +207,10 @@ linkify-it-py==2.2.0
     #   -r requirements_production.txt
     #   markdown-it-py
 lockfile==0.12.2
-    # via python-daemon
+    # via
+    #   -r requirements.txt
+    #   -r requirements_production.txt
+    #   python-daemon
 markdown-it-py[linkify,plugins]==3.0.0
     # via
     #   -r requirements.txt
@@ -235,6 +240,8 @@ oauthlib==4.0.1
     #   social-auth-core
 packaging==26.4
     # via
+    #   -r requirements.txt
+    #   -r requirements_production.txt
     #   ansible-runner
     #   black
     #   build
@@ -245,7 +252,10 @@ packaging==26.4
 pathspec==1.1.1
     # via black
 pexpect==4.9.0
-    # via ansible-runner
+    # via
+    #   -r requirements.txt
+    #   -r requirements_production.txt
+    #   ansible-runner
 pip-tools==7.6.2
     # via -r tools/requirements_dev.in
 platformdirs==4.14.9
@@ -268,7 +278,10 @@ prompt-toolkit==3.0.53
 psycopg2==2.9.13
     # via -r requirements_production.txt
 ptyprocess==0.7.0
-    # via pexpect
+    # via
+    #   -r requirements.txt
+    #   -r requirements_production.txt
+    #   pexpect
 pycparser==3.12
     # via
     #   -r requirements.txt
@@ -309,7 +322,10 @@ pytest-mock==3.14.0
 pytest-simplified==1.0.0rc5
     # via -r tools/requirements_dev.in
 python-daemon==3.1.2
-    # via ansible-runner
+    # via
+    #   -r requirements.txt
+    #   -r requirements_production.txt
+    #   ansible-runner
 python-dateutil==2.9.0.post0
     # via
     #   -r requirements.txt

@@ -6,6 +6,8 @@
 #
 amqp==5.4.2
     # via kombu
+ansible-runner==2.4.3
+    # via -r tools/requirements.in
 asgiref==3.13.0
     # via
     #   django
@@ -93,6 +95,8 @@ kombu==5.7.0
     # via celery
 linkify-it-py==2.2.0
     # via markdown-it-py
+lockfile==0.12.2
+    # via python-daemon
 markdown-it-py[linkify,plugins]==3.0.0
     # via
     #   -r tools/requirements.in
@@ -105,12 +109,18 @@ oauthlib==4.0.1
     # via
     #   requests-oauthlib
     #   social-auth-core
+packaging==26.4
+    # via ansible-runner
+pexpect==4.9.0
+    # via ansible-runner
 prometheus-client==0.21.1
     # via
     #   -r tools/requirements.in
     #   django-prometheus
 prompt-toolkit==3.0.53
     # via click-repl
+ptyprocess==0.7.0
+    # via pexpect
 pycparser==3.12
     # via cffi
 pygments==2.20.0
@@ -119,6 +129,8 @@ pyjwt[crypto]==2.15.1
     # via
     #   pyjwt
     #   social-auth-core
+python-daemon==3.1.2
+    # via ansible-runner
 python-dateutil==2.9.0.post0
     # via
     #   celery
@@ -130,6 +142,7 @@ pytz==2026.5
 pyyaml==6.0.4
     # via
     #   -r tools/requirements.in
+    #   ansible-runner
     #   drf-spectacular
     #   receptorctl
 receptorctl==1.6.11
