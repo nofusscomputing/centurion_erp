@@ -348,7 +348,7 @@ class CommonModelSerializer(CommonBaseSerializer):
 
 
 
-class CommonReadOnlyModelSerializer(serializers.ModelSerializer):
+class CommonReadOnlyModelSerializer(CommonModelSerializer):
 
     def get_fields(self):
         fields = super().get_fields()

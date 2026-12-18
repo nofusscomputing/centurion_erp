@@ -2,7 +2,9 @@ from rest_framework import serializers
 
 from drf_spectacular.utils import extend_schema_serializer
 
-from api.serializers import common
+from api.serializers.common import (
+    CommonReadOnlyModelSerializer
+)
 
 from access.serializers.organization import TenantBaseSerializer
 
@@ -56,8 +58,7 @@ class BaseSerializer(serializers.ModelSerializer):
 
 @extend_schema_serializer(component_name = 'CohortEventViewSerializer')
 class ViewSerializer(
-    common.CommonReadOnlyModelSerializer,
-    common.CommonModelSerializer,
+    CommonReadOnlyModelSerializer,
     BaseSerializer
 ):
     """AuditHistory Base View Model"""
