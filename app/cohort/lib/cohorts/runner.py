@@ -48,6 +48,19 @@ class CohortRunner(CohortWork):
 
 
 
+    def __exit__(self, exc_type, exc_value, traceback) -> None:
+
+        for varname in [
+            '_data_dir',
+        ]:
+
+            setattr(self, varname, None)
+
+
+        super().__exit__(exc_type, exc_value, traceback)
+
+
+
     def _build_private_data(self) -> None:
 
         self._update_job( status = Job.StatusChoices.SETUP )
