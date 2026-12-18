@@ -19,6 +19,8 @@ class Job(CenturionModel):
 
     _ticket_linkable = False
 
+    app_namespace = 'cohort'
+
     page_layout = []
 
 
