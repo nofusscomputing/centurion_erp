@@ -1,14 +1,11 @@
 import pytest
-# import random
-
-# from datetime import datetime
 
 from cohort.models import Event
-# from itim.serializers.cluster import (
-#     ClusterBaseSerializer,
-#     ClusterModelSerializer,
-#     ClusterViewSerializer
-# )
+from cohort.serializers import (
+    CohortEventBaseSerializer,
+    CohortEventViewSerializer
+
+)
 
 
 
@@ -86,11 +83,11 @@ def kwargs_event(kwargs_centurionmodel, django_db_blocker,
 
 
 
-# @pytest.fixture( scope = 'class')
-# def serializer_cluster():
+@pytest.fixture( scope = 'class')
+def serializer_event():
 
-#     yield {
-#         'base': ClusterBaseSerializer,
-#         'model': ClusterModelSerializer,
-#         'view': ClusterViewSerializer
-#     }
+    yield {
+        'base': CohortEventBaseSerializer,
+        'model': None,
+        'view': CohortEventViewSerializer
+    }
