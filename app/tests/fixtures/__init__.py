@@ -160,6 +160,11 @@ from .model_entity import (
     serializer_entity,
 )
 
+from .model_event import (
+    model_event,
+    kwargs_event,
+)
+
 from .model_externallink import (
     kwargs_externallink,
     model_externallink,
