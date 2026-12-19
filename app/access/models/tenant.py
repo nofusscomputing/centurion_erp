@@ -5,7 +5,7 @@ from access.fields import (
     AutoCreatedField,
     AutoLastModifiedField,
 )
-from access.managers.tenancy import TenancyManager
+from centurion_erp.access.managers.tenancy import TenancyManager
 
 from core.mixins.centurion import Centurion
 

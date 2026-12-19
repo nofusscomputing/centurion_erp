@@ -10,7 +10,7 @@ from access.fields import (
     AutoCreatedField,
     AutoLastModifiedField
 )
-from access.managers.user import UserManager
+from centurion_erp.access.managers.user import UserManager
 
 from core.mixins.centurion import Centurion
 

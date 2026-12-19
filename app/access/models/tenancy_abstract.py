@@ -3,7 +3,7 @@ from django.core.exceptions import (
 )
 from django.db import models
 
-from access.managers.tenancy import TenancyManager
+from centurion_erp.access.managers.tenancy import TenancyManager
 from centurion_erp.access.models import Tenant
 
 

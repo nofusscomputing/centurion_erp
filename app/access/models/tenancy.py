@@ -4,7 +4,7 @@ from django.db import models
 
 from rest_framework.reverse import reverse
 
-from access.managers.tenancy import TenancyManager
+from centurion_erp.access.managers.tenancy import TenancyManager
 from centurion_erp.access.models import Tenant
 
 from centurion.lib.decorators import depreciate

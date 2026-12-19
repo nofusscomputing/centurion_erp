@@ -8,7 +8,7 @@ from django.db.models.query import QuerySet
 from access.tests.unit.managers.test_unit_common_manager import (
     CommonManagerInheritedCases
 )
-from access.managers.tenancy import TenancyManager
+from centurion_erp.access.managers.tenancy import TenancyManager
 from core.managers.ticketmodel import TicketModelManager
 
 
