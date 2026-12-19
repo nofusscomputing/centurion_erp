@@ -167,7 +167,7 @@ class RoleSerializerPyTest(
 @pytest.mark.skip( reason = 'figure out how to isolate so entirety of unit tests can run without this test failing' )
 # @pytest.mark.forked
 # @pytest.mark.django_db
-# @patch("access.functions.permissions.permission_queryset", return_value='no_called', side_effect=mock_func)
+# @patch("centurion_erp.access.functions.permissions.permission_queryset", return_value='no_called', side_effect=mock_func)
 # @patch.object(role, "permission_queryset", return_value='no_called', side_effect=mock_func)
 # @patch.object(permissions, "permission_queryset", return_value='no_called', side_effect=mock_func)
 # @patch.object(role, "permission_queryset", side_effect=mock_func)
@@ -179,14 +179,14 @@ def test_serializer_field_permission_uses_permissions_selector(mocker):
 # def test_serializer_field_permission_uses_permissions_selector(monkeypatch):
     """Field Permission Check
 
-    field `permission` must be called with `queryset=access.functions.permissions.permission_queryset()`
+    field `permission` must be called with `queryset=centurion_erp.access.functions.permissions.permission_queryset()`
     so that ONLY the designated permissions are visible
     """
 
     def mock_func(**kwargs):
         return 'is_called'
 
-    mocker.patch("access.functions.permissions.permission_queryset", return_value='no_called', side_effect=mock_func)
+    mocker.patch("centurion_erp.access.functions.permissions.permission_queryset", return_value='no_called', side_effect=mock_func)
 
     from access.serializers import role
     # from centurion_erp.access.serializers.role import permission_queryset, ModelSerializer
@@ -194,7 +194,7 @@ def test_serializer_field_permission_uses_permissions_selector(mocker):
     # monkey = MonkeyPatch().setattr(role, 'permission_queryset', mock_func)
 
     # monkeypatch.setattr(role, 'permission_queryset', mock_func)
-    # monkey = MonkeyPatch.setattr('access.functions.permissions.permission_queryset', mock_func)
+    # monkey = MonkeyPatch.setattr('centurion_erp.access.functions.permissions.permission_queryset', mock_func)
     # monkeypatch.setattr(permissions, 'permission_queryset', mock_func)
 
     serializer = role.ModelSerializer()
