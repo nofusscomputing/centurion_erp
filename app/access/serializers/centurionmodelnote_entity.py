@@ -1,10 +1,10 @@
+from django.apps import apps
+
 from rest_framework import serializers
 
 from drf_spectacular.utils import extend_schema_serializer
 
 from centurion_erp.access.serializers.organization import (TenantBaseSerializer)
-
-from centurion.models.meta import EntityCenturionModelNote    # pylint: disable=E0401:import-error disable=E0611:no-name-in-module
 
 from core.serializers.centurionmodelnote import (    # pylint: disable=W0611:unused-import
     BaseSerializer,
@@ -28,7 +28,7 @@ class ModelSerializer(
 
     class Meta:
 
-        model = EntityCenturionModelNote
+        model = apps.get_model(app_label = 'access', model_name = 'EntityCenturionModelNote')
 
         fields =  [
              'id',
