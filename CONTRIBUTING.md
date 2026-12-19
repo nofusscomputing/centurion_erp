@@ -239,9 +239,11 @@ for further information.
 - Starting celery worker
 
     ``` sh
-    cd app;
 
-    PROMETHEUS_MULTIPROC_DIR=prometheus celery -A centurion worker -l INFO
+    DJANGO_SETTINGS_MODULE=centurion_erp.centurion.settings \
+    PROMETHEUS_MULTIPROC_DIR=prometheus \
+    celery -A centurion_erp.centurion worker -l INFO
+
     ```
 
 - Launch rabbitMQ container for dev / testing
