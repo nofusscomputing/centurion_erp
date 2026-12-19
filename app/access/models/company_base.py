@@ -4,7 +4,7 @@ from django.db import models
 
 from access.models.entity import Entity
 
-from settings.models.app_settings import AppSettings
+from centurion_erp.settings.models import AppSettings
 
 
 

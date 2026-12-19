@@ -19,7 +19,7 @@ from access.models.team_user import TeamUsers
 
 from itam.models.device import Device
 
-from settings.models.user_settings import UserSettings
+from centurion_erp.settings.models import UserSettings
 
 User = django.contrib.auth.get_user_model()
 

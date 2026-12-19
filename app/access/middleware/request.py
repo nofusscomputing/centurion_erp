@@ -1,6 +1,6 @@
 from django.utils.deprecation import MiddlewareMixin
 
-from settings.models.app_settings import AppSettings
+from centurion_erp.settings.models import AppSettings
 
 
 class RequestTenancy(MiddlewareMixin):

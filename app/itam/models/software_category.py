@@ -6,7 +6,7 @@ from access.models.company_base import Company
 
 from core.models.centurion import CenturionModel
 
-from settings.models.app_settings import AppSettings
+from centurion_erp.settings.models import AppSettings
 
 
 

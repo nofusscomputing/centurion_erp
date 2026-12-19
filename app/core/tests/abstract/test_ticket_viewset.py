@@ -17,7 +17,7 @@ from core.models.ticket.ticket import Ticket
 
 from project_management.models.projects import Project
 
-from settings.models.user_settings import UserSettings
+from centurion_erp.settings.models import UserSettings
 
 User = django.contrib.auth.get_user_model()
 

@@ -1,6 +1,6 @@
 from django.contrib import admin
 
-from settings.models.app_settings import AppSettings
+from centurion_erp.settings.models import AppSettings
 
 
 

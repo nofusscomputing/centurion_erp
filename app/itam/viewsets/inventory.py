@@ -15,7 +15,7 @@ from itam.models.device import Device
 from itam.serializers.inventory import InventorySerializer
 from itam.tasks.inventory import process_inventory
 
-from settings.models.user_settings import UserSettings
+from centurion_erp.settings.models import UserSettings
 
 
 

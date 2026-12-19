@@ -142,7 +142,7 @@ class ITAssetModelModelTestCases(
             manufacturer_is_global = True
 
 
-        app_settings = mocker.patch('settings.models.app_settings.AppSettings.objects', return_value=MockAppSettings() )
+        app_settings = mocker.patch('centurion_erp.settings.models.AppSettings.objects', return_value=MockAppSettings() )
         app_settings.get.return_value=MockAppSettings()
 
         kwargs = model_kwargs()

@@ -14,7 +14,7 @@ from core.tests.unit.centurion_abstract.test_unit_centurion_abstract_model impor
     CenturionAbstractTenancyModelInheritedCases
 )
 
-from settings.models.user_settings import UserSettings
+from centurion_erp.settings.models import UserSettings
 
 
 

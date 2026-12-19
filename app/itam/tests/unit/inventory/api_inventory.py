@@ -25,7 +25,7 @@ from itam.models import OperatingSystem, SoftwareCategory
 from itam.models import Software, SoftwareVersion
 from itam.tasks.inventory import process_inventory
 
-from settings.models.user_settings import UserSettings
+from centurion_erp.settings.models import UserSettings
 
 User = django.contrib.auth.get_user_model()
 

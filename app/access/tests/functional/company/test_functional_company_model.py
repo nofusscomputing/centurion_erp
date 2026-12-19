@@ -7,7 +7,7 @@ from access.tests.functional.entity.test_functional_entity_model import (
     TicketSubscriberEntityTestCases
 )
 
-from settings.models.app_settings import (
+from centurion_erp.settings.models import (
     AppSettings
 )
 

@@ -19,7 +19,7 @@ from itam.models import (
     SoftwareVersion,
 )
 
-from settings.models.app_settings import AppSettings
+from centurion_erp.settings.models import AppSettings
 
 
 logger = get_task_logger(__name__)

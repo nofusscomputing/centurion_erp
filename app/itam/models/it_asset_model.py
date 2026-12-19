@@ -7,7 +7,7 @@ from access.fields import AutoLastModifiedField
 
 from core.models.centurion import CenturionModel
 
-from settings.models.app_settings import AppSettings
+from centurion_erp.settings.models import AppSettings
 
 
 

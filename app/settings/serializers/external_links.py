@@ -4,7 +4,7 @@ from access.serializers.organization import TenantBaseSerializer
 
 from api.serializers import common
 
-from settings.models.external_link import ExternalLink
+from centurion_erp.settings.models import ExternalLink
 
 
 
