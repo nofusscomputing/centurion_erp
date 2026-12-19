@@ -3,7 +3,7 @@ import re
 
 from rest_framework import serializers
 
-from access.serializers.organization import TenantBaseSerializer
+from centurion_erp.access.serializers.organization import TenantBaseSerializer
 
 from api.models.tokens import AuthToken
 from api.serializers import common

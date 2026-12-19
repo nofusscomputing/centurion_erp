@@ -6,7 +6,7 @@ from centurion_erp.access.models import Entity
 
 from api.serializers import common
 
-from access.serializers.organization import TenantBaseSerializer
+from centurion_erp.access.serializers.organization import TenantBaseSerializer
 
 
 

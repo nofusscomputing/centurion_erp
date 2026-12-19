@@ -1,6 +1,6 @@
 from drf_spectacular.utils import extend_schema, extend_schema_view, OpenApiResponse
 
-from access.serializers.role import (
+from centurion_erp.access.serializers.role import (
     Role,
     ModelSerializer,
     ViewSerializer,

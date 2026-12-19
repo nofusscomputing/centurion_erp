@@ -1,7 +1,7 @@
 import pytest
 
 from centurion_erp.access.models import Entity
-from access.serializers.entity import (
+from centurion_erp.access.serializers.entity import (
     BaseSerializer,
     ModelSerializer,
     ViewSerializer

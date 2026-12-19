@@ -4,7 +4,7 @@ import random
 from datetime import datetime
 
 from centurion_erp.access.models import Person
-from access.serializers.entity_person import (
+from centurion_erp.access.serializers.entity_person import (
     BaseSerializer,
     ModelSerializer,
     ViewSerializer

@@ -189,7 +189,7 @@ def test_serializer_field_permission_uses_permissions_selector(mocker):
     mocker.patch("access.functions.permissions.permission_queryset", return_value='no_called', side_effect=mock_func)
 
     from access.serializers import role
-    # from access.serializers.role import permission_queryset, ModelSerializer
+    # from centurion_erp.access.serializers.role import permission_queryset, ModelSerializer
 
     # monkey = MonkeyPatch().setattr(role, 'permission_queryset', mock_func)
 

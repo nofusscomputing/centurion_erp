@@ -3,7 +3,7 @@ import pytest
 from datetime import datetime
 
 from centurion_erp.access.models import Role
-from access.serializers.role import (
+from centurion_erp.access.serializers.role import (
     BaseSerializer,
     ModelSerializer,
     ViewSerializer

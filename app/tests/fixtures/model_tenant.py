@@ -3,7 +3,7 @@ import pytest
 from datetime import datetime
 
 from centurion_erp.access.models import Tenant
-from access.serializers.organization import (
+from centurion_erp.access.serializers.organization import (
     TenantBaseSerializer,
     TenantModelSerializer,
     TenantViewSerializer
