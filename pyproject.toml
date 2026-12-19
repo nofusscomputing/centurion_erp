@@ -111,12 +111,12 @@ test = "Tests"
 
 
 [tool.setuptools]
-package-dir = {"centurion_erp" = "app"}
+package-dir = {"centurion_erp" = "centurion_erp"}
 
 
 
 [tool.setuptools_scm]
-root = 'app'
+root = 'centurion_erp'
 
 
 [tool.setuptools.dynamic]
@@ -1283,7 +1283,7 @@ redefining-builtins-modules = ["six.moves", "past.builtins", "future.builtins", 
 [tool.pyright]
 # Docs: https://microsoft.github.io/pyright
 include = [
-    "app"
+    "centurion_erp"
 ]
 exclude = [
     "**/node_modules",

@@ -88,6 +88,9 @@ This section details how to setup your development environment.
 
     ``` bash
 
+    # Setup development environment
+    make pip
+
     # Activate the python venv
     source .venv/bin/activate
 
@@ -95,13 +98,13 @@ This section details how to setup your development environment.
     cd app
 
     # Start the dev server, viewable at http://127.0.0.1:8002
-    python manage.py runserver 8002
+    DJANGO_SETTINGS_MODULE=centurion_erp.centurion.settings manage runserver 8002
 
     # Run any migrations, if required
-    python manage.py migrate
+    DJANGO_SETTINGS_MODULE=centurion_erp.centurion.settings  manage migrate
 
     # Create a super user, if required
-    python manage.py createsuperuser
+    DJANGO_SETTINGS_MODULE=centurion_erp.centurion.settings  manage createsuperuser
 
     ```
 
