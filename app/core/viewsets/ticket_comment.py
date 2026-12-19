@@ -5,7 +5,7 @@ from django.db import models
 
 from drf_spectacular.utils import extend_schema, extend_schema_view, OpenApiParameter, OpenApiTypes, OpenApiResponse, PolymorphicProxySerializer
 
-from access.permissions.super_user import SuperUserPermissions
+from centurion_erp.access.permissions.super_user import SuperUserPermissions
 
 from api.viewsets.common.tenancy import SubModelViewSet
 

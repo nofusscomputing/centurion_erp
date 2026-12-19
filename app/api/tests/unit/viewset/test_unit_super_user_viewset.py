@@ -1,6 +1,6 @@
 import pytest
 
-from access.permissions.super_user import SuperUserPermissions
+from centurion_erp.access.permissions.super_user import SuperUserPermissions
 
 from api.tests.unit.test_unit_common_viewset import (
     CommonModelRetrieveUpdateViewSetInheritedCases,

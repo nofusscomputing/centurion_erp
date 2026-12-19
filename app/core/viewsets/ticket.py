@@ -12,7 +12,7 @@ from drf_spectacular.utils import (
 
 from rest_framework.reverse import reverse
 
-from access.permissions.super_user import SuperUserPermissions
+from centurion_erp.access.permissions.super_user import SuperUserPermissions
 
 from api.viewsets.common.tenancy import SubModelViewSet
 
