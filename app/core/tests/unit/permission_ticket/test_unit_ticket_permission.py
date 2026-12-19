@@ -33,7 +33,7 @@ class TicketPermissionTestCases(
     def test_class_inherits_permission_ticket(self, test_class):
         """Class Inheritence check
 
-        Class must inherit from `access.mixins.permissions.TenancyPermissions`
+        Class must inherit from `centurion_erp.access.mixins.permissions.TenancyPermissions`
         """
 
         assert issubclass(test_class, TicketPermission)
