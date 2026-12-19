@@ -3,7 +3,7 @@ from django.db import models
 from access.fields import AutoLastModifiedField
 
 from centurion.lib.decorators import depreciate
-from core.models.centurion import CenturionModel
+from centurion_erp.centurion.models.centurion import CenturionModel
 
 from centurion_erp.settings.models import AppSettings
 
