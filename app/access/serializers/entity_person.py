@@ -1,6 +1,6 @@
 from drf_spectacular.utils import extend_schema_serializer
 
-from access.models.person import Person
+from centurion_erp.access.models import Person
 
 from access.serializers.entity import (
     BaseSerializer as BaseBaseSerializer,

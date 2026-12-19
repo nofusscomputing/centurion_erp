@@ -3,8 +3,8 @@ from django.contrib import admin
 from django.contrib.auth.admin import UserAdmin
 
 
-from access.models.tenant import Tenant as Organization
-from access.models.role import Role
+from centurion_erp.access.models import Tenant as Organization
+from centurion_erp.access.models import Role
 
 
 

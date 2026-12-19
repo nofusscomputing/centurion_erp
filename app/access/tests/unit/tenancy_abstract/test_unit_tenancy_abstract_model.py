@@ -2,7 +2,7 @@ import pytest
 
 from django.db import models
 
-from access.models.tenancy_abstract import TenancyAbstractModel
+from centurion_erp.access.models import TenancyAbstractModel
 from access.tests.unit.managers.test_unit_tenancy_manager import (
     TenancyManagerInheritedCases
 )

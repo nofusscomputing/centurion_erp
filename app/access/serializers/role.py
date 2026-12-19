@@ -10,7 +10,7 @@ from rest_framework.exceptions import ParseError
 from drf_spectacular.utils import extend_schema_serializer
 
 from access.functions.permissions import permission_queryset
-from access.models.role import Role
+from centurion_erp.access.models import Role
 from access.serializers.organization import TenantBaseSerializer
 
 from api.serializers import common

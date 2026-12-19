@@ -18,7 +18,7 @@ from django.utils.log import configure_logging
 
 from tests.fixtures import *
 
-from access.models.tenant import Tenant
+from centurion_erp.access.models import Tenant
 
 
 

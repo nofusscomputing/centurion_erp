@@ -4,7 +4,7 @@ from django.apps import apps
 from django.db import models
 
 from access.fields import AutoLastModifiedField
-from access.models.entity import Entity
+from centurion_erp.access.models import Entity
 
 from core import exceptions as centurion_exceptions
 from core.classes.badge import Badge

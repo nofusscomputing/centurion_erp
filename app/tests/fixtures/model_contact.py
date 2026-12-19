@@ -2,7 +2,7 @@ import pytest
 
 from datetime import datetime
 
-from access.models.contact import Contact
+from centurion_erp.access.models import Contact
 from access.serializers.entity_contact import (
     BaseSerializer,
     ModelSerializer,

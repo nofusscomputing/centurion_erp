@@ -16,7 +16,7 @@ from centurion_erp.settings.models import AppSettings
 @depreciate(
     depreciated_in = '1.27.0',
     removed_in = '2.0',
-    replacement = 'access.models.company',
+    replacement = 'centurion_erp.access.models.company',
     skip_tests = True,
 )
 class Manufacturer(

@@ -1,6 +1,6 @@
 import pytest
 
-from access.models.person import Person
+from centurion_erp.access.models import Person
 
 
 

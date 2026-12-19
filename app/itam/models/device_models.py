@@ -4,7 +4,7 @@ from django.contrib.contenttypes.models import ContentType
 from django.db import models
 
 from access.fields import AutoLastModifiedField
-from access.models.company_base import (
+from centurion_erp.access.models import (
     Company
 )
 

@@ -1,6 +1,6 @@
 import pytest
 
-from access.models.company_base import Company
+from centurion_erp.access.models import Company
 
 
 

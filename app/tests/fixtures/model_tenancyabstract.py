@@ -1,6 +1,6 @@
 import pytest
 
-from access.models.tenancy_abstract import TenancyAbstractModel
+from centurion_erp.access.models import TenancyAbstractModel
 
 @pytest.fixture( scope = 'class')
 def model_tenancyabstract():

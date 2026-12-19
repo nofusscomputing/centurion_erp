@@ -6,7 +6,7 @@ from rest_framework.exceptions import (
     PermissionDenied
 )
 
-from access.models.tenancy import Tenant
+from centurion_erp.access.models import Tenant
 
 from api.permissions.common import CenturionObjectPermissions
 

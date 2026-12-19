@@ -20,7 +20,7 @@ from access.models import (    # pylint: disable=W0611:unused-import
 
 )
 
-from access.models.entity import (
+from centurion_erp.access.models import (
     Entity,
 )
 

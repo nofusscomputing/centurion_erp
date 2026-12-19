@@ -11,8 +11,8 @@ from access.fields import (
     AutoLastModifiedField
 )
 
-from access.models.tenant import Tenant
-from access.models.team import Team
+from centurion_erp.access.models import Tenant
+from centurion_erp.access.models import Team
 
 from centurion.lib.decorators import depreciate
 

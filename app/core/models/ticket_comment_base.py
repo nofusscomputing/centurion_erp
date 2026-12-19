@@ -10,7 +10,7 @@ from django.urls.exceptions import NoReverseMatch
 from rest_framework.reverse import reverse
 
 from access.fields import AutoCreatedField, AutoLastModifiedField
-from access.models.entity import Entity
+from centurion_erp.access.models import Entity
 
 from core import exceptions as centurion_exception
 from core.lib.slash_commands import SlashCommands

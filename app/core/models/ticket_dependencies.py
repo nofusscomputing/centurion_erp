@@ -1,7 +1,7 @@
 from django.core.exceptions import ValidationError
 from django.db import models
 
-from access.models.entity import Entity
+from centurion_erp.access.models import Entity
 
 from core.classes.icon import Icon
 from core.models.centurion import CenturionModel

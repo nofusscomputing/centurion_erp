@@ -8,8 +8,8 @@ from access.fields import (
     AutoLastModifiedField
 )
 
-from access.models.tenant import Tenant
-from access.models.tenancy import TenancyObject
+from centurion_erp.access.models import Tenant
+from centurion_erp.access.models import TenancyObject
 
 from centurion.lib.decorators import depreciate
 
@@ -20,7 +20,7 @@ from core import exceptions as centurion_exceptions
 @depreciate(
     depreciated_in = '1.21.0',
     removed_in = '2.0',
-    replacement = 'access.models.roles',
+    replacement = 'centurion_erp.access.models.roles',
     skip_tests = True,
 )
 class Team(Group, TenancyObject):    # pragma: no cover

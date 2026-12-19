@@ -9,8 +9,8 @@ from django.test import Client
 
 from rest_framework.reverse import reverse
 
-from access.models.role import Role
-from access.models.tenant import Tenant
+from centurion_erp.access.models import Role
+from centurion_erp.access.models import Tenant
 
 from centurion_erp.settings.models import AppSettings
 

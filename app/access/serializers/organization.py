@@ -4,7 +4,7 @@ from rest_framework import serializers
 
 from api.serializers.common import CommonModelSerializer
 
-from access.models.tenant import Tenant
+from centurion_erp.access.models import Tenant
 
 from centurion.serializers.user import UserBaseSerializer
 

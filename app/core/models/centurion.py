@@ -3,8 +3,8 @@ from django.core.exceptions import (
 )
 from django.db import models
 
-from access.fields import AutoCreatedField
-from access.models.tenancy_abstract import TenancyAbstractModel
+from centurion_erp.access.fields import AutoCreatedField
+from centurion_erp.access.models import TenancyAbstractModel
 
 from core.mixins.centurion import Centurion
 
