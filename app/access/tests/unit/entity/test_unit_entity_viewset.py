@@ -1,7 +1,7 @@
 import pytest
 import logging
 
-from access.viewsets.entity import (
+from centurion_erp.access.viewsets.entity import (
     Entity,
     NoDocsViewSet,
     ViewSet,

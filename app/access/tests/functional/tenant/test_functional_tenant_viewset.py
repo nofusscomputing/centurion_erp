@@ -2,7 +2,7 @@ import pytest
 
 from rest_framework.test import APIClient
 
-from access.viewsets.organization import (
+from centurion_erp.access.viewsets.organization import (
     ViewSet,
 )
 
