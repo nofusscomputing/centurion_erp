@@ -311,21 +311,21 @@ INSTALLED_APPS = [
     'django_filters',
     'social_django',
     'django_celery_results',
-    'core.apps.CoreConfig',
-    'access.apps.AccessConfig',
-    'itam.apps.ItamConfig',
-    'itim.apps.ItimConfig',
-    'assistance.apps.AssistanceConfig',
-    'settings.apps.SettingsConfig',
+    'centurion_erp.core',
+    'centurion_erp.access',
+    'centurion_erp.itam',
+    'centurion_erp.itim',
+    'centurion_erp.assistance',
+    'centurion_erp.settings',
     'drf_spectacular',
     'drf_spectacular_sidecar',
-    'config_management.apps.ConfigManagementConfig',
-    'project_management.apps.ProjectManagementConfig',
-    'devops.apps.DevOpsConfig',
-    'centurion_feature_flag.apps.CenturionFeatureFlagConfig',
-    'human_resources.apps.HumanResourcesConfig',
-    'itops.apps.ItOpsConfig',
-    'accounting.apps.AccountingConfig',
+    'centurion_erp.config_management',
+    'centurion_erp.project_management',
+    'centurion_erp.devops',
+    'centurion_erp.centurion_feature_flag',
+    'centurion_erp.human_resources',
+    'centurion_erp.itops',
+    'centurion_erp.accounting',
 ]
 
 MIDDLEWARE = [
@@ -339,10 +339,10 @@ MIDDLEWARE = [
     'django.middleware.clickjacking.XFrameOptionsMiddleware',
 
     'centurion.middleware.trace_calls.TraceCallsMiddleware',
-    'access.middleware.request.RequestTenancy',
-    'core.middleware.get_request.RequestMiddleware',
+    'centurion_erp.access.middleware.request.RequestTenancy',
+    'centurion_erp.core.middleware.get_request.RequestMiddleware',
     'centurion.middleware.timezone.TimezoneMiddleware',
-    'centurion_feature_flag.middleware.feature_flag.FeatureFlagMiddleware',
+    'centurion_erp.centurion_feature_flag.middleware.feature_flag.FeatureFlagMiddleware',
 ]
 
 
@@ -366,7 +366,7 @@ TEMPLATES = [
     },
 ]
 
-WSGI_APPLICATION = 'centurion.wsgi.application'
+WSGI_APPLICATION = 'centurion_erp.centurion.wsgi.application'
 
 
 # Database
@@ -439,7 +439,7 @@ API_ENABLED = True
 if API_ENABLED:
 
     INSTALLED_APPS += [
-    'api.apps.ApiConfig',
+    'centurion_erp.api',
 ]
 
     REST_FRAMEWORK = {
@@ -638,7 +638,7 @@ if METRICS_ENABLED:
 
     INSTALLED_APPS += [ 'django_prometheus', ]
 
-    MIDDLEWARE = [ 
+    MIDDLEWARE = [
         'django_prometheus.middleware.PrometheusBeforeMiddleware' 
     ] + MIDDLEWARE + [
         'django_prometheus.middleware.PrometheusAfterMiddleware',
