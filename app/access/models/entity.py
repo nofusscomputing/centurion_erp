@@ -2,7 +2,7 @@ from django.db import models
 
 from access.fields import AutoLastModifiedField
 
-from centurion_erp.core.models.centurion import CenturionModel
+from centurion_erp.centurion.models import CenturionModel
 
 
 
