@@ -13,9 +13,9 @@ from pytest_simplified.suites.attributes import ClassAttributesTestCases
 from pytest_simplified.suites.functions import ClassFunctionsTestCases
 
 from api.permissions.default import DefaultDenyPermission
-from access.models.tenant import Tenant as Organization, Tenant
-from access.models.team import Team
-from access.models.team_user import TeamUsers
+from centurion_erp.access.models import Tenant as Organization, Tenant
+from centurion_erp.access.models import Team
+from centurion_erp.access.models import TeamUsers
 
 from api.react_ui_metadata import ReactUIMetadata
 from api.viewsets.common.common import (
@@ -42,7 +42,7 @@ from api.viewsets.common.common import (
     # CommonPublicReadOnlyViewSet,
 )
 
-from settings.models.app_settings import AppSettings
+from centurion_erp.settings.models import AppSettings
 
 User = django.contrib.auth.get_user_model()
 

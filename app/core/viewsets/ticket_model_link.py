@@ -38,7 +38,7 @@ def spectacular_request_serializers( serializer_type = 'Model'):
                 serializer_name += '_' + str( model_name )
 
             serializer_module = importlib.import_module(
-                model._meta.app_label + '.serializers.' + str(
+                'centurion_erp.' + model._meta.app_label + '.serializers.' + str(
                     serializer_name
                 )
             )
@@ -233,7 +233,7 @@ class ViewSet( SubModelViewSet_ReWrite ):
 
 
         serializer_module = importlib.import_module(
-            self.model._meta.app_label + '.serializers.' + str(
+            'centurion_erp.' + self.model._meta.app_label + '.serializers.' + str(
                 serializer_name
             )
         )

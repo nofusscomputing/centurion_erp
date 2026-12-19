@@ -4,12 +4,12 @@ from django.apps import apps
 from django.db import models
 
 from access.fields import AutoLastModifiedField
-from access.models.entity import Entity
+from centurion_erp.access.models import Entity
 
 from core import exceptions as centurion_exceptions
 from core.classes.badge import Badge
 from core.lib.slash_commands import SlashCommands
-from core.models.centurion import CenturionModel
+from centurion_erp.centurion.models.centurion import CenturionModel
 from core.models.ticket.ticket_category import TicketCategory
 from core.models.ticket.ticket_enum_values import TicketValues
 

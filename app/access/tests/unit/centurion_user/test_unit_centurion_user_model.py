@@ -6,7 +6,7 @@ from django.contrib.auth.models import ContentType, Permission
 from pytest_simplified.suites.attributes import ClassAttributesTestCases
 from pytest_simplified.suites.functions import ClassFunctionsTestCases
 
-from access.models.tenant import Tenant
+from centurion_erp.access.models import Tenant
 
 
 

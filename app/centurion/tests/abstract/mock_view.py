@@ -1,7 +1,7 @@
 
 import django
 
-from settings.models.app_settings import AppSettings
+from centurion_erp.settings.models import AppSettings
 
 User = django.contrib.auth.get_user_model()
 

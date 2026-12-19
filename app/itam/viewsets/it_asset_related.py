@@ -197,7 +197,7 @@ class ViewSet( ModelViewSet ):
         serializer_name = self.model._meta.model_name
 
         serializer_module = importlib.import_module(
-            name = self.model._meta.app_label + '.serializers.' + str(
+            name = 'centurion_erp.' + self.model._meta.app_label + '.serializers.' + str(
                 serializer_name
             )
         )

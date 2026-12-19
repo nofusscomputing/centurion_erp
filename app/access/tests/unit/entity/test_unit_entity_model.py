@@ -2,7 +2,7 @@ import pytest
 
 from django.db import models
 
-from access.models.entity import Entity
+from centurion_erp.access.models import Entity
 
 from core.tests.unit.centurion_abstract.test_unit_centurion_abstract_model import (
     CenturionAbstractTenancyModelInheritedCases

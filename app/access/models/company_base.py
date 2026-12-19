@@ -2,9 +2,9 @@ from django.conf import settings
 from django.core.exceptions import ValidationError
 from django.db import models
 
-from access.models.entity import Entity
+from centurion_erp.access.models.entity import Entity
 
-from settings.models.app_settings import AppSettings
+from centurion_erp.settings.models import AppSettings
 
 
 

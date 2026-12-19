@@ -5,7 +5,7 @@ from django.db import models
 
 from drf_spectacular.utils import extend_schema, extend_schema_view, OpenApiParameter, OpenApiTypes, OpenApiResponse, PolymorphicProxySerializer
 
-from access.permissions.super_user import SuperUserPermissions
+from centurion_erp.access.permissions.super_user import SuperUserPermissions
 
 from api.viewsets.common.tenancy import SubModelViewSet
 
@@ -37,7 +37,7 @@ def spectacular_request_serializers( serializer_type = 'Model'):
 
 
             serializer_module = importlib.import_module(
-                model._meta.app_label + '.serializers.' + str(
+                'centurion_erp.' + model._meta.app_label + '.serializers.' + str(
                     serializer_name
                 )
             )

@@ -1,6 +1,6 @@
 import pytest
 
-from access.viewsets.organization import (
+from centurion_erp.access.viewsets.organization import (
     Tenant,
     ViewSet,
 )

@@ -1,6 +1,6 @@
 import pytest
 
-from access.viewsets.role import (
+from centurion_erp.access.viewsets.role import (
     Role,
     ViewSet,
 )

@@ -7,7 +7,7 @@ from rest_framework.exceptions import (
     PermissionDenied,
 )
 
-from access.permissions.tenancy import TenancyPermissions
+from centurion_erp.access.permissions.tenancy import TenancyPermissions
 
 from api.tests.unit.permissions.test_unit_common_object_permission import (
     CenturionObjectPermissionInheritedCases,
@@ -44,7 +44,7 @@ class TenancyPermissionsTestCases(
     def test_class_inherits_mixin_tenancy_permission(self, test_class):
         """Class Inheritence check
 
-        Class must inherit from `access.mixins.permissions.TenancyPermissions`
+        Class must inherit from `centurion_erp.access.mixins.permissions.TenancyPermissions`
         """
 
         assert issubclass(test_class, TenancyPermissions)

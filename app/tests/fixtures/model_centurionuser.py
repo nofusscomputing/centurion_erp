@@ -2,7 +2,7 @@ import pytest
 
 from datetime import datetime
 
-from access.models.centurion_user import CenturionUser
+from centurion_erp.access.models import CenturionUser
 
 
 

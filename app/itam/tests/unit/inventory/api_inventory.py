@@ -12,9 +12,9 @@ from django.test.utils import override_settings
 
 from unittest.mock import patch
 
-from access.models.tenant import Tenant as Organization
-from access.models.team import Team
-from access.models.team_user import TeamUsers
+from centurion_erp.access.models import Tenant as Organization
+from centurion_erp.access.models import Team
+from centurion_erp.access.models import TeamUsers
 
 # from api.views.mixin import OrganizationPermissionAPI
 from api.serializers.inventory import Inventory
@@ -25,7 +25,7 @@ from itam.models import OperatingSystem, SoftwareCategory
 from itam.models import Software, SoftwareVersion
 from itam.tasks.inventory import process_inventory
 
-from settings.models.user_settings import UserSettings
+from centurion_erp.settings.models import UserSettings
 
 User = django.contrib.auth.get_user_model()
 

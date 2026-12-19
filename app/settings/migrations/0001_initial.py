@@ -8,7 +8,7 @@ from django.db import migrations, models
 
 from django.contrib.auth import get_user_model
 
-from settings.models.user_settings import UserSettings
+from centurion_erp.settings.models import UserSettings
 
 
 def add_user_settings(apps, schema_editor):

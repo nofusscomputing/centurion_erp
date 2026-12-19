@@ -4,7 +4,7 @@ from rest_framework.exceptions import (
     NotAuthenticated,
 )
 
-from access.permissions.super_user import (
+from centurion_erp.access.permissions.super_user import (
     SuperUserPermissions,
 )
 

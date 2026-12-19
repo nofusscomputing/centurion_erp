@@ -3,7 +3,7 @@ import pytest
 
 from django.test import TestCase
 
-from access.models.entity import Entity
+from centurion_erp.access.models import Entity
 
 from api.tests.abstract.test_metadata_functional import MetadataAttributesFunctional
 

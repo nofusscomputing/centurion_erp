@@ -7,11 +7,11 @@ from datetime import datetime, timedelta
 from django.shortcuts import reverse
 from django.test import TestCase, Client
 
-from access.models.tenant import Tenant as Organization
+from centurion_erp.access.models import Tenant as Organization
 
 from api.models.tokens import AuthToken
 
-from settings.models.user_settings import UserSettings
+from centurion_erp.settings.models import UserSettings
 
 User = django.contrib.auth.get_user_model()
 

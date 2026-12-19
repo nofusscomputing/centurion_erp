@@ -4,9 +4,9 @@ import pytest
 from django.contrib.auth.models import Permission
 from django.contrib.contenttypes.models import ContentType
 
-from access.models.tenant import Tenant as Organization
-from access.models.team import Team
-from access.models.team_user import TeamUsers
+from centurion_erp.access.models import Tenant as Organization
+from centurion_erp.access.models import Team
+from centurion_erp.access.models import TeamUsers
 
 from rest_framework.exceptions import ValidationError
 
@@ -17,7 +17,7 @@ from core.models.ticket.ticket_category import TicketCategory
 from project_management.models.projects import Project
 from project_management.models.project_milestone import ProjectMilestone
 
-from settings.models.app_settings import AppSettings
+from centurion_erp.settings.models import AppSettings
 
 User = django.contrib.auth.get_user_model()
 

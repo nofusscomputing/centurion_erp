@@ -1,10 +1,10 @@
+from django.apps import apps
+
 from rest_framework import serializers
 
 from drf_spectacular.utils import extend_schema_serializer
 
 from api.serializers import common
-
-from centurion.models.meta import EntityAuditHistory # pylint: disable=E0401:import-error disable=E0611:no-name-in-module
 
 from core.serializers.centurionaudit import (
     BaseSerializer,
@@ -24,7 +24,7 @@ class ModelSerializer(
 
     class Meta:
 
-        model = EntityAuditHistory
+        model = apps.get_model(app_label = 'access', model_name = 'EntityAuditHistory')
 
         fields = [
             'id',

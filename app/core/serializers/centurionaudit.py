@@ -4,7 +4,7 @@ from drf_spectacular.utils import extend_schema_serializer
 
 from api.serializers import common
 
-from access.serializers.organization import TenantBaseSerializer
+from centurion_erp.access.serializers.organization import TenantBaseSerializer
 
 from centurion.serializers.content_type import (
     ContentTypeBaseSerializer

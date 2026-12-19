@@ -1,6 +1,6 @@
 import pytest
 
-from access.models.contact import Contact
+from centurion_erp.access.models import Contact
 from access.tests.unit.person.test_unit_person_viewset import (
     PersonViewsetInheritedCases
 )

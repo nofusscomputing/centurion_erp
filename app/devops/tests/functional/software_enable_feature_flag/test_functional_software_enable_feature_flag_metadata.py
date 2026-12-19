@@ -2,7 +2,7 @@ import pytest
 
 from django.test import TestCase
 
-from access.models.tenant import Tenant
+from centurion_erp.access.models import Tenant
 
 from api.tests.abstract.test_metadata_functional import MetadataAttributesFunctional
 

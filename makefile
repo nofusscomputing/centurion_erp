@@ -223,6 +223,7 @@ pip: prepare-python
 	echo "${BLUE}Syncing Python packages from repository requirements._dev.txt to Virtual Environment...${RESET}";
 	${ACTIVATE_VENV};
 	pip-sync requirements_dev.txt -vv;
+	python -m pip install -e .;
 	echo "${BLUE}    pip complete.${RESET}";
 
 

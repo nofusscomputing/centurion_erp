@@ -8,7 +8,7 @@ from api.tests.abstract.test_metadata_functional import (
 )
 
 
-from settings.models.user_settings import UserSettings
+from centurion_erp.settings.models import UserSettings
 
 
 

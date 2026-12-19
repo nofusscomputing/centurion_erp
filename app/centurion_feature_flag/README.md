@@ -94,7 +94,7 @@ urlpatterns = [
 
     re_path(r'^static/(?P<path>.*)$', serve,{'document_root': settings.STATIC_ROOT}, feature_flag = '2025-00003'),
 
-    path("some-path/", include("my_app.urls"), feature_flag = '2025-00002'),
+    path("some-path/", include("centurion_erp.my_app.urls"), feature_flag = '2025-00002'),
 
 ]
 

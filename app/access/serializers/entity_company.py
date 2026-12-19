@@ -1,12 +1,12 @@
 from drf_spectacular.utils import extend_schema_serializer
 
-from access.models.company_base import Company
+from centurion_erp.access.models import Company
 
-from access.serializers.entity import (
+from centurion_erp.access.serializers.entity import (
     BaseSerializer as BaseBaseSerializer,
     ModelSerializer as BaseModelSerializer,
 )
-from access.serializers.organization import TenantBaseSerializer
+from centurion_erp.access.serializers.organization import TenantBaseSerializer
 
 
 

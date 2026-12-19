@@ -4,7 +4,7 @@ from django.test import TestCase
 
 from api.tests.abstract.test_metadata_functional import MetadataAttributesFunctional
 
-from settings.models.external_link import ExternalLink
+from centurion_erp.settings.models import ExternalLink
 
 
 

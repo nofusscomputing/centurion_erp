@@ -136,7 +136,7 @@ class ModelNotesMetaModelTestCases(
         serializer_name: str =  'centurionmodelnote_' + str(model._meta.model_name).replace('centurionmodelnote', '')
 
         serializer_module = importlib.import_module(
-                    name = model._meta.app_label + '.serializers.' + str(
+                    name = 'centurion_erp.' + model._meta.app_label + '.serializers.' + str(
                         serializer_name
                     )
                 )

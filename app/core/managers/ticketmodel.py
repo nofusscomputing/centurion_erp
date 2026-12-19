@@ -1,8 +1,8 @@
 from django.contrib.auth.models import ContentType
 from django.db import models
 
-from access.managers.common import CommonManager
-from access.managers.tenancy import TenancyManager
+from centurion_erp.access.managers.common import CommonManager
+from centurion_erp.access.managers.tenancy import TenancyManager
 
 
 

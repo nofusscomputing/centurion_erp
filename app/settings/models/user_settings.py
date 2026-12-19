@@ -6,8 +6,8 @@ from django.db.models.signals import post_save
 from django.dispatch import receiver
 
 from access.fields import AutoLastModifiedField
-from access.managers.user import UserManager
-from access.models.tenant import Tenant
+from centurion_erp.access.managers.user import UserManager
+from centurion_erp.access.models import Tenant
 
 from core.models.centurion import CenturionModel
 

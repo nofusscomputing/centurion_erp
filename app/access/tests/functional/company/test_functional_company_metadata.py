@@ -2,7 +2,7 @@ import pytest
 
 from django.test import TestCase
 
-from access.models.company_base import Company
+from centurion_erp.access.models import Company
 from access.tests.functional.entity.test_functional_entity_metadata import (
     EntityMetadataInheritedCases
 )

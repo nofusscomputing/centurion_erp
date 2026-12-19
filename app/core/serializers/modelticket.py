@@ -8,7 +8,7 @@ from drf_spectacular.utils import extend_schema_serializer
 
 from api.serializers import common
 
-from access.serializers.organization import TenantBaseSerializer
+from centurion_erp.access.serializers.organization import TenantBaseSerializer
 
 from centurion.serializers.content_type import (
     ContentTypeBaseSerializer
@@ -124,7 +124,7 @@ class ModelSerializer(
         if serializer_module:    # Load and return the serialized data
 
             serializer_module = importlib.import_module(
-                name = serializer_module
+                name = 'centurion_erp.' + serializer_module
             )
 
             serializer = getattr(serializer_module, serializer_name, None)

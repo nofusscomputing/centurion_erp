@@ -12,7 +12,7 @@ from rest_framework.reverse import reverse
 from .ticket_enum_values import TicketValues
 
 from access.fields import AutoCreatedField, AutoLastModifiedField
-from access.models.tenancy import TenancyObject
+from centurion_erp.access.models import TenancyObject
 
 from centurion.lib.decorators import depreciate
 

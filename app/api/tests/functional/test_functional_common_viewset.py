@@ -9,8 +9,8 @@ from rest_framework.reverse import reverse
 from rest_framework.test import APIClient
 from rest_framework.permissions import OperandHolder
 
-from access.models.tenant import Tenant
-from access.models.role import Role
+from centurion_erp.access.models import Tenant
+from centurion_erp.access.models import Role
 from api.viewsets.common.common import (
     Create,
     Destroy,
@@ -31,7 +31,7 @@ from api.viewsets.common.common import (
     CommonReadOnlyListModelViewSet,
 )
 
-from settings.models.app_settings import AppSettings
+from centurion_erp.settings.models import AppSettings
 
 User = django.contrib.auth.get_user_model()
 

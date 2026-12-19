@@ -6,8 +6,8 @@ from django.conf import settings
 from django.contrib.auth.models import ContentType
 from django.db import migrations, models
 
-# from access.models.organization_history import Tenant, OrganizationHistory
-# from access.models.team_history import Team, TeamHistory
+# from centurion_erp.access.models import Tenant, OrganizationHistory
+# from centurion_erp.access.models import Team, TeamHistory
 
 # from assistance.models.knowledge_base_history import KnowledgeBase, KnowledgeBaseHistory
 # from assistance.models.knowledge_base_category_history import KnowledgeBaseCategory, KnowledgeBaseCategoryHistory
@@ -40,7 +40,7 @@ from django.db import migrations, models
 # from project_management.models.project_state_history import ProjectState, ProjectStateHistory
 # from project_management.models.project_type_history import ProjectType, ProjectTypeHistory
 
-# from settings.models.external_link_history import ExternalLink, ExternalLinkHistory
+# from centurion_erp.settings.models.external_link_history import ExternalLink, ExternalLinkHistory
 
 
 

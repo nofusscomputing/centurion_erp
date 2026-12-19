@@ -1,8 +1,8 @@
 from django.db import models
 
-from access.models.tenancy import Tenant
-from access.permissions.super_user import SuperUserPermissions
-from access.permissions.tenancy import TenancyPermissions
+from centurion_erp.access.models import Tenant
+from centurion_erp.access.permissions.super_user import SuperUserPermissions
+from centurion_erp.access.permissions.tenancy import TenancyPermissions
 
 
 

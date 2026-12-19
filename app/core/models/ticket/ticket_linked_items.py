@@ -5,7 +5,7 @@ from django.dispatch import receiver
 
 from rest_framework.reverse import reverse
 
-from access.models.tenancy import TenancyObject
+from centurion_erp.access.models import TenancyObject
 
 from assistance.models.knowledge_base import KnowledgeBase
 

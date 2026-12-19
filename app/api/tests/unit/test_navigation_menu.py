@@ -3,8 +3,8 @@ from django.contrib.auth.models import Group, Permission
 from django.contrib.contenttypes.models import ContentType
 from django.test import TestCase
 
-from access.models.role import Role
-from access.models.tenant import Tenant as Organization
+from centurion_erp.access.models import Role
+from centurion_erp.access.models import Tenant as Organization
 
 from api.react_ui_metadata import ReactUIMetadata
 

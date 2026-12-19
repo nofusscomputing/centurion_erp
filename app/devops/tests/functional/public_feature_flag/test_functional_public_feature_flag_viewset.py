@@ -9,8 +9,8 @@ from django.contrib.contenttypes.models import ContentType
 from django.shortcuts import reverse
 from django.test import Client, TestCase
 
-from access.models.role import Role
-from access.models.tenant import Tenant
+from centurion_erp.access.models import Role
+from centurion_erp.access.models import Tenant
 
 from api.tests.abstract.api_serializer_viewset import SerializerView
 
@@ -19,7 +19,7 @@ from devops.models.software_enable_feature_flag import SoftwareEnableFeatureFlag
 
 from itam.models import Software
 
-from settings.models.app_settings import AppSettings
+from centurion_erp.settings.models import AppSettings
 
 
 

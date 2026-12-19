@@ -10,7 +10,7 @@ from rest_framework.exceptions import (
 )
 from rest_framework.reverse import reverse
 
-from access.models.tenant import Tenant
+from centurion_erp.access.models import Tenant
 
 from core.mixins.centurion import Centurion
 from core import fields as centurion_field
