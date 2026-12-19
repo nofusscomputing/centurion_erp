@@ -7,7 +7,7 @@ from django.core.serializers.json import (
 from django.db import models
 from django.core.exceptions import ValidationError
 
-from core.models.centurion import (
+from ceturion_erp.centurion.models import (
     CenturionModel,
 )
 
