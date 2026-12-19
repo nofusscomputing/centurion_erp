@@ -130,7 +130,7 @@ class AuditHistoryMetaModelTestCases(
         serializer_name: str =  'centurionaudit_' + str(model._meta.model_name)[0:( len(model._meta.model_name) - len('audithistory') )]
 
         serializer_module = importlib.import_module(
-                    name = model._meta.app_label + '.serializers.' + str(
+                    name = 'centurion_erp.' + model._meta.app_label + '.serializers.' + str(
                         serializer_name
                     )
                 )

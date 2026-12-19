@@ -319,7 +319,7 @@ class ModelSerializer(
         if serializer_module:    # Load and return the serialized data
 
             serializer_module = importlib.import_module(
-                name = serializer_module
+                name = 'centurion_erp.' + serializer_module
             )
 
             serializer = getattr(serializer_module, serializer_name, None)

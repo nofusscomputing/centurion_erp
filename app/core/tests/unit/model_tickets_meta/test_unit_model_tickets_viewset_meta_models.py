@@ -127,7 +127,7 @@ class ModelTicketMetaModelsViewSetTestCases(
         model = request.cls.ticket_model_class
 
         serializer_module = importlib.import_module(
-            model._meta.app_label + '.serializers.' + str(
+            'centurion_erp.' + model._meta.app_label + '.serializers.' + str(
                 'modelticket' +
                 '_' +
                 model._meta.model_name
