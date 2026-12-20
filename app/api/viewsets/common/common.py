@@ -12,7 +12,7 @@ from rest_framework.response import Response
 from rest_framework.reverse import reverse
 from rest_framework import viewsets
 
-from centurion.logging import CenturionLogger
+from centurion_erp.centurion.logging import CenturionLogger
 from centurion_erp.core.mixins.centurion import Centurion
 
 from centurion_erp.api.permissions.default import DefaultDenyPermission

@@ -7,7 +7,7 @@ from django.db import models
 #     ValidationError
 # )
 
-from centurion.tests.unit_models import ModelTestCases
+from centurion_erp.centurion.tests.unit_models import ModelTestCases
 
 from centurion_erp.core.mixins.centurion import Centurion
 

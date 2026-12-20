@@ -8,7 +8,7 @@ from centurion_erp.access.tests.unit.entity.test_unit_entity_serializer import (
     EntitySerializerInheritedCases
 )
 
-from centurion.tests.abstract.mock_view import MockView
+from centurion_erp.centurion.tests.abstract.mock_view import MockView
 
 
 

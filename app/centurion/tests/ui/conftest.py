@@ -1,4 +1,4 @@
-from centurion.urls import urlpatterns
+from centurion_erp.centurion.urls import urlpatterns
 
 class Data:
 

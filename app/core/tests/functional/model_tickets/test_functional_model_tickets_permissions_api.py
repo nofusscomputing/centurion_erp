@@ -10,7 +10,7 @@ from centurion_erp.api.tests.functional.test_functional_permissions_api import (
     APIPermissionsInheritedCases
 )
 
-from centurion.tests.helpers import get_models
+from centurion_erp.centurion.tests.helpers import get_models
 
 from centurion_erp.core.models.model_tickets import ModelTicket, ModelTicketMetaModel
 

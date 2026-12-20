@@ -10,7 +10,7 @@ from centurion_erp.api.serializers import common
 
 from centurion_erp.access.serializers.organization import TenantBaseSerializer
 
-from centurion.serializers.content_type import (
+from centurion_erp.centurion.serializers.content_type import (
     ContentTypeBaseSerializer
 )
 from centurion_erp.core import fields as centurion_field

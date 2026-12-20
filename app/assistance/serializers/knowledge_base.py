@@ -5,8 +5,8 @@ from rest_framework.exceptions import ValidationError
 
 from centurion_erp.access.serializers.organization import TenantBaseSerializer
 
-from centurion.serializers.group import GroupBaseSerializer
-from centurion.serializers.user import UserBaseSerializer
+from centurion_erp.centurion.serializers.group import GroupBaseSerializer
+from centurion_erp.centurion.serializers.user import UserBaseSerializer
 
 from centurion_erp.api.serializers import common
 

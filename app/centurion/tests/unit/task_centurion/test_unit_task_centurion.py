@@ -9,8 +9,8 @@ from pytest_simplified.suites.functions import (
     ClassFunctionsTestCases
 )
 
-from centurion import celery_app
-from centurion.tasks import CenturionTask
+from centurion_erp.centurion import celery_app
+from centurion_erp.centurion.tasks import CenturionTask
 
 
 
@@ -214,7 +214,7 @@ class CenturionTaskPyTest(
     def test_task_exists_debug(self):
         """ Ensure debug task exists"""
 
-        assert 'centurion.celery.DebugTask' in celery_app.tasks
+        assert 'centurion_erp.centurion.celery.DebugTask' in celery_app.tasks
 
 
 

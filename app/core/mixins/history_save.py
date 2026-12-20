@@ -1,7 +1,7 @@
 # from django.contrib.auth.models import ContentType
 from django.db import models
 
-from centurion.lib.decorators import depreciate
+from centurion_erp.centurion.lib.decorators import depreciate
 
 
 

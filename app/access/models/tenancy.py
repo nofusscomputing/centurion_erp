@@ -7,7 +7,7 @@ from rest_framework.reverse import reverse
 from centurion_erp.access.managers.tenancy import TenancyManager
 from centurion_erp.access.models.tenant import Tenant
 
-from centurion.lib.decorators import depreciate
+from centurion_erp.centurion.lib.decorators import depreciate
 
 from centurion_erp.core import exceptions as centurion_exceptions
 from centurion_erp.core.mixins.history_save import SaveHistory

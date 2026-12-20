@@ -8,7 +8,7 @@ from django.db.models.signals import (
 )
 from django.dispatch import receiver
 
-from centurion.logging import CenturionLogger
+from centurion_erp.centurion.logging import CenturionLogger
 
 
 @receiver(post_migrate, dispatch_uid="centurion_user_add_entity")

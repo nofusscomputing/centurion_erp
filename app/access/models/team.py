@@ -11,7 +11,7 @@ from centurion_erp.access.fields import (
 from centurion_erp.access.models.tenant import Tenant
 from centurion_erp.access.models.tenancy import TenancyObject
 
-from centurion.lib.decorators import depreciate
+from centurion_erp.centurion.lib.decorators import depreciate
 
 from centurion_erp.core import exceptions as centurion_exceptions
 

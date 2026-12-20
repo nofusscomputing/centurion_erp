@@ -4,9 +4,9 @@ from rest_framework.reverse import reverse
 from centurion_erp.access.serializers.organization import TenantBaseSerializer
 
 from centurion_erp.api.serializers import common
-from centurion.serializers.user import UserBaseSerializer
+from centurion_erp.centurion.serializers.user import UserBaseSerializer
 
-from centurion.serializers.group import GroupBaseSerializer
+from centurion_erp.centurion.serializers.group import GroupBaseSerializer
 
 from centurion_erp.core import fields as centurion_field
 

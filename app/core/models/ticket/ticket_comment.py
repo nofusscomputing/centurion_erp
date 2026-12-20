@@ -10,7 +10,7 @@ from rest_framework.reverse import reverse
 from centurion_erp.access.fields import AutoCreatedField, AutoLastModifiedField
 from centurion_erp.access.models.tenancy import TenancyObject
 
-from centurion.lib.decorators import depreciate
+from centurion_erp.centurion.lib.decorators import depreciate
 
 from centurion_erp.core.lib.feature_not_used import FeatureNotUsed
 from centurion_erp.core.lib.slash_commands import SlashCommands

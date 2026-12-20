@@ -14,7 +14,7 @@ from centurion_erp.access.fields import (
 from centurion_erp.access.models.tenant import Tenant
 from centurion_erp.access.models.team import Team
 
-from centurion.lib.decorators import depreciate
+from centurion_erp.centurion.lib.decorators import depreciate
 
 from centurion_erp.core.lib.feature_not_used import FeatureNotUsed
 from centurion_erp.core.mixins.history_save import SaveHistory

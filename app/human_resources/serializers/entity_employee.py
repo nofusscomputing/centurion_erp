@@ -6,7 +6,7 @@ from centurion_erp.access.serializers.entity_contact import (
 )
 from centurion_erp.access.serializers.organization import TenantBaseSerializer
 
-from centurion.serializers.user import (
+from centurion_erp.centurion.serializers.user import (
     UserBaseSerializer,
 )
 

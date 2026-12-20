@@ -9,7 +9,7 @@ from django.core.exceptions import (
 from django.db import models
 from django.utils.timezone import now
 
-from centurion.helpers.merge_software import merge_software
+from centurion_erp.centurion.helpers.merge_software import merge_software
 
 from centurion_erp.core.classes.icon import Icon
 

@@ -15,8 +15,8 @@ from django.utils.timezone import now
 
 from centurion_erp.access.fields import AutoLastModifiedField
 
-from centurion.helpers.merge_software import merge_software
-from centurion.lib.decorators import depreciate
+from centurion_erp.centurion.helpers.merge_software import merge_software
+from centurion_erp.centurion.lib.decorators import depreciate
 
 from centurion_erp.core.classes.icon import Icon
 from centurion_erp.core.models.centurion import CenturionModel

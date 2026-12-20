@@ -6,10 +6,10 @@ from centurion_erp.api.serializers import common
 
 from centurion_erp.access.serializers.organization import TenantBaseSerializer
 
-from centurion.serializers.content_type import (
+from centurion_erp.centurion.serializers.content_type import (
     ContentTypeBaseSerializer
 )
-from centurion.serializers.user import UserBaseSerializer
+from centurion_erp.centurion.serializers.user import UserBaseSerializer
 
 from centurion_erp.core.models.audit import CenturionAudit
 

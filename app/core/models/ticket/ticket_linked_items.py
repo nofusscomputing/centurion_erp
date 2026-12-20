@@ -9,7 +9,7 @@ from centurion_erp.access.models.tenancy import TenancyObject
 
 from centurion_erp.assistance.models.knowledge_base import KnowledgeBase
 
-from centurion.lib.decorators import depreciate
+from centurion_erp.centurion.lib.decorators import depreciate
 
 from centurion_erp.core.lib.feature_not_used import FeatureNotUsed
 from centurion_erp.core.middleware.get_request import get_request

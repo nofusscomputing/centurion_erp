@@ -7,7 +7,7 @@ from django.contrib.auth.models import (
 from django.db import OperationalError, ProgrammingError
 from django.db.models import ObjectDoesNotExist, QuerySet
 
-from centurion.logging import CenturionLogger
+from centurion_erp.centurion.logging import CenturionLogger
 
 
 def permission_queryset():    # pragma: no cover

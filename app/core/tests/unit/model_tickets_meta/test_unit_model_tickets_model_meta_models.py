@@ -6,7 +6,7 @@ from django.apps import apps
 from django.conf import settings
 from django.db import models
 
-from centurion.tests.helpers import get_models
+from centurion_erp.centurion.tests.helpers import get_models
 
 from centurion_erp.core.models.model_tickets import ModelTicket
 from centurion_erp.core.tests.unit.model_tickets_meta.test_unit_model_tickets_model_meta import (

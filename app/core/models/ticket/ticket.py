@@ -14,7 +14,7 @@ from .ticket_enum_values import TicketValues
 from centurion_erp.access.fields import AutoCreatedField, AutoLastModifiedField
 from centurion_erp.access.models.tenancy import TenancyObject
 
-from centurion.lib.decorators import depreciate
+from centurion_erp.centurion.lib.decorators import depreciate
 
 from centurion_erp.core import exceptions as centurion_exceptions
 from centurion_erp.core.lib.feature_not_used import FeatureNotUsed

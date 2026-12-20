@@ -6,7 +6,7 @@ from centurion_erp.api.serializers.common import CommonModelSerializer
 
 from centurion_erp.access.models.tenant import Tenant
 
-from centurion.serializers.user import UserBaseSerializer
+from centurion_erp.centurion.serializers.user import UserBaseSerializer
 
 from centurion_erp.core import fields as centurion_field
 

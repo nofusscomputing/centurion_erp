@@ -9,7 +9,7 @@ from centurion_erp.api.viewsets import (
     index as v2
 )
 
-from centurion.viewsets.base import (
+from centurion_erp.centurion.viewsets.base import (
     index as base_index_v2,
     content_type as content_type_v2,
     group,

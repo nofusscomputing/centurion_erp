@@ -2,7 +2,7 @@ from drf_spectacular.utils import extend_schema_serializer
 
 from centurion_erp.access.serializers.organization import TenantBaseSerializer
 
-from centurion.models.meta import (    # pylint: disable=E0401:import-error disable=E0611:no-name-in-module
+from centurion_erp.centurion.models.meta import (    # pylint: disable=E0401:import-error disable=E0611:no-name-in-module
     ServiceTicket as ModelLinkedtoTicket
 )
 

@@ -238,7 +238,7 @@ for further information.
     ``` sh
     cd app;
 
-    PROMETHEUS_MULTIPROC_DIR=prometheus celery -A centurion worker -l INFO
+    PROMETHEUS_MULTIPROC_DIR=prometheus celery -A centurion_erp.centurion worker -l INFO
     ```
 
 - Launch rabbitMQ container for dev / testing

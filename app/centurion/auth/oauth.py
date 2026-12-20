@@ -3,7 +3,7 @@ from django.http import HttpResponseForbidden
 
 from social_core import backends
 
-from centurion.logging import CenturionLogger
+from centurion_erp.centurion.logging import CenturionLogger
 
 
 

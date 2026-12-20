@@ -4,7 +4,7 @@ from drf_spectacular.utils import extend_schema_serializer
 
 from centurion_erp.api.serializers import common
 
-from centurion.models.meta import ClusterTypeAuditHistory # pylint: disable=E0401:import-error disable=E0611:no-name-in-module
+from centurion_erp.centurion.models.meta import ClusterTypeAuditHistory # pylint: disable=E0401:import-error disable=E0611:no-name-in-module
 
 from centurion_erp.core.serializers.centurionaudit import (
     BaseSerializer,

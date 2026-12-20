@@ -7,7 +7,7 @@ from rest_framework.authentication import BaseAuthentication, get_authorization_
 
 from centurion_erp.api.models.tokens import AuthToken
 
-from centurion.logging import CenturionLogger
+from centurion_erp.centurion.logging import CenturionLogger
 
 # scheme.py
 from drf_spectacular.extensions import OpenApiAuthenticationExtension

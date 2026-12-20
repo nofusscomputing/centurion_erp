@@ -7,7 +7,7 @@ from centurion_erp.api.tests.unit.test_unit_serializer import (
     SerializerTestCases
 )
 
-from centurion.tests.abstract.mock_view import MockView
+from centurion_erp.centurion.tests.abstract.mock_view import MockView
 # from appsettings_management.serializers.app_settings import (
 #     appse,
 # )

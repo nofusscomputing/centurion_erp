@@ -7,7 +7,7 @@ from centurion_erp.access.tests.unit.managers.test_unit_tenancy_manager import (
     TenancyManagerInheritedCases
 )
 
-from centurion.tests.unit_models import ModelTestCases
+from centurion_erp.centurion.tests.unit_models import ModelTestCases
 
 
 @pytest.mark.unit

@@ -5,11 +5,11 @@ from django.conf import settings
 from django.db import models
 from django.utils.module_loading import import_string
 
-from centurion.tests.integration.test_integration_common import (
+from centurion_erp.centurion.tests.integration.test_integration_common import (
     IntegrationCommon
 )
 
-from centurion.tests.helpers import get_models
+from centurion_erp.centurion.tests.helpers import get_models
 
 from centurion_erp.core.mixins.centurion import Centurion
 from centurion_erp.core.models.model_tickets import ModelTicketMetaModel

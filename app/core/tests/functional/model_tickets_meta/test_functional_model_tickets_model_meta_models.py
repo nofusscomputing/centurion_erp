@@ -8,7 +8,7 @@ from django.core.exceptions import (
 from django.db import models
 from django.utils.module_loading import import_string
 
-from centurion.tests.helpers import get_models
+from centurion_erp.centurion.tests.helpers import get_models
 
 from centurion_erp.core.models.model_tickets import ModelTicketMetaModel
 from centurion_erp.core.tests.functional.model_tickets.test_functional_model_tickets_model import (

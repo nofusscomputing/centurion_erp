@@ -338,15 +338,15 @@ MIDDLEWARE = [
     'django.contrib.messages.middleware.MessageMiddleware',
     'django.middleware.clickjacking.XFrameOptionsMiddleware',
 
-    'centurion.middleware.trace_calls.TraceCallsMiddleware',
+    'centurion_erp.centurion.middleware.trace_calls.TraceCallsMiddleware',
     'centurion_erp.access.middleware.request.RequestTenancy',
     'centurion_erp.core.middleware.get_request.RequestMiddleware',
-    'centurion.middleware.timezone.TimezoneMiddleware',
+    'centurion_erp.centurion.middleware.timezone.TimezoneMiddleware',
     'centurion_erp.centurion_feature_flag.middleware.feature_flag.FeatureFlagMiddleware',
 ]
 
 
-ROOT_URLCONF = 'centurion.urls'
+ROOT_URLCONF = 'centurion_erp.centurion.urls'
 
 TEMPLATES = [
     {
@@ -366,7 +366,7 @@ TEMPLATES = [
     },
 ]
 
-WSGI_APPLICATION = 'centurion.wsgi.application'
+WSGI_APPLICATION = 'centurion_erp.centurion.wsgi.application'
 
 
 # Database
@@ -667,7 +667,7 @@ if SSO_ENABLED:
         'social_core.pipeline.social_auth.social_uid',
         'social_core.pipeline.social_auth.auth_allowed',    # added
         'social_core.pipeline.social_auth.social_user',
-        'centurion.auth.oauth.required_claim',
+        'centurion_erp.centurion.auth.oauth.required_claim',
         'social_core.pipeline.user.get_username',
         'social_core.pipeline.social_auth.associate_by_email',
         'social_core.pipeline.user.create_user',

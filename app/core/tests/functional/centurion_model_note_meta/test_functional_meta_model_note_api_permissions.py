@@ -5,7 +5,7 @@ from django.conf import settings
 from django.db import models
 from django.utils.module_loading import import_string
 
-from centurion.tests.helpers import get_models
+from centurion_erp.centurion.tests.helpers import get_models
 
 from centurion_erp.core.models.centurion_notes import CenturionModelNote
 
