@@ -37,6 +37,10 @@ class Command(BaseCommand):
 
         for app in settings.INSTALLED_APPS:
 
+            if str(app).startswith('centurion_erp.'):
+                app = app.replace('centurion_erp.', '')
+
+
             app = app.split('.')[0]
 
             if app in exclude_model_apps:
