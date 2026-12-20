@@ -3,7 +3,7 @@ from centurion_erp.centurion_feature_flag.urls.routers import DefaultRouter
 
 app_name = "hr"
 
-from human_resources.viewsets import index as HumanResourcesHome
+from centurion_erp.human_resources.viewsets import index as HumanResourcesHome
 
 router = DefaultRouter(trailing_slash=False)
 

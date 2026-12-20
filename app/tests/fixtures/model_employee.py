@@ -2,8 +2,8 @@ import pytest
 
 from datetime import datetime
 
-from human_resources.models.employee import Employee
-from human_resources.serializers.entity_employee import (
+from centurion_erp.human_resources.models.employee import Employee
+from centurion_erp.human_resources.serializers.entity_employee import (
     BaseSerializer,
     ModelSerializer,
     ViewSerializer,

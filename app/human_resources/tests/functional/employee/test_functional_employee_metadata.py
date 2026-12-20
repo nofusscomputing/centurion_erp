@@ -6,7 +6,7 @@ from centurion_erp.access.tests.functional.contact.test_functional_contact_metad
     ContactMetadataInheritedCases
 )
 
-from human_resources.models.employee import Employee
+from centurion_erp.human_resources.models.employee import Employee
 
 
 

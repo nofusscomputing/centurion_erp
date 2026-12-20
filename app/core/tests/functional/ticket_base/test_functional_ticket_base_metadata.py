@@ -2,7 +2,7 @@ import pytest
 
 from django.test import TestCase
 
-from human_resources.models.employee import (
+from centurion_erp.human_resources.models.employee import (
     Employee
 )
 

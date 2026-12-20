@@ -323,7 +323,7 @@ INSTALLED_APPS = [
     'centurion_erp.project_management',
     'centurion_erp.devops',
     'centurion_erp.centurion_feature_flag',
-    'human_resources.apps.HumanResourcesConfig',
+    'centurion_erp.human_resources',
     'itops.apps.ItOpsConfig',
     'accounting.apps.AccountingConfig',
 ]

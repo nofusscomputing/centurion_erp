@@ -10,7 +10,7 @@ from centurion.serializers.user import (
     UserBaseSerializer,
 )
 
-from human_resources.models.employee import Employee
+from centurion_erp.human_resources.models.employee import Employee
 
 
 
