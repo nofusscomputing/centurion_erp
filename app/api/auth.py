@@ -5,7 +5,7 @@ from django.conf import settings
 from rest_framework import exceptions
 from rest_framework.authentication import BaseAuthentication, get_authorization_header
 
-from api.models.tokens import AuthToken
+from centurion_erp.api.models.tokens import AuthToken
 
 from centurion.logging import CenturionLogger
 
@@ -13,7 +13,7 @@ from centurion.logging import CenturionLogger
 from drf_spectacular.extensions import OpenApiAuthenticationExtension
 
 class TokenScheme(OpenApiAuthenticationExtension):
-    target_class = "api.auth.TokenAuthentication"
+    target_class = "centurion_erp.api.auth.TokenAuthentication"
     name = "TokenAuthentication"
 
     def get_security_definition(self, auto_schema):

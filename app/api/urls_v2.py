@@ -5,7 +5,7 @@ from drf_spectacular.views import SpectacularAPIView, SpectacularSwaggerView
 
 from centurion_erp.centurion_feature_flag.urls.routers import DefaultRouter
 
-from api.viewsets import (
+from centurion_erp.api.viewsets import (
     index as v2
 )
 

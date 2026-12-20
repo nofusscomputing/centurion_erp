@@ -2,7 +2,7 @@ import pytest
 
 from django.test import TestCase
 
-from api.tests.abstract.test_metadata_functional import MetadataAttributesFunctional, MetaDataNavigationEntriesFunctional
+from centurion_erp.api.tests.abstract.test_metadata_functional import MetadataAttributesFunctional, MetaDataNavigationEntriesFunctional
 
 from centurion_erp.itam.models import ITAsset
 

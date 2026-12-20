@@ -1,7 +1,7 @@
 
 import pytest
 
-from api.tests.functional.viewset.test_functional_tenancy_viewset import (
+from centurion_erp.api.tests.functional.viewset.test_functional_tenancy_viewset import (
     SubModelViewSetInheritedCases
 )
 

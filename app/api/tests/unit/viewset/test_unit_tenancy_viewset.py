@@ -7,7 +7,7 @@ from centurion_erp.access.tests.unit.mixin_tenancy.test_unit_tenancy_permission_
     TenancyMixinInheritedCases
 )
 
-from api.tests.unit.test_unit_common_viewset import (
+from centurion_erp.api.tests.unit.test_unit_common_viewset import (
     CommonModelViewSetInheritedCases,
     CommonModelCreateViewSetInheritedCases,
     CommonModelListRetrieveDeleteViewSetInheritedCases,
@@ -18,7 +18,7 @@ from api.tests.unit.test_unit_common_viewset import (
     CommonReadOnlyListModelViewSetInheritedCases,
 
 )
-from api.viewsets.common.tenancy import (
+from centurion_erp.api.viewsets.common.tenancy import (
     ModelViewSet,
     ModelCreateViewSet,
     ModelListRetrieveDeleteViewSet,

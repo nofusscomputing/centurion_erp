@@ -439,7 +439,7 @@ API_ENABLED = True
 if API_ENABLED:
 
     INSTALLED_APPS += [
-    'api.apps.ApiConfig',
+    'centurion_erp.api',
 ]
 
     REST_FRAMEWORK = {

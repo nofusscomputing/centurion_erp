@@ -5,7 +5,7 @@ from django.test import Client
 
 from rest_framework.relations import Hyperlink
 
-from api.tests.functional.test_functional_api_fields import (
+from centurion_erp.api.tests.functional.test_functional_api_fields import (
     APIFieldsInheritedCases,
 )
 

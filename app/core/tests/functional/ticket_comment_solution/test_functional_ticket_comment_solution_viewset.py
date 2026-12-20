@@ -2,7 +2,7 @@
 import pytest
 import random
 
-from api.tests.functional.test_functional_common_viewset import (
+from centurion_erp.api.tests.functional.test_functional_common_viewset import (
     MockRequest
 )
 

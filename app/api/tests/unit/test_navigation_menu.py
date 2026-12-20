@@ -6,7 +6,7 @@ from django.test import TestCase
 from centurion_erp.access.models.role import Role
 from centurion_erp.access.models.tenant import Tenant as Organization
 
-from api.react_ui_metadata import ReactUIMetadata
+from centurion_erp.api.react_ui_metadata import ReactUIMetadata
 
 User = django.contrib.auth.get_user_model()
 

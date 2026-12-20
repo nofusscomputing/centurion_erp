@@ -3,7 +3,7 @@ from rest_framework.reverse import reverse
 
 from centurion_erp.access.serializers.organization import TenantBaseSerializer
 
-from api.serializers import common
+from centurion_erp.api.serializers import common
 
 from centurion_erp.core import exceptions as centurion_exception
 from centurion_erp.core.fields.badge import BadgeField

@@ -4,7 +4,7 @@ from drf_spectacular.utils import extend_schema_serializer
 
 from centurion_erp.access.serializers.organization import Organization, TenantBaseSerializer
 
-from api.serializers import common
+from centurion_erp.api.serializers import common
 
 from centurion_erp.core import exceptions as centurion_exceptions
 

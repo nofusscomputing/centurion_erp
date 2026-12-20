@@ -8,7 +8,7 @@ from centurion_erp.itam.serializers.softwareversion import (    # pylint: disabl
     ModelSerializer,
     ViewSerializer
 )
-from api.viewsets.common.tenancy import ModelViewSet
+from centurion_erp.api.viewsets.common.tenancy import ModelViewSet
 
 
 

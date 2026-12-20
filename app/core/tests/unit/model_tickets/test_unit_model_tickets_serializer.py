@@ -3,7 +3,7 @@ import pytest
 # from django.core.exceptions import ValidationError
 from rest_framework.serializers import ValidationError
 
-from api.tests.unit.test_unit_serializer import (
+from centurion_erp.api.tests.unit.test_unit_serializer import (
     SerializerTestCases
 )
 

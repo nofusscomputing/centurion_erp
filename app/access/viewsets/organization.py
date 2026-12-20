@@ -7,7 +7,7 @@ from centurion_erp.access.serializers.organization import (    # pylint: disable
     TenantViewSerializer
 )
 
-from api.viewsets.common.tenancy import ModelViewSet
+from centurion_erp.api.viewsets.common.tenancy import ModelViewSet
 
 
 

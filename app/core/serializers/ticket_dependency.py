@@ -4,7 +4,7 @@ from rest_framework import serializers
 
 from centurion_erp.access.serializers.organization import TenantBaseSerializer
 
-from api.serializers import common
+from centurion_erp.api.serializers import common
 
 from centurion_erp.core.fields.icon import IconField
 from centurion_erp.core.serializers.ticketbase import BaseSerializer as TicketBaseSerializer

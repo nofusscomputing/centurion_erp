@@ -25,7 +25,7 @@ from centurion_erp.devops.serializers.git_repository.gitlab import (
     ViewSerializer as GitLabViewSerializer,
 )
 
-from api.viewsets.common.tenancy import (
+from centurion_erp.api.viewsets.common.tenancy import (
     SubModelViewSet_ReWrite,
 )
 

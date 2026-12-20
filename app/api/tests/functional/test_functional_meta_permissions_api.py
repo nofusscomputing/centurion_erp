@@ -4,10 +4,10 @@ from django.apps import apps
 from django.conf import settings
 from django.utils.module_loading import import_string
 
-from api.tests.functional.test_functional_exception_capture_api import (
+from centurion_erp.api.tests.functional.test_functional_exception_capture_api import (
     APIExceptionsInheritedCases
 )
-from api.tests.functional.test_functional_permissions_api import (
+from centurion_erp.api.tests.functional.test_functional_permissions_api import (
     APIPermissionsInheritedCases
 )
 
@@ -103,7 +103,7 @@ for centurion_model in get_models(
     try:
 
         additional_testcases = import_string(
-            centurion_model._meta.app_label + '.tests.functional.additional_' +
+            dotted_path = 'centurion_erp.' + centurion_model._meta.app_label + '.tests.functional.additional_' +
             centurion_model._meta.model_name + '_permissions_api.AdditionalTestCases'
         )
 
@@ -116,7 +116,7 @@ for centurion_model in get_models(
         cls_name,
         inc_classes,
         {
-            '__module__': 'api.tests.functional.test_functional_meta_permissions_api',
+            '__module__': 'centurion_erp.api.tests.functional.test_functional_meta_permissions_api',
             '__qualname__': cls_name,
             'model': make_fixture_with_args(
                 arg_names = ['model_' + str(centurion_model._meta.model_name), 'clean_model_from_db' ],

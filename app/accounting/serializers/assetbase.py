@@ -7,7 +7,7 @@ from centurion_erp.access.serializers.organization import TenantBaseSerializer
 
 from centurion_erp.accounting.models.asset_base import AssetBase
 
-from api.serializers import common
+from centurion_erp.api.serializers import common
 
 
 

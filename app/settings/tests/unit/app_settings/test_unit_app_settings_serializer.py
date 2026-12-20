@@ -2,8 +2,8 @@ import pytest
 
 from django.db import models
 
-from api.serializers.common import CommonModelSerializer
-from api.tests.unit.test_unit_serializer import (
+from centurion_erp.api.serializers.common import CommonModelSerializer
+from centurion_erp.api.tests.unit.test_unit_serializer import (
     SerializerTestCases
 )
 

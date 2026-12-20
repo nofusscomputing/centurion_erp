@@ -2,7 +2,7 @@ from datetime import datetime
 
 from drf_spectacular.utils import extend_schema, extend_schema_view, OpenApiResponse
 
-from api.viewsets.common.public import PublicReadOnlyViewSet
+from centurion_erp.api.viewsets.common.public import PublicReadOnlyViewSet
 
 from centurion_erp.devops.models.check_ins import CheckIn
 from centurion_erp.devops.serializers.public_feature_flag import (

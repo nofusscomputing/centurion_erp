@@ -1,6 +1,6 @@
 import pytest
 
-from api.tests.unit.viewset.test_unit_authenticated_viewset import (
+from centurion_erp.api.tests.unit.viewset.test_unit_authenticated_viewset import (
     AuthUserReadOnlyModelViewSetInheritedCases
 )
 

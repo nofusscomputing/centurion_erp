@@ -8,7 +8,7 @@ from centurion_erp.core.serializers.celery_log import (    # pylint: disable=W06
     TaskResultViewSerializer
 )
 
-from api.viewsets.common.authenticated import AuthUserReadOnlyModelViewSet
+from centurion_erp.api.viewsets.common.authenticated import AuthUserReadOnlyModelViewSet
 
 
 

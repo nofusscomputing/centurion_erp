@@ -24,7 +24,7 @@ from centurion_erp.access.models.entity import (
     Entity,
 )
 
-from api.viewsets.common.tenancy import (
+from centurion_erp.api.viewsets.common.tenancy import (
     SubModelViewSet_ReWrite,
 )
 

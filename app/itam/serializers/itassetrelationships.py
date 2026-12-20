@@ -8,7 +8,7 @@ from centurion_erp.access.serializers.entity_company import (
     BaseSerializer as CompanyBaseSerializer,
 )
 
-from api.serializers import common
+from centurion_erp.api.serializers import common
 
 from centurion_erp.itam.models import ITAssetRelationships
 

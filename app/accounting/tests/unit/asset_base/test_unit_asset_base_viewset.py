@@ -6,7 +6,7 @@ from centurion_erp.accounting.viewsets.asset import (
     ViewSet,
 )
 
-from api.tests.unit.viewset.test_unit_tenancy_viewset import SubModelViewSetInheritedCases
+from centurion_erp.api.tests.unit.viewset.test_unit_tenancy_viewset import SubModelViewSetInheritedCases
 
 
 

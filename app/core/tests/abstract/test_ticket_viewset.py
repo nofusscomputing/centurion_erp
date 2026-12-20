@@ -10,8 +10,8 @@ from centurion_erp.access.models.tenant import Tenant as Organization
 from centurion_erp.access.models.team import Team
 from centurion_erp.access.models.team_user import TeamUsers
 
-from api.tests.abstract.api_permissions_viewset import APIPermissions
-from api.tests.abstract.api_serializer_viewset import SerializersTestCases
+from centurion_erp.api.tests.abstract.api_permissions_viewset import APIPermissions
+from centurion_erp.api.tests.abstract.api_serializer_viewset import SerializersTestCases
 
 from centurion_erp.core.models.ticket.ticket import Ticket
 

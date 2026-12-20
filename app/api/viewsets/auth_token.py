@@ -2,12 +2,12 @@ from rest_framework.reverse import reverse
 
 from drf_spectacular.utils import extend_schema, extend_schema_view, OpenApiResponse
 
-from api.viewsets.common.user import (
+from centurion_erp.api.viewsets.common.user import (
     ModelCreateViewSet,
     ModelListRetrieveDeleteViewSet,
 )
 
-from api.serializers.auth_token import (    # pylint: disable=W0611:unused-import
+from centurion_erp.api.serializers.auth_token import (    # pylint: disable=W0611:unused-import
     AuthToken,
     AuthTokenModelSerializer,
     AuthTokenViewSerializer,

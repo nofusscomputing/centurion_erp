@@ -9,8 +9,8 @@ from drf_spectacular.utils import extend_schema_serializer
 from centurion_erp.access.serializers.entity import BaseSerializer as EntityBaseSerializer
 from centurion_erp.access.serializers.organization import TenantBaseSerializer
 
-from api.serializers import common
-from api.exceptions import UnknownTicketType
+from centurion_erp.api.serializers import common
+from centurion_erp.api.exceptions import UnknownTicketType
 
 
 from centurion_erp.core import exceptions as centurion_exceptions

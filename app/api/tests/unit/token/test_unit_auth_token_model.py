@@ -10,7 +10,7 @@ from centurion_erp.access.tests.unit.managers.test_unit_user_manager import (
     UserManagerInheritedCases
 )
 
-from api.models.tokens import AuthToken
+from centurion_erp.api.models.tokens import AuthToken
 
 from centurion_erp.core.tests.unit.mixin_centurion.test_unit_centurion_mixin import CenturionMixnInheritedCases
 

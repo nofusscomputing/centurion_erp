@@ -4,8 +4,8 @@ import random
 from rest_framework.reverse import reverse
 from rest_framework.test import APIClient
 
-from api.tests.functional.test_functional_common_viewset import MockRequest
-from api.tests.functional.viewset.test_functional_user_viewset import (
+from centurion_erp.api.tests.functional.test_functional_common_viewset import MockRequest
+from centurion_erp.api.tests.functional.viewset.test_functional_user_viewset import (
     ModelRetrieveUpdateViewSetInheritedCases
 )
 

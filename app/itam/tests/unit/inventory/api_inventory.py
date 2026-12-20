@@ -16,8 +16,8 @@ from centurion_erp.access.models.tenant import Tenant as Organization
 from centurion_erp.access.models.team import Team
 from centurion_erp.access.models.team_user import TeamUsers
 
-# from api.views.mixin import OrganizationPermissionAPI
-from api.serializers.inventory import Inventory
+# from centurion_erp.api.views.mixin import OrganizationPermissionAPI
+from centurion_erp.api.serializers.inventory import Inventory
 
 from centurion_erp.itam.models.device import Device, DeviceOperatingSystem, DeviceSoftware
 from centurion_erp.itam.models import OperatingSystemVersion

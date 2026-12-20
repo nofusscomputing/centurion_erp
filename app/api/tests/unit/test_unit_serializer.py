@@ -3,7 +3,7 @@ import pytest
 
 from unittest.mock import PropertyMock
 
-from api.serializers.common import CommonModelSerializer
+from centurion_erp.api.serializers.common import CommonModelSerializer
 
 from centurion.tests.abstract.mock_view import MockView
 

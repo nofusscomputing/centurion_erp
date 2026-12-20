@@ -38,9 +38,9 @@ if settings.API_ENABLED:
 
     urlpatterns += [
 
-        path("api", include("api.urls", namespace = 'v1')),
+        path("api", include("centurion_erp.api.urls", namespace = 'v1')),
 
-        path("api/v2", include("api.urls_v2", namespace = 'v2')),
+        path("api/v2", include("centurion_erp.api.urls_v2", namespace = 'v2')),
 
     ]
 

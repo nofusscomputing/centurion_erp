@@ -11,7 +11,7 @@ from rest_framework.permissions import OperandHolder
 
 from centurion_erp.access.models.tenant import Tenant
 from centurion_erp.access.models.role import Role
-from api.viewsets.common.common import (
+from centurion_erp.api.viewsets.common.common import (
     Create,
     Destroy,
     List,

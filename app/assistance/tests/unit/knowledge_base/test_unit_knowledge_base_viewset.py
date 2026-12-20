@@ -1,6 +1,6 @@
 import pytest
 
-from api.tests.unit.viewset.test_unit_tenancy_viewset import ModelViewSetInheritedCases
+from centurion_erp.api.tests.unit.viewset.test_unit_tenancy_viewset import ModelViewSetInheritedCases
 
 from centurion_erp.assistance.viewsets.knowledge_base import (
     KnowledgeBase,

@@ -4,8 +4,8 @@ import random
 
 from dateutil.relativedelta import relativedelta
 
-from api.models.tokens import AuthToken
-from api.serializers.auth_token import (
+from centurion_erp.api.models.tokens import AuthToken
+from centurion_erp.api.serializers.auth_token import (
     AuthTokenBaseSerializer,
     AuthTokenModelSerializer,
     AuthTokenViewSerializer,

@@ -4,7 +4,7 @@ import pytest
 
 # from rest_framework.relations import Hyperlink
 
-# from api.tests.functional.test_functional_api_fields import (
+# from centurion_erp.api.tests.functional.test_functional_api_fields import (
 #     APIFieldsInheritedCases,
 # )
 from centurion_erp.core.tests.functional.model_tickets.test_functional_model_tickets_api_fields import (

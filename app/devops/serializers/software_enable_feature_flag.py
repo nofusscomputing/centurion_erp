@@ -4,7 +4,7 @@ from drf_spectacular.utils import extend_schema_serializer
 
 from centurion_erp.access.serializers.organization import TenantBaseSerializer
 
-from api.serializers import common
+from centurion_erp.api.serializers import common
 
 from centurion_erp.devops.models.software_enable_feature_flag import SoftwareEnableFeatureFlag
 

@@ -5,7 +5,7 @@ from rest_framework.permissions import OperandHolder
 from rest_framework.reverse import reverse
 from rest_framework.test import APIClient
 
-from api.tests.functional.test_functional_common_viewset import (
+from centurion_erp.api.tests.functional.test_functional_common_viewset import (
     CommonReadOnlyModelViewSetInheritedCases,
 )
 from centurion_erp.core.viewsets.celery_log import ViewSet

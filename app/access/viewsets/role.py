@@ -6,7 +6,7 @@ from centurion_erp.access.serializers.role import (
     ViewSerializer,
 )
 
-from api.viewsets.common.tenancy import ModelViewSet
+from centurion_erp.api.viewsets.common.tenancy import ModelViewSet
 
 
 

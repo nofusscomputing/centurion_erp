@@ -1,7 +1,7 @@
 import pytest
 import random
 
-from api.tests.unit.test_unit_common_viewset import MockRequest
+from centurion_erp.api.tests.unit.test_unit_common_viewset import MockRequest
 
 from centurion_erp.core.tests.unit.model_tickets.test_unit_model_tickets_viewset import (
     ModelTicketViewsetInheritedCases

@@ -15,7 +15,7 @@ from centurion_erp.access.models.tenant import Tenant as Organization
 from centurion_erp.access.models.team import Team
 from centurion_erp.access.models.team_user import TeamUsers
 
-from api.tests.abstract.api_fields import APICommonFields
+from centurion_erp.api.tests.abstract.api_fields import APICommonFields
 
 User = django.contrib.auth.get_user_model()
 

@@ -6,7 +6,7 @@ from centurion_erp.core.serializers.ticket_comment_category import (    # pylint
     TicketCommentCategoryViewSerializer
 )
 
-from api.viewsets.common.tenancy import ModelViewSet
+from centurion_erp.api.viewsets.common.tenancy import ModelViewSet
 
 
 

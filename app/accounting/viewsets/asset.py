@@ -12,7 +12,7 @@ from drf_spectacular.utils import (
 
 from centurion_erp.accounting.models.asset_base import AssetBase
 
-from api.viewsets.common.tenancy import SubModelViewSet_ReWrite
+from centurion_erp.api.viewsets.common.tenancy import SubModelViewSet_ReWrite
 
 
 

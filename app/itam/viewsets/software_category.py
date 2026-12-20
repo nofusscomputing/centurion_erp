@@ -5,7 +5,7 @@ from centurion_erp.itam.serializers.software_category import (    # pylint: disa
     SoftwareCategoryModelSerializer,
     SoftwareCategoryViewSerializer
 )
-from api.viewsets.common.tenancy import ModelViewSet
+from centurion_erp.api.viewsets.common.tenancy import ModelViewSet
 
 
 

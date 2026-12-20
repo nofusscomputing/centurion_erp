@@ -2,7 +2,7 @@ import pytest
 
 from django.db import models
 
-from api.tests.unit.viewset.test_unit_tenancy_viewset import ModelViewSetInheritedCases
+from centurion_erp.api.tests.unit.viewset.test_unit_tenancy_viewset import ModelViewSetInheritedCases
 
 from centurion_erp.itam.viewsets.operating_system_version import (
     OperatingSystem,

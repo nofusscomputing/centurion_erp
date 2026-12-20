@@ -12,7 +12,7 @@ from centurion_erp.access.models.tenant import Tenant as Organization
 from centurion_erp.access.models.team import Team
 from centurion_erp.access.models.team_user import TeamUsers
 
-from api.tests.abstract.api_fields import APITenancyObject
+from centurion_erp.api.tests.abstract.api_fields import APITenancyObject
 
 from centurion_erp.core.models.ticket.ticket_category import TicketCategory
 

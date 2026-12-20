@@ -5,7 +5,7 @@ from centurion_erp.access.viewsets.organization import (
     ViewSet,
 )
 
-from api.tests.unit.viewset.test_unit_tenancy_viewset import (
+from centurion_erp.api.tests.unit.viewset.test_unit_tenancy_viewset import (
     ModelViewSetInheritedCases
 )
 

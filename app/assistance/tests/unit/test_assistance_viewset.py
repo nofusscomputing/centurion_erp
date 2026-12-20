@@ -3,7 +3,7 @@ import pytest
 from django.shortcuts import reverse
 from django.test import Client, TestCase
 
-from api.tests.unit.viewset.test_unit_authenticated_viewset import IndexViewsetInheritedCases
+from centurion_erp.api.tests.unit.viewset.test_unit_authenticated_viewset import IndexViewsetInheritedCases
 
 from centurion_erp.assistance.viewsets.index import Index
 

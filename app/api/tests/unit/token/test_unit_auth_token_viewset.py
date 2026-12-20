@@ -2,12 +2,12 @@ import pytest
 
 from centurion_erp.access.permissions.user import UserPermissions
 
-from api.tests.unit.viewset.test_unit_user_viewset import (
+from centurion_erp.api.tests.unit.viewset.test_unit_user_viewset import (
     ModelCreateViewSetInheritedCases,
     ModelListRetrieveDeleteViewSetInheritedCases,
 )
 
-from api.viewsets.auth_token import (
+from centurion_erp.api.viewsets.auth_token import (
     AuthToken,
     ViewSet,
 )

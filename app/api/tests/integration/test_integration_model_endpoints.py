@@ -740,7 +740,7 @@ for centurion_model in get_models(
     try:
 
         additional_testcases = import_string(
-            centurion_model._meta.app_label + '.tests.integration.additional_' +
+            dotted_path = 'centurion_erp.' + centurion_model._meta.app_label + '.tests.integration.additional_' +
             centurion_model._meta.model_name + '_model_endpoints.AdditionalTestCases'
         )
 
@@ -751,7 +751,7 @@ for centurion_model in get_models(
 
 
     class_objects = {
-        '__module__': 'api.tests.integration.test_integration_model_endpoints',
+        '__module__': 'centurion_erp.api.tests.integration.test_integration_model_endpoints',
         '__qualname__': cls_name
     }
 

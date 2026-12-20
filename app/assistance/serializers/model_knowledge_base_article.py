@@ -2,7 +2,7 @@ from rest_framework import serializers
 
 from centurion_erp.access.serializers.organization import TenantBaseSerializer
 
-from api.serializers import common
+from centurion_erp.api.serializers import common
 
 from centurion_erp.assistance.models.model_knowledge_base_article import all_models, ModelKnowledgeBaseArticle
 from centurion_erp.assistance.serializers.knowledge_base import KnowledgeBaseBaseSerializer

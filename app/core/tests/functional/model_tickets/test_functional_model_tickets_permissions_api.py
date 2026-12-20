@@ -6,7 +6,7 @@ from django.db import models
 from django.test import Client
 from django.utils.module_loading import import_string
 
-from api.tests.functional.test_functional_permissions_api import (
+from centurion_erp.api.tests.functional.test_functional_permissions_api import (
     APIPermissionsInheritedCases
 )
 

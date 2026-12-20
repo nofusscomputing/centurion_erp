@@ -9,7 +9,7 @@ from drf_spectacular.utils import (
 
 from rest_framework.reverse import reverse
 
-from api.viewsets.common.tenancy import ModelViewSet
+from centurion_erp.api.viewsets.common.tenancy import ModelViewSet
 
 
 

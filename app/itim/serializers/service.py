@@ -3,7 +3,7 @@ from rest_framework.reverse import reverse
 
 from centurion_erp.access.serializers.organization import TenantBaseSerializer
 
-from api.serializers import common
+from centurion_erp.api.serializers import common
 
 from centurion_erp.itim.serializers.cluster import ClusterBaseSerializer
 from centurion_erp.itim.serializers.port import PortBaseSerializer

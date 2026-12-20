@@ -8,7 +8,7 @@ from rest_framework.exceptions import (
 
 from centurion_erp.access.models.tenancy import Tenant
 
-from api.permissions.common import CenturionObjectPermissions
+from centurion_erp.api.permissions.common import CenturionObjectPermissions
 
 from centurion_erp.core import exceptions as centurion_exceptions
 from centurion_erp.core.mixins.centurion import Centurion

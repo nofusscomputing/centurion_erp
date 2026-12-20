@@ -11,7 +11,7 @@ from drf_spectacular.utils import (
     PolymorphicProxySerializer
 )
 
-from api.viewsets.common.tenancy import SubModelViewSet_ReWrite
+from centurion_erp.api.viewsets.common.tenancy import SubModelViewSet_ReWrite
 
 from centurion_erp.core.models.model_tickets import ModelTicket
 

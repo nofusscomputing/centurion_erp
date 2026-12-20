@@ -5,7 +5,7 @@ from types import NoneType
 
 from django.db import models
 
-from api.tests.unit.viewset.test_unit_tenancy_viewset import (
+from centurion_erp.api.tests.unit.viewset.test_unit_tenancy_viewset import (
     ModelListRetrieveDeleteViewSetInheritedCases
 )
 
@@ -15,7 +15,7 @@ from centurion_erp.core.viewsets.ticket_dependency import (
     ViewSet
 )
 
-from api.tests.unit.test_unit_common_viewset import (
+from centurion_erp.api.tests.unit.test_unit_common_viewset import (
     MockRequest
 )
 

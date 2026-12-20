@@ -15,8 +15,8 @@ from rest_framework import viewsets
 from centurion.logging import CenturionLogger
 from centurion_erp.core.mixins.centurion import Centurion
 
-from api.permissions.default import DefaultDenyPermission
-from api.react_ui_metadata import ReactUIMetadata
+from centurion_erp.api.permissions.default import DefaultDenyPermission
+from centurion_erp.api.react_ui_metadata import ReactUIMetadata
 
 
 

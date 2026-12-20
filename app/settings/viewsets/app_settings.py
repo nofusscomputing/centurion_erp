@@ -1,6 +1,6 @@
 from drf_spectacular.utils import extend_schema, extend_schema_view, OpenApiResponse
 
-from api.viewsets.common.super_user import ModelRetrieveUpdateViewSet
+from centurion_erp.api.viewsets.common.super_user import ModelRetrieveUpdateViewSet
 
 from centurion_erp.settings.serializers.app_settings import (    # pylint: disable=W0611:unused-import
     AppSettings,

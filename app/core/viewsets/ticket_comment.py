@@ -7,7 +7,7 @@ from drf_spectacular.utils import extend_schema, extend_schema_view, OpenApiPara
 
 from centurion_erp.access.permissions.super_user import SuperUserPermissions
 
-from api.viewsets.common.tenancy import SubModelViewSet
+from centurion_erp.api.viewsets.common.tenancy import SubModelViewSet
 
 from centurion_erp.core.permissions.ticket import TicketPermission
 from centurion_erp.core.serializers.ticketcommentbase import ModelSerializer

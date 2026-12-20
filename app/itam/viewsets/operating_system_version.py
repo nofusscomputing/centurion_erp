@@ -8,7 +8,7 @@ from centurion_erp.itam.serializers.operatingsystemversion import (    # pylint:
     ModelSerializer as OperatingSystemVersionModelSerializer,
     ViewSerializer as OperatingSystemVersionViewSerializer
 )
-from api.viewsets.common.tenancy import ModelViewSet
+from centurion_erp.api.viewsets.common.tenancy import ModelViewSet
 
 
 

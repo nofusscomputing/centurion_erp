@@ -2,7 +2,7 @@ from rest_framework.reverse import reverse
 
 from rest_framework import serializers
 
-from api.serializers.common import CommonModelSerializer
+from centurion_erp.api.serializers.common import CommonModelSerializer
 
 from centurion_erp.access.models.tenant import Tenant
 

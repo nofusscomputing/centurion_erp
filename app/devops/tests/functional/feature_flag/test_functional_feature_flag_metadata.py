@@ -2,7 +2,7 @@ import pytest
 
 from django.test import TestCase
 
-from api.tests.abstract.test_metadata_functional import MetadataAttributesFunctional
+from centurion_erp.api.tests.abstract.test_metadata_functional import MetadataAttributesFunctional
 
 from centurion_erp.devops.models.feature_flag import FeatureFlag
 from centurion_erp.devops.models.software_enable_feature_flag import SoftwareEnableFeatureFlag

@@ -14,7 +14,7 @@ from rest_framework.reverse import reverse
 
 from centurion_erp.access.permissions.super_user import SuperUserPermissions
 
-from api.viewsets.common.tenancy import SubModelViewSet
+from centurion_erp.api.viewsets.common.tenancy import SubModelViewSet
 
 from centurion_erp.core.permissions.ticket import TicketPermission
 from centurion_erp.core.models.ticket_base import TicketBase

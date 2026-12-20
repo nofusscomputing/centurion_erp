@@ -11,7 +11,7 @@ from centurion_erp.itam.serializers.software import (
     ModelSerializer as SoftwareModelSerializer,
     ViewSerializer as SoftwareViewSerializer
 )
-from api.viewsets.common.tenancy import ModelViewSet
+from centurion_erp.api.viewsets.common.tenancy import ModelViewSet
 
 
 

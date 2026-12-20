@@ -9,7 +9,7 @@ from django.test import TestCase, Client
 
 from centurion_erp.access.models.tenant import Tenant as Organization
 
-from api.models.tokens import AuthToken
+from centurion_erp.api.models.tokens import AuthToken
 
 from centurion_erp.settings.models.user_settings import UserSettings
 

@@ -13,7 +13,7 @@ from centurion_erp.access.functions.permissions import permission_queryset
 from centurion_erp.access.models.role import Role
 from centurion_erp.access.serializers.organization import TenantBaseSerializer
 
-from api.serializers import common
+from centurion_erp.api.serializers import common
 
 from centurion.serializers.group import GroupBaseSerializer
 from centurion.serializers.permission import PermissionBaseSerializer

@@ -9,7 +9,7 @@ from centurion.tests.helpers import get_models
 
 from centurion_erp.core.models.centurion_notes import CenturionModelNote
 
-from api.tests.functional.test_functional_permissions_api import (
+from centurion_erp.api.tests.functional.test_functional_permissions_api import (
     APIPermissionsInheritedCases
 )
 

@@ -3,7 +3,7 @@ import pytest
 # from django.db import models
 # from types import NoneType
 
-from api.tests.unit.viewset.test_unit_tenancy_viewset import (
+from centurion_erp.api.tests.unit.viewset.test_unit_tenancy_viewset import (
     SubModelViewSetInheritedCases
 )
 from centurion_erp.core.models.ticket_comment_action import TicketCommentAction

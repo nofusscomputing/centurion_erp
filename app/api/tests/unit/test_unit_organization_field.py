@@ -1,6 +1,6 @@
 import pytest
 
-from api.serializers.common import CommonModelSerializer, OrganizationField
+from centurion_erp.api.serializers.common import CommonModelSerializer, OrganizationField
 
 
 

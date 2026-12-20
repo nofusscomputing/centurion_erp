@@ -6,7 +6,7 @@ from drf_spectacular.utils import extend_schema, extend_schema_view, OpenApiResp
 
 from rest_framework.response import Response
 
-from api.viewsets.common.tenancy import ModelCreateViewSet
+from centurion_erp.api.viewsets.common.tenancy import ModelCreateViewSet
 
 from centurion_erp.core import exceptions as centurion_exception
 from centurion_erp.core.http.common import Http

@@ -10,7 +10,7 @@ from centurion_erp.devops.serializers.git_group import (
     ViewSerializer,
 )
 
-from api.viewsets.common.tenancy import ModelViewSet
+from centurion_erp.api.viewsets.common.tenancy import ModelViewSet
 
 
 

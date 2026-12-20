@@ -2,7 +2,7 @@ import pytest
 
 from django.test import TestCase
 
-from api.tests.abstract.test_metadata_functional import (
+from centurion_erp.api.tests.abstract.test_metadata_functional import (
     MetadataAttributesFunctionalBase,
     MetadataAttributesFunctionalEndpoint
 )
