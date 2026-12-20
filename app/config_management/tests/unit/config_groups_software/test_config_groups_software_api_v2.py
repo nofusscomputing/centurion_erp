@@ -14,7 +14,7 @@ from centurion_erp.access.models.team_user import TeamUsers
 
 from api.tests.abstract.api_fields import APITenancyObject
 
-from config_management.models.groups import DeviceSoftware, ConfigGroups, ConfigGroupSoftware
+from centurion_erp.config_management.models.groups import DeviceSoftware, ConfigGroups, ConfigGroupSoftware
 
 from centurion_erp.itam.models import Software, SoftwareVersion
 

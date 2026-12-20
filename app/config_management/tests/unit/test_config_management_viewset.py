@@ -5,7 +5,7 @@ from django.test import Client, TestCase
 
 from api.tests.unit.viewset.test_unit_authenticated_viewset import IndexViewsetInheritedCases
 
-from config_management.viewsets.index import Index
+from centurion_erp.config_management.viewsets.index import Index
 
 
 @pytest.mark.skip(reason = 'see #895, tests being refactored')

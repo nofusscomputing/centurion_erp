@@ -344,7 +344,7 @@ class Device(
                     organization = self.organization,
                 )
 
-        from config_management.models.groups import ConfigGroupHosts
+        from centurion_erp.config_management.models.groups import ConfigGroupHosts
 
         ConfigGroupHosts.objects.filter(
             host = self.id,
@@ -444,7 +444,7 @@ class Device(
 
         config: dict = config
 
-        from config_management.models.groups import ConfigGroupHosts
+        from centurion_erp.config_management.models.groups import ConfigGroupHosts
 
         if self.id:
 

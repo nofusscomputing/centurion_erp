@@ -443,7 +443,7 @@ class ITAsset(
         #             organization = self.organization,
         #         )
 
-        # from config_management.models.groups import ConfigGroupHosts
+        # from centurion_erp.config_management.models.groups import ConfigGroupHosts
 
         # ConfigGroupHosts.objects.filter(
         #     host = self.id,

@@ -5,7 +5,7 @@ from django.test import TestCase
 
 from api.tests.abstract.test_metadata_functional import MetadataAttributesFunctional
 
-from config_management.models.groups import ConfigGroups, ConfigGroupSoftware
+from centurion_erp.config_management.models.groups import ConfigGroups, ConfigGroupSoftware
 
 from centurion_erp.itam.models import Software, SoftwareVersion
 

@@ -2,7 +2,7 @@
 
 import centurion_erp.access.fields
 import centurion_erp.access.models
-import config_management.models.groups
+import centurion_erp.config_management.models.groups
 import django.db.models.deletion
 import django.utils.timezone
 from django.db import migrations, models
@@ -26,7 +26,7 @@ class Migration(migrations.Migration):
                 ('created', centurion_erp.access.fields.AutoCreatedField(default=django.utils.timezone.now, editable=False)),
                 ('modified', centurion_erp.access.fields.AutoLastModifiedField(default=django.utils.timezone.now, editable=False)),
                 ('group', models.ForeignKey(on_delete=django.db.models.deletion.CASCADE, to='config_management.configgroups')),
-                ('host', models.ForeignKey(on_delete=django.db.models.deletion.CASCADE, to='itam.device', validators=[config_management.models.groups.ConfigGroupHosts.validate_host_no_parent_group])),
+                ('host', models.ForeignKey(on_delete=django.db.models.deletion.CASCADE, to='itam.device', validators=[centurion_erp.config_management.models.groups.ConfigGroupHosts.validate_host_no_parent_group])),
                 ('organization', models.ForeignKey(null=True, on_delete=django.db.models.deletion.CASCADE, to='access.organization', validators= [centurion_erp.access.models.tenancy.TenancyObject.validatate_organization_exists])),
             ],
             options={

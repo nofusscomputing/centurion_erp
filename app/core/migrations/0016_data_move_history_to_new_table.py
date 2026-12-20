@@ -12,9 +12,9 @@ from django.db import migrations, models
 # from centurion_erp.assistance.models.knowledge_base_history import KnowledgeBase, KnowledgeBaseHistory
 # from centurion_erp.assistance.models.knowledge_base_category_history import KnowledgeBaseCategory, KnowledgeBaseCategoryHistory
 
-# from config_management.models.config_groups_history import ConfigGroups, ConfigGroupsHistory
-# from config_management.models.config_groups_hosts_history import ConfigGroupHosts, ConfigGroupHostsHistory
-# from config_management.models.config_groups_software_history import ConfigGroupSoftware, ConfigGroupSoftwareHistory
+# from centurion_erp.config_management.models.config_groups_history import ConfigGroups, ConfigGroupsHistory
+# from centurion_erp.config_management.models.config_groups_hosts_history import ConfigGroupHosts, ConfigGroupHostsHistory
+# from centurion_erp.config_management.models.config_groups_software_history import ConfigGroupSoftware, ConfigGroupSoftwareHistory
 
 # from centurion_erp.core.models.history import History
 # from centurion_erp.core.models.manufacturer_history import Manufacturer, ManufacturerHistory

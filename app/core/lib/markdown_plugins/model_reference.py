@@ -67,7 +67,7 @@ def plugin(
 
             elif item_type == 'config_group':
 
-                from config_management.models.groups import ConfigGroups
+                from centurion_erp.config_management.models.groups import ConfigGroups
 
                 model = ConfigGroups
 

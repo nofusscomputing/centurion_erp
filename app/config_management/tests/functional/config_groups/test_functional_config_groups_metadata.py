@@ -5,7 +5,7 @@ from django.test import TestCase
 
 from api.tests.abstract.test_metadata_functional import MetadataAttributesFunctional, MetaDataNavigationEntriesFunctional
 
-from config_management.models.groups import ConfigGroups
+from centurion_erp.config_management.models.groups import ConfigGroups
 
 
 

@@ -2,7 +2,7 @@ import pytest
 
 from datetime import datetime
 
-from config_management.models.groups import ConfigGroupHosts
+from centurion_erp.config_management.models.groups import ConfigGroupHosts
 
 
 @pytest.fixture( scope = 'class')

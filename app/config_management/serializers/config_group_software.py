@@ -5,8 +5,8 @@ from centurion_erp.access.serializers.organization import TenantBaseSerializer
 
 from api.serializers import common
 
-from config_management.models.groups import ConfigGroupSoftware
-from config_management.serializers.config_group import ConfigGroups, ConfigGroupBaseSerializer
+from centurion_erp.config_management.models.groups import ConfigGroupSoftware
+from centurion_erp.config_management.serializers.config_group import ConfigGroups, ConfigGroupBaseSerializer
 
 from centurion_erp.itam.serializers.software import (
     BaseSerializer as SoftwareBaseSerializer
