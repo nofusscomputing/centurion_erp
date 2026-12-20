@@ -10,7 +10,7 @@ from api.tests.unit.test_unit_serializer import (
 )
 
 from centurion.tests.abstract.mock_view import MockView
-from project_management.serializers.project import (
+from centurion_erp.project_management.serializers.project import (
     Project,
 )
 

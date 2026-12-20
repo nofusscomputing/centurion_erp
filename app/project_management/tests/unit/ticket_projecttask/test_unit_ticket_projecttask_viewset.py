@@ -7,7 +7,7 @@ from centurion_erp.core.viewsets.ticket import (
     ViewSet,
 )
 
-from project_management.models.ticket_project_task import (
+from centurion_erp.project_management.models.ticket_project_task import (
     ProjectTaskTicket
 )
 

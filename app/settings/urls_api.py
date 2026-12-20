@@ -26,7 +26,7 @@ from centurion_erp.itim.viewsets import (
     port as port_v2,
 )
 
-from project_management.viewsets import (
+from centurion_erp.project_management.viewsets import (
     project_state,
     project_type,
 )

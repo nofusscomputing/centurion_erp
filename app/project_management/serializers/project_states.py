@@ -6,7 +6,7 @@ from api.serializers import common
 
 from centurion_erp.assistance.serializers.knowledge_base import KnowledgeBaseBaseSerializer
 
-from project_management.models.project_states import ProjectState
+from centurion_erp.project_management.models.project_states import ProjectState
 
 
 

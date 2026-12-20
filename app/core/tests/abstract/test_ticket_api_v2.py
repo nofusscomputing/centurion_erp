@@ -16,8 +16,8 @@ from api.tests.abstract.api_fields import APITenancyObject
 
 from centurion_erp.core.models.ticket.ticket_category import TicketCategory
 
-from project_management.models.projects import Project
-from project_management.models.project_milestone import ProjectMilestone
+from centurion_erp.project_management.models.projects import Project
+from centurion_erp.project_management.models.project_milestone import ProjectMilestone
 
 User = django.contrib.auth.get_user_model()
 

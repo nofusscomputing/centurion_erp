@@ -2,8 +2,8 @@ import pytest
 
 from datetime import datetime
 
-from project_management.models.project_types import ProjectType
-from project_management.serializers.project_type import (
+from centurion_erp.project_management.models.project_types import ProjectType
+from centurion_erp.project_management.serializers.project_type import (
     ProjectTypeBaseSerializer,
     ProjectTypeModelSerializer,
     ProjectTypeViewSerializer,

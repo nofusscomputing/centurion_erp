@@ -6,8 +6,8 @@ from centurion_erp.access.serializers.organization import TenantBaseSerializer
 
 from api.serializers import common
 
-from project_management.models.project_milestone import ProjectMilestone
-from project_management.serializers.project import Project, ProjectBaseSerializer
+from centurion_erp.project_management.models.project_milestone import ProjectMilestone
+from centurion_erp.project_management.serializers.project import Project, ProjectBaseSerializer
 
 
 

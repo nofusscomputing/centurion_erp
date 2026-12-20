@@ -14,8 +14,8 @@ from centurion_erp.core.models.ticket.ticket import Ticket
 from centurion_erp.core.models.ticket.ticket_category import TicketCategory
 
 
-from project_management.models.projects import Project
-from project_management.models.project_milestone import ProjectMilestone
+from centurion_erp.project_management.models.projects import Project
+from centurion_erp.project_management.models.project_milestone import ProjectMilestone
 
 from centurion_erp.settings.models.app_settings import AppSettings
 

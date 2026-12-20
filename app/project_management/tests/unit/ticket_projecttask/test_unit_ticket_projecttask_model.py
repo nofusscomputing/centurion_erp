@@ -4,7 +4,7 @@ from django.db import models
 
 from centurion_erp.core.tests.unit.ticket_base.test_unit_ticket_base_model import TicketBaseModelInheritedCases
 
-from project_management.models.ticket_project_task import ProjectTaskTicket
+from centurion_erp.project_management.models.ticket_project_task import ProjectTaskTicket
 
 
 

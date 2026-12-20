@@ -35,10 +35,10 @@ from django.db import migrations, models
 # from centurion_erp.itim.models.port_history import Port, PortHistory
 # from centurion_erp.itim.models.service_history import Service, ServiceHistory
 
-# from project_management.models.project_history import Project, ProjectHistory
-# from project_management.models.project_milestone_history import ProjectMilestone, ProjectMilestoneHistory
-# from project_management.models.project_state_history import ProjectState, ProjectStateHistory
-# from project_management.models.project_type_history import ProjectType, ProjectTypeHistory
+# from centurion_erp.project_management.models.project_history import Project, ProjectHistory
+# from centurion_erp.project_management.models.project_milestone_history import ProjectMilestone, ProjectMilestoneHistory
+# from centurion_erp.project_management.models.project_state_history import ProjectState, ProjectStateHistory
+# from centurion_erp.project_management.models.project_type_history import ProjectType, ProjectTypeHistory
 
 # from centurion_erp.settings.models.external_link_history import ExternalLink, ExternalLinkHistory
 

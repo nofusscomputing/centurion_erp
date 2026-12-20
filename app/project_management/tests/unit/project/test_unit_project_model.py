@@ -8,7 +8,7 @@ from centurion_erp.core.tests.unit.centurion_abstract.test_unit_centurion_abstra
     CenturionAbstractTenancyModelInheritedCases
 )
 
-from project_management.models.projects import Project
+from centurion_erp.project_management.models.projects import Project
 
 
 

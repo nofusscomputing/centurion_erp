@@ -3,7 +3,7 @@ from drf_spectacular.utils import extend_schema, extend_schema_view, OpenApiResp
 from centurion_erp.access.models.tenant import Tenant
 from api.viewsets.common.tenancy import ModelViewSet
 
-from project_management.serializers.project import (    # pylint: disable=W0611:unused-import
+from centurion_erp.project_management.serializers.project import (    # pylint: disable=W0611:unused-import
     Project,
     ProjectImportSerializer,
     ProjectModelSerializer,

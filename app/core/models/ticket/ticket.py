@@ -22,7 +22,7 @@ from centurion_erp.core.lib.slash_commands import SlashCommands
 from centurion_erp.core.middleware.get_request import get_request
 from centurion_erp.core.models.ticket.ticket_category import TicketCategory
 
-from project_management.models.project_milestone import Project, ProjectMilestone
+from centurion_erp.project_management.models.project_milestone import Project, ProjectMilestone
 
 
 

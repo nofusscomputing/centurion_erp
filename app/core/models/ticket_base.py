@@ -13,7 +13,7 @@ from centurion_erp.core.models.centurion import CenturionModel
 from centurion_erp.core.models.ticket.ticket_category import TicketCategory
 from centurion_erp.core.models.ticket.ticket_enum_values import TicketValues
 
-from project_management.models.project_milestone import Project, ProjectMilestone
+from centurion_erp.project_management.models.project_milestone import Project, ProjectMilestone
 
 
 

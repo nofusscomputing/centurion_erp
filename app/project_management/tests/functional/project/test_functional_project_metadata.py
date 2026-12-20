@@ -4,7 +4,7 @@ from django.test import TestCase
 
 from api.tests.abstract.test_metadata_functional import MetadataAttributesFunctional, MetaDataNavigationEntriesFunctional
 
-from project_management.models.projects import Project
+from centurion_erp.project_management.models.projects import Project
 
 
 

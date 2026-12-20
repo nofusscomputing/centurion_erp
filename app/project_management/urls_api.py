@@ -6,7 +6,7 @@ from centurion_erp.core.viewsets import (
     ticket
 )
 
-from project_management.viewsets import (
+from centurion_erp.project_management.viewsets import (
     index as project_management,
     project,
     project_milestone,

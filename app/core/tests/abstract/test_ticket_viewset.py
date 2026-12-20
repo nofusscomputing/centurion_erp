@@ -15,7 +15,7 @@ from api.tests.abstract.api_serializer_viewset import SerializersTestCases
 
 from centurion_erp.core.models.ticket.ticket import Ticket
 
-from project_management.models.projects import Project
+from centurion_erp.project_management.models.projects import Project
 
 from centurion_erp.settings.models.user_settings import UserSettings
 

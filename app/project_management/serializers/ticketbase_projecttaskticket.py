@@ -6,7 +6,7 @@ from centurion_erp.core.serializers.ticketbase import (
     ViewSerializer as TicketViewSerializer
 )
 
-from project_management.models.ticket_project_task import ProjectTaskTicket
+from centurion_erp.project_management.models.ticket_project_task import ProjectTaskTicket
 
 
 

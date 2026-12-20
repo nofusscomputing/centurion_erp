@@ -14,8 +14,8 @@ from centurion_erp.core.fields.badge import BadgeField
 from centurion_erp.core.models.ticket_base import TicketBase
 from centurion_erp.core.serializers.ticket_category import TicketCategoryBaseSerializer
 
-from project_management.serializers.project import ProjectBaseSerializer
-from project_management.serializers.project_milestone import ProjectMilestoneBaseSerializer
+from centurion_erp.project_management.serializers.project import ProjectBaseSerializer
+from centurion_erp.project_management.serializers.project_milestone import ProjectMilestoneBaseSerializer
 
 
 
