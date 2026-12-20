@@ -8,8 +8,8 @@ from api.serializers import common
 
 from centurion_erp.core.fields.badge import BadgeField
 
-from devops.models.git_repository.base import GitRepository
-from devops.serializers.git_group import BaseSerializer as GitGroupBaseSerializer
+from centurion_erp.devops.models.git_repository.base import GitRepository
+from centurion_erp.devops.serializers.git_group import BaseSerializer as GitGroupBaseSerializer
 
 
 @extend_schema_serializer(component_name = 'GitBaseSerializer')

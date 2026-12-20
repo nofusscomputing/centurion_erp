@@ -321,7 +321,7 @@ INSTALLED_APPS = [
     'drf_spectacular_sidecar',
     'centurion_erp.config_management',
     'centurion_erp.project_management',
-    'devops.apps.DevOpsConfig',
+    'centurion_erp.devops',
     'centurion_feature_flag.apps.CenturionFeatureFlagConfig',
     'human_resources.apps.HumanResourcesConfig',
     'itops.apps.ItOpsConfig',

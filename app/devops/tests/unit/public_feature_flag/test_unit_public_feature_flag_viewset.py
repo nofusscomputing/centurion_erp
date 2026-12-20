@@ -5,8 +5,8 @@ from rest_framework.reverse import reverse
 
 from api.tests.unit.viewset.test_unit_public_viewset import PublicReadOnlyViewSetInheritedCases
 
-from devops.models.software_enable_feature_flag import SoftwareEnableFeatureFlag
-from devops.viewsets.public_feature_flag import ViewSet
+from centurion_erp.devops.models.software_enable_feature_flag import SoftwareEnableFeatureFlag
+from centurion_erp.devops.viewsets.public_feature_flag import ViewSet
 
 from centurion_erp.itam.models import Software
 

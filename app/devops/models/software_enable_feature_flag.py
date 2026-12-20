@@ -8,7 +8,7 @@ from centurion_erp.access.fields import AutoLastModifiedField
 
 from centurion_erp.core.models.centurion import CenturionModel
 
-from devops.models.check_ins import CheckIn
+from centurion_erp.devops.models.check_ins import CheckIn
 
 
 

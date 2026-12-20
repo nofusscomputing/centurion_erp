@@ -4,12 +4,12 @@ from drf_spectacular.utils import extend_schema, extend_schema_view, OpenApiResp
 
 from api.viewsets.common.public import PublicReadOnlyViewSet
 
-from devops.models.check_ins import CheckIn
-from devops.serializers.public_feature_flag import (
+from centurion_erp.devops.models.check_ins import CheckIn
+from centurion_erp.devops.serializers.public_feature_flag import (
     FeatureFlag,
     ViewSerializer,
 )
-from devops.models.software_enable_feature_flag import SoftwareEnableFeatureFlag
+from centurion_erp.devops.models.software_enable_feature_flag import SoftwareEnableFeatureFlag
 
 from centurion_erp.core import exceptions as centurion_exceptions
 

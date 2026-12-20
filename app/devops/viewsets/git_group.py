@@ -4,7 +4,7 @@ from drf_spectacular.utils import (
     OpenApiResponse,
 )
 
-from devops.serializers.git_group import (
+from centurion_erp.devops.serializers.git_group import (
     GitGroup,
     ModelSerializer,
     ViewSerializer,

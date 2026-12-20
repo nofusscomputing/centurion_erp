@@ -5,7 +5,7 @@ from rest_framework.reverse import reverse
 
 from api.viewsets.common.authenticated import IndexViewset
 
-from devops.models.software_enable_feature_flag import SoftwareEnableFeatureFlag
+from centurion_erp.devops.models.software_enable_feature_flag import SoftwareEnableFeatureFlag
 
 
 

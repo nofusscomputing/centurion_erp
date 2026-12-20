@@ -9,7 +9,7 @@ from api.serializers import common
 from centurion_erp.core import exceptions as centurion_exceptions
 from centurion_erp.core.fields.badge import BadgeField
 
-from devops.models.git_group import GitGroup
+from centurion_erp.devops.models.git_group import GitGroup
 
 
 @extend_schema_serializer(component_name = 'GitGroupBaseSerializer')

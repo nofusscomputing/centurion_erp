@@ -4,7 +4,7 @@ from django.db import models
 
 from api.tests.unit.viewset.test_unit_tenancy_viewset import ModelViewSetInheritedCases
 
-from devops.viewsets.software_enable_feature_flag import (
+from centurion_erp.devops.viewsets.software_enable_feature_flag import (
     Software,
     SoftwareEnableFeatureFlag,
     ViewSet,

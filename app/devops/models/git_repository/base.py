@@ -5,7 +5,7 @@ from centurion_erp.access.fields import AutoLastModifiedField
 from centurion_erp.core import exceptions as centurion_exceptions
 from centurion_erp.core.models.centurion import CenturionModel
 
-from devops.models.git_group import GitGroup
+from centurion_erp.devops.models.git_group import GitGroup
 
 
 

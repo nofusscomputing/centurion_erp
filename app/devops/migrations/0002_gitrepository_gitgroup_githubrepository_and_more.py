@@ -2,7 +2,7 @@
 
 import centurion_erp.access.fields
 import centurion_erp.access.models.tenancy
-import devops.models.git_repository.base
+import centurion_erp.devops.models.git_repository.base
 import django.db.models.deletion
 import django.utils.timezone
 from django.db import migrations, models
@@ -23,7 +23,7 @@ class Migration(migrations.Migration):
                 ('id', models.AutoField(help_text='Primary key of the entry', primary_key=True, serialize=False, unique=True, verbose_name='ID')),
                 ('provider', models.IntegerField(choices=[(1, 'GitHub'), (2, 'GitLab')], help_text='Who is the git Provider', verbose_name='Provider')),
                 ('provider_id', models.IntegerField(help_text='Providers ID for this repository', unique=True, verbose_name='Provider ID')),
-                ('path', models.CharField(help_text='Path to this repository, not including the organization', max_length=80, unique=True, validators=[devops.models.git_repository.base.GitRepository.validation_path], verbose_name='path')),
+                ('path', models.CharField(help_text='Path to this repository, not including the organization', max_length=80, unique=True, validators=[centurion_erp.devops.models.git_repository.base.GitRepository.validation_path], verbose_name='path')),
                 ('name', models.CharField(help_text='Name of the repository', max_length=80, verbose_name='Name')),
                 ('description', models.TextField(blank=True, help_text='Repository Description', max_length=300, null=True, verbose_name='Description')),
                 ('created', centurion_erp.access.fields.AutoCreatedField(default=django.utils.timezone.now, editable=False, help_text='Date and time of creation', verbose_name='Created')),

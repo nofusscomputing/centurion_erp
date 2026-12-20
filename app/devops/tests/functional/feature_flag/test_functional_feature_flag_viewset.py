@@ -2,7 +2,7 @@ import pytest
 
 from api.tests.functional.viewset.test_functional_tenancy_viewset import ModelViewSetInheritedCases
 
-from devops.viewsets.feature_flag import (
+from centurion_erp.devops.viewsets.feature_flag import (
     ViewSet,
 )
 

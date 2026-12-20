@@ -6,8 +6,8 @@ from centurion_erp.core.tests.unit.centurion_abstract.test_unit_centurion_abstra
     CenturionAbstractTenancyModelInheritedCases
 )
 
-from devops.models.git_group import GitGroup
-from devops.models.git_repository.base import GitRepository
+from centurion_erp.devops.models.git_group import GitGroup
+from centurion_erp.devops.models.git_repository.base import GitRepository
 
 
 @pytest.mark.model_gitrepository

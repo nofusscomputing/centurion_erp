@@ -14,8 +14,8 @@ from centurion_erp.access.models.tenant import Tenant
 
 from api.tests.abstract.api_serializer_viewset import SerializerView
 
-from devops.models.feature_flag import FeatureFlag
-from devops.models.software_enable_feature_flag import SoftwareEnableFeatureFlag
+from centurion_erp.devops.models.feature_flag import FeatureFlag
+from centurion_erp.devops.models.software_enable_feature_flag import SoftwareEnableFeatureFlag
 
 from centurion_erp.itam.models import Software
 
