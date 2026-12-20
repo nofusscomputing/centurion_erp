@@ -1,4 +1,4 @@
-from centurion_feature_flag.urls.routers import DefaultRouter
+from centurion_erp.centurion_feature_flag.urls.routers import DefaultRouter
 
 from centurion_erp.config_management.viewsets import (
     index as config_management_v2,

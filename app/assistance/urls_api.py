@@ -4,7 +4,7 @@ from centurion_erp.assistance.viewsets import (
     model_knowledge_base_article,
 )
 
-from centurion_feature_flag.urls.routers import DefaultRouter
+from centurion_erp.centurion_feature_flag.urls.routers import DefaultRouter
 
 
 

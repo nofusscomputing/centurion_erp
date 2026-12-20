@@ -322,7 +322,7 @@ INSTALLED_APPS = [
     'centurion_erp.config_management',
     'centurion_erp.project_management',
     'centurion_erp.devops',
-    'centurion_feature_flag.apps.CenturionFeatureFlagConfig',
+    'centurion_erp.centurion_feature_flag',
     'human_resources.apps.HumanResourcesConfig',
     'itops.apps.ItOpsConfig',
     'accounting.apps.AccountingConfig',
@@ -342,7 +342,7 @@ MIDDLEWARE = [
     'centurion_erp.access.middleware.request.RequestTenancy',
     'centurion_erp.core.middleware.get_request.RequestMiddleware',
     'centurion.middleware.timezone.TimezoneMiddleware',
-    'centurion_feature_flag.middleware.feature_flag.FeatureFlagMiddleware',
+    'centurion_erp.centurion_feature_flag.middleware.feature_flag.FeatureFlagMiddleware',
 ]
 
 

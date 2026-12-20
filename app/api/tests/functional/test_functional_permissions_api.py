@@ -7,7 +7,7 @@ from rest_framework.permissions import (
     IsAuthenticatedOrReadOnly
 )
 
-from centurion_feature_flag.lib.feature_flag import CenturionFeatureFlagging
+from centurion_erp.centurion_feature_flag.lib.feature_flag import CenturionFeatureFlagging
 
 from centurion_erp.core.mixins.centurion import Centurion
 

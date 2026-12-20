@@ -6,7 +6,7 @@ from api.viewsets import (
     auth_token,
 )
 
-from centurion_feature_flag.urls.routers import DefaultRouter
+from centurion_erp.centurion_feature_flag.urls.routers import DefaultRouter
 
 from centurion_erp.core.viewsets import (
     celery_log as celery_log_v2,
