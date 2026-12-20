@@ -47,6 +47,14 @@ CELERY_BROKER_URL = 'amqp://admin:admin@127.0.0.1:5672/itsm'
 # CELERY_BROKER_URL = 'redis://127.0.0.1:6379/0'
 
 CELERY_BROKER_TRANSPORT_OPTIONS = {
+    "client_properties": {
+        "connection_name": os.environ.get("HOSTNAME", "unknown"),
+    },
+    # "client_properties": {
+    #     "capabilities": {
+    #         "connection_name": os.environ.get("HOSTNAME", "unknown"),
+    #     },
+    # },
     "polling_interval": 1,
 }
 
@@ -66,6 +74,11 @@ CELERY_DATABASE_CREATE_TABLES_AT_STARTUP = False
 
 CELERY_ENABLE_UTC = True
 
+CELERY_IMPORTS = (
+    'centurion_erp.cohort.tasks.cohort_debug',
+    'centurion_erp.cohort.tasks.runner_debug',
+)
+
 CELERY_RESULT_BACKEND = 'django-db'
 CELERY_RESULT_EXTENDED = True
 CELERY_TASK_SERIALIZER = 'json'
@@ -79,8 +92,19 @@ CELERY_TASK_DEFAULT_ROUTING_KEY = 'default'
 
 CELERY_TASK_QUEUES = (
     Queue( name = "default", exchange = 'CENTURION' ),
+    Queue( name = "events", exchange = 'CENTURION' ),
+    Queue( name = "migrations", exchange = 'CENTURION' ),
+    Queue( name = "scheduler", exchange = 'CENTURION' ),
+
+    Queue( name = 'cohort', exchange = CELERY_TASK_DEFAULT_EXCHANGE),
 )
 
+CELERY_TASK_ROUTES = {
+    '*.debug_test_task': {
+        'exchange': 'CENTURION',
+        'queue': 'scheduler'
+    }
+}
 CELERY_TASK_SEND_SENT_EVENT = True
 CELERY_TASK_TIME_LIMIT = 3600 # task_time_limit
 CELERY_TASK_TRACK_STARTED = True # task_track_started
@@ -326,7 +350,7 @@ INSTALLED_APPS = [
     'centurion_erp.human_resources',
     'centurion_erp.itops',
     'centurion_erp.accounting',
-    'cohort.apps.CohortConfig',
+    'centurion_erp.cohort',
 ]
 
 MIDDLEWARE = [
@@ -450,7 +474,7 @@ if API_ENABLED:
             'rest_framework.permissions.IsAuthenticated',
         ),
         'DEFAULT_AUTHENTICATION_CLASSES': [
-            'api.auth.TokenAuthentication',
+            'centurion_erp.api.auth.TokenAuthentication',
             'rest_framework.authentication.SessionAuthentication',
         ],
         'DEFAULT_PAGINATION_CLASS':

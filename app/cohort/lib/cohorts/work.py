@@ -9,9 +9,9 @@ from django.conf import settings
 
 from receptorctl import ReceptorControl
 
-from centurion.logging import CenturionLogger
+from centurion_erp.centurion.logging import CenturionLogger
 
-from cohort.models import Job
+from centurion_erp.cohort.models import Job
 
 
 

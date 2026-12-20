@@ -1,4 +1,4 @@
-from cohort.tasks.cohort import CohortTask
+from centurion_erp.cohort.tasks.cohort import CohortTask
 
 
 

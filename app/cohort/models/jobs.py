@@ -1,7 +1,7 @@
 from django.conf import settings
 from django.db import models
 
-from core.models.centurion import (
+from centurion_erp.core.models.centurion import (
     CenturionModel
 )
 

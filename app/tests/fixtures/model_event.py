@@ -1,7 +1,7 @@
 import pytest
 
-from cohort.models import Event
-from cohort.serializers import (
+from centurion_erp.cohort.models import Event
+from centurion_erp.cohort.serializers import (
     CohortEventBaseSerializer,
     CohortEventViewSerializer
 

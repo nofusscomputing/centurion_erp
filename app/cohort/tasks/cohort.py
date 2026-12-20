@@ -2,9 +2,9 @@ from datetime import datetime, timezone
 
 from django.conf import settings
 
-from centurion.tasks import CenturionTask
+from centurion_erp.centurion.tasks import CenturionTask
 
-from cohort.models import Job
+from centurion_erp.cohort.models import Job
 
 
 

@@ -6,7 +6,7 @@ from kombu import Queue
 
 class CohortConfig(AppConfig):
     default_auto_field = "django.db.models.BigAutoField"
-    name = "cohort"
+    name = "centurion_erp.cohort"
 
 
 

@@ -12,9 +12,9 @@ from typing import Any
 
 import ansible_runner
 
-from centurion.celery import worker
+from centurion_erp.centurion.celery import worker
 
-from cohort.models import Event, Job
+from centurion_erp.cohort.models import Event, Job
 
 from .work import CohortWork
 

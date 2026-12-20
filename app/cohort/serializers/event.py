@@ -2,20 +2,20 @@ from rest_framework import serializers
 
 from drf_spectacular.utils import extend_schema_serializer
 
-from api.serializers.common import (
+from centurion_erp.api.serializers.common import (
     CommonReadOnlyModelSerializer
 )
 
-from access.serializers.organization import TenantBaseSerializer
+from centurion_erp.access.serializers.organization import TenantBaseSerializer
 
-from cohort.models import (
+from centurion_erp.cohort.models import (
     Event
 )
-from cohort.serializers.job import (
+from centurion_erp.cohort.serializers.job import (
     BaseSerializer as CohortJobBaseSerializer
 )
 
-from itam.serializers.assetbase_itasset import (
+from centurion_erp.itam.serializers.assetbase_itasset import (
     BaseSerializer as ITAssetBaseSerializer
 )
 

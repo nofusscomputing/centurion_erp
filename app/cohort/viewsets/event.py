@@ -1,6 +1,6 @@
-from api.viewsets.common.tenancy import ReadOnlyModelViewSet
+from centurion_erp.api.viewsets.common.tenancy import ReadOnlyModelViewSet
 
-from cohort.models import (
+from centurion_erp.cohort.models import (
     Event
 )
 

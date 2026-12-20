@@ -8,12 +8,12 @@ from django.db.models.signals import (
 )
 from django.dispatch import receiver
 
-from centurion_erp.centurion.logging import CenturionLogger
-
 
 @receiver(post_migrate, dispatch_uid="centurion_user_add_entity")
 def centurion_user_add_entity(sender, **kwargs):
 
+
+    from centurion_erp.centurion.logging import CenturionLogger
 
     if sender.label != 'human_resources':
         return

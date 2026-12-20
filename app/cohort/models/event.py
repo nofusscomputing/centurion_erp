@@ -1,11 +1,11 @@
 from django.core.exceptions import ValidationError
 from django.db import models
 
-from core.models.centurion import (
+from centurion_erp.core.models.centurion import (
     CenturionModel
 )
 
-from itam.models.it_asset import ITAsset
+from centurion_erp.itam.models.it_asset import ITAsset
 
 
 

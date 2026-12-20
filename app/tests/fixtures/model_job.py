@@ -1,8 +1,8 @@
 import pytest
 
-from cohort.models import Job
+from centurion_erp.cohort.models import Job
 
-from cohort.serializers import (
+from centurion_erp.cohort.serializers import (
     CohortJobBaseSerializer,
     CohortJobViewSerializer,
 )

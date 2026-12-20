@@ -1,6 +1,6 @@
-from centurion_feature_flag.urls.routers import DefaultRouter
+from centurion_erp.centurion_feature_flag.urls.routers import DefaultRouter
 
-from cohort.viewsets import (
+from centurion_erp.cohort.viewsets import (
     EventViewSet,
     JobViewSet,
 )

@@ -2,15 +2,15 @@ from rest_framework import serializers
 
 from drf_spectacular.utils import extend_schema_serializer
 
-from api.serializers.common import (
+from centurion_erp.api.serializers.common import (
     CommonReadOnlyModelSerializer
 )
 
-from access.serializers.organization import TenantBaseSerializer
+from centurion_erp.access.serializers.organization import TenantBaseSerializer
 
-from centurion.serializers.user import UserBaseSerializer
+from centurion_erp.centurion.serializers.user import UserBaseSerializer
 
-from cohort.models import (
+from centurion_erp.cohort.models import (
     Job
 )
 
