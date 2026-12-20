@@ -11,7 +11,7 @@ from devops.serializers.public_feature_flag import (
 )
 from devops.models.software_enable_feature_flag import SoftwareEnableFeatureFlag
 
-from core import exceptions as centurion_exceptions
+from centurion_erp.core import exceptions as centurion_exceptions
 
 
 

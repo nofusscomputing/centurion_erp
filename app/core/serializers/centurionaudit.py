@@ -11,7 +11,7 @@ from centurion.serializers.content_type import (
 )
 from centurion.serializers.user import UserBaseSerializer
 
-from core.models.audit import CenturionAudit
+from centurion_erp.core.models.audit import CenturionAudit
 
 
 

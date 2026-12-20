@@ -7,10 +7,10 @@ from django.db import models
 
 from centurion.tests.helpers import get_models
 
-from core.models.audit import CenturionAudit
-from core.models.centurion_notes import CenturionModelNote
-from core.models.model_tickets import ModelTicket
-from core.tests.unit.model_tickets_meta.test_unit_model_tickets_serializer_meta import (
+from centurion_erp.core.models.audit import CenturionAudit
+from centurion_erp.core.models.centurion_notes import CenturionModelNote
+from centurion_erp.core.models.model_tickets import ModelTicket
+from centurion_erp.core.tests.unit.model_tickets_meta.test_unit_model_tickets_serializer_meta import (
     ModelTicketMetaSerializerInheritedCases
 )
 

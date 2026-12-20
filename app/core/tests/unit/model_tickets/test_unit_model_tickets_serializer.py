@@ -9,10 +9,10 @@ from api.tests.unit.test_unit_serializer import (
 
 from centurion.tests.abstract.mock_view import MockView
 
-from core.models.model_tickets import (
+from centurion_erp.core.models.model_tickets import (
     ModelTicket
 )
-from core.serializers.modelticket import (
+from centurion_erp.core.serializers.modelticket import (
     BaseSerializer as _BaseSerializer,
     ModelSerializer as _ModelSerializer,
     ViewSerializer as _ViewSerializer,

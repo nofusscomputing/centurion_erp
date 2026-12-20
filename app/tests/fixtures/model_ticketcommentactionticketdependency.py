@@ -1,8 +1,8 @@
 import pytest
 
-from core.models.ticket_comment_action_ticket_dependency import TicketCommentActionTicketDependency
-from core.models.ticket_dependencies import TicketDependency
-from core.serializers.ticketcommentaction_ticketcommentactionticketdependency import (
+from centurion_erp.core.models.ticket_comment_action_ticket_dependency import TicketCommentActionTicketDependency
+from centurion_erp.core.models.ticket_dependencies import TicketDependency
+from centurion_erp.core.serializers.ticketcommentaction_ticketcommentactionticketdependency import (
     BaseSerializer,
     ModelSerializer,
     ViewSerializer,

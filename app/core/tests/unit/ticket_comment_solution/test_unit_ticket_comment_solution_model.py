@@ -5,9 +5,9 @@ from django.db import models
 
 from centurion_erp.access.tests.unit.managers.test_unit_tenancy_manager import has_arg_kwarg
 
-from core.models.ticket_comment_solution import TicketCommentSolution
+from centurion_erp.core.models.ticket_comment_solution import TicketCommentSolution
 
-from core.tests.unit.ticket_comment_base.test_unit_ticket_comment_base_model import (
+from centurion_erp.core.tests.unit.ticket_comment_base.test_unit_ticket_comment_base_model import (
     TicketCommentBaseModelInheritedCases
 )
 
@@ -119,7 +119,7 @@ class TicketCommentSolutionModelTestCases(
 
         model_instance.objects = MockManager()
 
-        save = mocker.patch('core.mixins.centurion.Centurion.save', return_value = None)
+        save = mocker.patch('centurion_erp.core.mixins.centurion.Centurion.save', return_value = None)
 
 
         model_instance.save()
@@ -322,7 +322,7 @@ class TicketCommentSolutionModelPyTest(
         """
 
         super_clean = mocker.patch(
-            'core.models.centurion.CenturionModel.clean', return_value = None
+            'centurion_erp.core.models.centurion.CenturionModel.clean', return_value = None
         )
 
         model_instance.ticket.status = model_instance.ticket.__class__.TicketStatus.NEW

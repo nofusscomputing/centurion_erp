@@ -8,8 +8,8 @@ from api.tests.unit.viewset.test_unit_tenancy_viewset import (
     SubModelViewSetInheritedCases
 )
 
-from core.permissions.ticket import TicketPermission
-from core.viewsets.ticket import (
+from centurion_erp.core.permissions.ticket import TicketPermission
+from centurion_erp.core.viewsets.ticket import (
     TicketBase,
     ViewSet,
 )

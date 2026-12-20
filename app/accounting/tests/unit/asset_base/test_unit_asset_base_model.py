@@ -4,7 +4,7 @@ from django.db import models
 
 from accounting.models.asset_base import AssetBase
 
-from core.tests.unit.centurion_abstract.test_unit_centurion_abstract_model import (
+from centurion_erp.core.tests.unit.centurion_abstract.test_unit_centurion_abstract_model import (
     CenturionAbstractTenancyModelInheritedCases
 )
 

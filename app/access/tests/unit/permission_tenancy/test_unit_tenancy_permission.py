@@ -17,7 +17,7 @@ from api.tests.unit.permissions.test_unit_common_object_permission import (
     MyMockView
 )
 
-from core.mixins.centurion import Centurion
+from centurion_erp.core.mixins.centurion import Centurion
 
 
 

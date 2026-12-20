@@ -7,7 +7,7 @@ from centurion_erp.access.serializers.organization import TenantBaseSerializer
 
 from api.serializers import common
 
-from core.fields.icon import IconField
+from centurion_erp.core.fields.icon import IconField
 
 from itam.models.device import Device
 from itam.serializers.device_type import DeviceTypeBaseSerializer

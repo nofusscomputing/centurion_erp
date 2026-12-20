@@ -1,6 +1,6 @@
 import pytest
 
-from core.models.audit import AuditMetaModel
+from centurion_erp.core.models.audit import AuditMetaModel
 
 
 

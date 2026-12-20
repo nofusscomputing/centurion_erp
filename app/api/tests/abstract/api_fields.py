@@ -2,7 +2,7 @@ from rest_framework.relations import Hyperlink
 
 from assistance.models.model_knowledge_base_article import all_models
 
-from core.lib.feature_not_used import FeatureNotUsed
+from centurion_erp.core.lib.feature_not_used import FeatureNotUsed
 
 
 

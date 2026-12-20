@@ -4,7 +4,7 @@ from api.tests.unit.viewset.test_unit_authenticated_viewset import (
     AuthUserReadOnlyModelViewSetInheritedCases
 )
 
-from core.viewsets.celery_log import ViewSet
+from centurion_erp.core.viewsets.celery_log import ViewSet
 
 from django_celery_results.models import TaskResult
 

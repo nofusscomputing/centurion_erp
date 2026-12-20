@@ -8,7 +8,7 @@ from django.db.models.signals import (
 )
 from django.dispatch import receiver
 
-from core.models.centurion import CenturionModel
+from centurion_erp.core.models.centurion import CenturionModel
 from centurion.logging import CenturionLogger
 
 

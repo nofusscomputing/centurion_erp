@@ -8,7 +8,7 @@ from centurion_erp.access.models.tenant import Tenant
 
 from centurion.serializers.user import UserBaseSerializer
 
-from core import fields as centurion_field
+from centurion_erp.core import fields as centurion_field
 
 Organization = Tenant
 

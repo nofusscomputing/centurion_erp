@@ -12,7 +12,7 @@ from drf_spectacular.utils import (
 
 from api.viewsets.common.tenancy import SubModelViewSet_ReWrite
 
-from core.models.audit import CenturionAudit
+from centurion_erp.core.models.audit import CenturionAudit
 
 
 

@@ -8,7 +8,7 @@ from centurion_erp.access.serializers.organization import TenantBaseSerializer
 from api.models.tokens import AuthToken
 from api.serializers import common
 
-from core import exceptions as centurion_exception
+from centurion_erp.core import exceptions as centurion_exception
 
 
 

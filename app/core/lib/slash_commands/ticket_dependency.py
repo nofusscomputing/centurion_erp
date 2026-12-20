@@ -1,7 +1,7 @@
 import re
 
 from django.apps import apps
-from core import exceptions as centurion_exceptions
+from centurion_erp.core import exceptions as centurion_exceptions
 
 
 
@@ -77,7 +77,7 @@ For this command to process the following conditions must be met:
 
                     if ticket_id is not None:
 
-                        from core.models.ticket_dependencies import TicketDependency
+                        from centurion_erp.core.models.ticket_dependencies import TicketDependency
 
                         if command == 'relate':
 

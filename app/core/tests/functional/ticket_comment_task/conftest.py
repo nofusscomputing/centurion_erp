@@ -1,6 +1,6 @@
 import pytest
 
-from core.models.ticket_comment_task import TicketCommentTask
+from centurion_erp.core.models.ticket_comment_task import TicketCommentTask
 
 
 

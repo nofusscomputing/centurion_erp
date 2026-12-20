@@ -8,8 +8,8 @@ from django.db import models
 
 from centurion.tests.helpers import get_models
 
-from core.models.audit import CenturionAudit
-from core.tests.unit.centurion_audit_meta.test_unit_centurion_audit_meta_model import (
+from centurion_erp.core.models.audit import CenturionAudit
+from centurion_erp.core.tests.unit.centurion_audit_meta.test_unit_centurion_audit_meta_model import (
     MetaAbstractModelInheritedCases
 )
 

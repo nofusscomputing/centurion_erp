@@ -2,7 +2,7 @@ import pytest
 
 from django.db import models
 
-from core.tests.unit.centurion_abstract.test_unit_centurion_abstract_model import (
+from centurion_erp.core.tests.unit.centurion_abstract.test_unit_centurion_abstract_model import (
     CenturionAbstractTenancyModelInheritedCases
 )
 
@@ -139,7 +139,7 @@ class TicketDependencyModelTestCases(
 
         model_instance.objects = MockManager()
 
-        save = mocker.patch('core.mixins.centurion.Centurion.save', return_value = None)
+        save = mocker.patch('centurion_erp.core.mixins.centurion.Centurion.save', return_value = None)
 
         model_instance.save()
 

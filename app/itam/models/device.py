@@ -18,8 +18,8 @@ from centurion_erp.access.fields import AutoLastModifiedField
 from centurion.helpers.merge_software import merge_software
 from centurion.lib.decorators import depreciate
 
-from core.classes.icon import Icon
-from core.models.centurion import CenturionModel
+from centurion_erp.core.classes.icon import Icon
+from centurion_erp.core.models.centurion import CenturionModel
 
 from itam.models.device_models import DeviceModel
 
@@ -956,7 +956,7 @@ class DeviceSoftware(
     @property
     def action_badge(self):
 
-        from core.classes.badge import Badge
+        from centurion_erp.core.classes.badge import Badge
 
         text:str = 'Add'
 

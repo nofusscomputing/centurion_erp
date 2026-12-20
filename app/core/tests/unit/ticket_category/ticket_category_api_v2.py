@@ -13,7 +13,7 @@ from centurion_erp.access.models.team_user import TeamUsers
 
 from api.tests.abstract.api_fields import APITenancyObject
 
-from core.models.ticket.ticket_category import TicketCategory
+from centurion_erp.core.models.ticket.ticket_category import TicketCategory
 
 User = django.contrib.auth.get_user_model()
 

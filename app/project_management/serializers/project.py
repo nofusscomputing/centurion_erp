@@ -8,7 +8,7 @@ from centurion.serializers.user import UserBaseSerializer
 
 from centurion.serializers.group import GroupBaseSerializer
 
-from core import fields as centurion_field
+from centurion_erp.core import fields as centurion_field
 
 from project_management.models.projects import Project
 from project_management.serializers.project_states import ProjectStateBaseSerializer

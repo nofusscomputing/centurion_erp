@@ -6,8 +6,8 @@ from centurion_erp.access.serializers.organization import TenantBaseSerializer
 
 from api.serializers import common
 
-from core import exceptions as centurion_exceptions
-from core.fields.badge import BadgeField
+from centurion_erp.core import exceptions as centurion_exceptions
+from centurion_erp.core.fields.badge import BadgeField
 
 from devops.models.git_group import GitGroup
 

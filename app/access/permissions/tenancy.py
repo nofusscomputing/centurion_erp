@@ -10,8 +10,8 @@ from centurion_erp.access.models.tenancy import Tenant
 
 from api.permissions.common import CenturionObjectPermissions
 
-from core import exceptions as centurion_exceptions
-from core.mixins.centurion import Centurion
+from centurion_erp.core import exceptions as centurion_exceptions
+from centurion_erp.core.mixins.centurion import Centurion
 
 
 

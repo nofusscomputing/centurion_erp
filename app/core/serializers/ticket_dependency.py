@@ -6,11 +6,11 @@ from centurion_erp.access.serializers.organization import TenantBaseSerializer
 
 from api.serializers import common
 
-from core.fields.icon import IconField
-from core.serializers.ticketbase import BaseSerializer as TicketBaseSerializer
+from centurion_erp.core.fields.icon import IconField
+from centurion_erp.core.serializers.ticketbase import BaseSerializer as TicketBaseSerializer
 
-from core import fields as centurion_field
-from core.models.ticket_dependencies import TicketDependency
+from centurion_erp.core import fields as centurion_field
+from centurion_erp.core.models.ticket_dependencies import TicketDependency
 
 
 

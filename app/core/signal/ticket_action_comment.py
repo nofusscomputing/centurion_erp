@@ -10,11 +10,11 @@ from django.db.models.signals import (
 )
 from django.dispatch import receiver
 
-from core.models.ticket_base import TicketBase
-from core.models.ticket_comment_action_field_edit import (
+from centurion_erp.core.models.ticket_base import TicketBase
+from centurion_erp.core.models.ticket_comment_action_field_edit import (
     TicketCommentActionFieldEdit
 )
-from core.models.ticket_comment_base import TicketCommentBase
+from centurion_erp.core.models.ticket_comment_base import TicketCommentBase
 
 
 

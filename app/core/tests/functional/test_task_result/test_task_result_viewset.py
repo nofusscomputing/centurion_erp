@@ -8,7 +8,7 @@ from rest_framework.test import APIClient
 from api.tests.functional.test_functional_common_viewset import (
     CommonReadOnlyModelViewSetInheritedCases,
 )
-from core.viewsets.celery_log import ViewSet
+from centurion_erp.core.viewsets.celery_log import ViewSet
 
 
 

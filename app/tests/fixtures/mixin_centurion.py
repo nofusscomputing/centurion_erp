@@ -1,6 +1,6 @@
 import pytest
 
-from core.mixins.centurion import Centurion
+from centurion_erp.core.mixins.centurion import Centurion
 
 
 

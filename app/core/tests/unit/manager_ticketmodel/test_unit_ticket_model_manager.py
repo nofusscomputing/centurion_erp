@@ -9,7 +9,7 @@ from centurion_erp.access.tests.unit.managers.test_unit_common_manager import (
     CommonManagerInheritedCases
 )
 from centurion_erp.access.managers.tenancy import TenancyManager
-from core.managers.ticketmodel import TicketModelManager
+from centurion_erp.core.managers.ticketmodel import TicketModelManager
 
 
 

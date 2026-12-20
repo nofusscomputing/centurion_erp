@@ -17,7 +17,7 @@ from centurion.viewsets.base import (
     user
 )
 
-from core.viewsets import (
+from centurion_erp.core.viewsets import (
     ticket,
     audit_history,
     centurion_model_notes,
@@ -148,7 +148,7 @@ urlpatterns += [
     path(route = "/accounting", view = include("accounting.urls")),
     path(route = "/assistance", view = include("assistance.urls_api")),
     path(route = "/config_management", view = include("config_management.urls_api")),
-    path(route = "/core", view = include("core.urls_api")),
+    path(route = "/core", view = include("centurion_erp.core.urls_api")),
     path(route = "/devops", view = include("devops.urls")),
     path(route = "/hr", view = include('human_resources.urls')),
     path(route = "/itam", view = include("itam.urls_api")),

@@ -10,7 +10,7 @@ from api.tests.functional.test_functional_api_fields import (
     APIFieldsInheritedCases,
 )
 
-from core.models.ticket_comment_base import (
+from centurion_erp.core.models.ticket_comment_base import (
     TicketBase,
     TicketCommentBase,
 )

@@ -8,7 +8,7 @@ from api.viewsets import (
 
 from centurion_feature_flag.urls.routers import DefaultRouter
 
-from core.viewsets import (
+from centurion_erp.core.viewsets import (
     celery_log as celery_log_v2,
     ticket_category,
     ticket_comment_category,

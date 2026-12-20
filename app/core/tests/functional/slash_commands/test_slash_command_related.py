@@ -3,9 +3,9 @@ import re
 import django
 import pytest
 
-from core.models.ticket_comment_base import TicketBase, TicketCommentBase
+from centurion_erp.core.models.ticket_comment_base import TicketBase, TicketCommentBase
 
-from core.tests.functional.slash_commands.test_slash_command_time_track import SlashCommandsCommonTimeTrack
+from centurion_erp.core.tests.functional.slash_commands.test_slash_command_time_track import SlashCommandsCommonTimeTrack
 
 
 class SlashCommandsFixtures:

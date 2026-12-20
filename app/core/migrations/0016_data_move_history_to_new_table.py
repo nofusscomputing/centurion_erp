@@ -16,8 +16,8 @@ from django.db import migrations, models
 # from config_management.models.config_groups_hosts_history import ConfigGroupHosts, ConfigGroupHostsHistory
 # from config_management.models.config_groups_software_history import ConfigGroupSoftware, ConfigGroupSoftwareHistory
 
-# from core.models.history import History
-# from core.models.manufacturer_history import Manufacturer, ManufacturerHistory
+# from centurion_erp.core.models.history import History
+# from centurion_erp.core.models.manufacturer_history import Manufacturer, ManufacturerHistory
 
 # from itam.models.device_history import Device, DeviceHistory
 # from itam.models.device_model_history import DeviceModel, DeviceModelHistory

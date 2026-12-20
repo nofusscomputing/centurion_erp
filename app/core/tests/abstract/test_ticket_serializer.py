@@ -10,8 +10,8 @@ from centurion_erp.access.models.team_user import TeamUsers
 
 from rest_framework.exceptions import ValidationError
 
-from core.models.ticket.ticket import Ticket
-from core.models.ticket.ticket_category import TicketCategory
+from centurion_erp.core.models.ticket.ticket import Ticket
+from centurion_erp.core.models.ticket.ticket_category import TicketCategory
 
 
 from project_management.models.projects import Project

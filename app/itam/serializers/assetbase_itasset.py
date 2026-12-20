@@ -7,7 +7,7 @@ from rest_framework import serializers
 
 from centurion_erp.access.serializers.organization import TenantBaseSerializer
 
-from core.fields.icon import IconField
+from centurion_erp.core.fields.icon import IconField
 
 from itam.models import ITAsset
 

@@ -13,7 +13,7 @@ from drf_spectacular.utils import (
 
 from api.viewsets.common.tenancy import SubModelViewSet_ReWrite
 
-from core.models.model_tickets import ModelTicket
+from centurion_erp.core.models.model_tickets import ModelTicket
 
 
 

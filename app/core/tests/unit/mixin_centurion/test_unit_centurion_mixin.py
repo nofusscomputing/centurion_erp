@@ -9,7 +9,7 @@ from django.db import models
 
 from centurion.tests.unit_models import ModelTestCases
 
-from core.mixins.centurion import Centurion
+from centurion_erp.core.mixins.centurion import Centurion
 
 
 
@@ -90,7 +90,7 @@ class CenturionMixnTestCases(
 
         mocker.patch('django.db.models.base.Model.delete', return_value = None)
 
-        delete = mocker.patch('core.mixins.centurion.Centurion.delete', return_value = None)
+        delete = mocker.patch('centurion_erp.core.mixins.centurion.Centurion.delete', return_value = None)
 
         model_instance.delete()
 
@@ -112,7 +112,7 @@ class CenturionMixnTestCases(
 
         model_instance.objects = MockManager()
 
-        save = mocker.patch('core.mixins.centurion.Centurion.save', return_value = None)
+        save = mocker.patch('centurion_erp.core.mixins.centurion.Centurion.save', return_value = None)
 
         model_instance.save()
 
@@ -141,7 +141,7 @@ class CenturionMixnTestCases(
         )
 
         mocker.patch(
-            'core.mixins.centurion.Centurion.get_audit_values',
+            'centurion_erp.core.mixins.centurion.Centurion.get_audit_values',
             return_value = {'key': 'value'}
         )
 
@@ -733,7 +733,7 @@ class CenturionMixnPyTest(
 
         mocker.patch('django.db.models.base.Model.delete', return_value = None)
 
-        get_audit_values = mocker.patch('core.mixins.centurion.Centurion.get_audit_values', return_value = {'key': 'value'})
+        get_audit_values = mocker.patch('centurion_erp.core.mixins.centurion.Centurion.get_audit_values', return_value = {'key': 'value'})
 
         model_instance.delete()
 
@@ -775,7 +775,7 @@ class CenturionMixnPyTest(
 
         super_delete = mocker.patch('django.db.models.base.Model.delete', return_value = None)
 
-        mocker.patch('core.mixins.centurion.Centurion.get_audit_values', return_value = {'key': 'value'})
+        mocker.patch('centurion_erp.core.mixins.centurion.Centurion.get_audit_values', return_value = {'key': 'value'})
 
         model_instance.delete()
 
@@ -799,7 +799,7 @@ class CenturionMixnPyTest(
 
         super_delete = mocker.patch('django.db.models.base.Model.delete', return_value = None)
 
-        mocker.patch('core.mixins.centurion.Centurion.get_audit_values', return_value = {'key': 'value'})
+        mocker.patch('centurion_erp.core.mixins.centurion.Centurion.get_audit_values', return_value = {'key': 'value'})
 
         model_instance.delete()
 
@@ -824,7 +824,7 @@ class CenturionMixnPyTest(
 
         super_delete = mocker.patch('django.db.models.base.Model.delete', return_value = None)
 
-        get_audit_values = mocker.patch('core.mixins.centurion.Centurion.get_audit_values', return_value = {'key': 'value'})
+        get_audit_values = mocker.patch('centurion_erp.core.mixins.centurion.Centurion.get_audit_values', return_value = {'key': 'value'})
 
         model_instance.delete()
 
@@ -902,7 +902,7 @@ class CenturionMixnPyTest(
             setattr(model_instance, field, self.kwargs_create_item[field])
 
 
-        clean = mocker.patch('core.mixins.centurion.Centurion.clean', return_value = None)
+        clean = mocker.patch('centurion_erp.core.mixins.centurion.Centurion.clean', return_value = None)
 
         model_instance.full_clean()
 
@@ -929,7 +929,7 @@ class CenturionMixnPyTest(
             setattr(model_instance, field, self.kwargs_create_item[field])
 
 
-        clean_fields = mocker.patch('core.mixins.centurion.Centurion.clean_fields', return_value = None)
+        clean_fields = mocker.patch('centurion_erp.core.mixins.centurion.Centurion.clean_fields', return_value = None)
 
         model_instance.full_clean()
 
@@ -956,7 +956,7 @@ class CenturionMixnPyTest(
             setattr(model_instance, field, self.kwargs_create_item[field])
 
 
-        validate_constraints = mocker.patch('core.mixins.centurion.Centurion.validate_constraints', return_value = None)
+        validate_constraints = mocker.patch('centurion_erp.core.mixins.centurion.Centurion.validate_constraints', return_value = None)
 
         model_instance.full_clean()
 
@@ -983,7 +983,7 @@ class CenturionMixnPyTest(
             setattr(model_instance, field, self.kwargs_create_item[field])
 
 
-        validate_unique = mocker.patch('core.mixins.centurion.Centurion.validate_unique', return_value = None)
+        validate_unique = mocker.patch('centurion_erp.core.mixins.centurion.Centurion.validate_unique', return_value = None)
 
         model_instance.full_clean()
 
@@ -1197,13 +1197,13 @@ class CenturionMixnPyTest(
             model_instance._meta.model_name: user
         })
 
-        mocker.patch('core.mixins.centurion.Centurion.full_clean', return_value = None)
+        mocker.patch('centurion_erp.core.mixins.centurion.Centurion.full_clean', return_value = None)
 
         test_value = {
             'save_before_key': 'save_before_value'
         }
 
-        mocker.patch('core.mixins.centurion.Centurion.get_audit_values', return_value = test_value)
+        mocker.patch('centurion_erp.core.mixins.centurion.Centurion.get_audit_values', return_value = test_value)
 
         model_instance.save()
 
@@ -1234,9 +1234,9 @@ class CenturionMixnPyTest(
 
         mocker.patch('django.db.models.base.Model.save', return_value = None)
 
-        mocker.patch('core.mixins.centurion.Centurion.full_clean', return_value = None)
+        mocker.patch('centurion_erp.core.mixins.centurion.Centurion.full_clean', return_value = None)
 
-        mocker.patch('core.mixins.centurion.Centurion.get_audit_values', return_value = None)
+        mocker.patch('centurion_erp.core.mixins.centurion.Centurion.get_audit_values', return_value = None)
 
         model_instance.save()
 
@@ -1268,13 +1268,13 @@ class CenturionMixnPyTest(
 
         mocker.patch('django.db.models.base.Model.save', return_value = None)
 
-        mocker.patch('core.mixins.centurion.Centurion.full_clean', return_value = None)
+        mocker.patch('centurion_erp.core.mixins.centurion.Centurion.full_clean', return_value = None)
 
         test_value = {
             'save_before_key': 'save_before_value'
         }
 
-        mocker.patch('core.mixins.centurion.Centurion.get_audit_values', return_value = test_value)
+        mocker.patch('centurion_erp.core.mixins.centurion.Centurion.get_audit_values', return_value = test_value)
 
         model_instance.save()
 
@@ -1312,7 +1312,7 @@ class CenturionMixnPyTest(
 
         mocker.patch('django.db.models.base.Model.save', return_value = None)
 
-        mocker.patch('core.mixins.centurion.Centurion.full_clean', return_value = None)
+        mocker.patch('centurion_erp.core.mixins.centurion.Centurion.full_clean', return_value = None)
 
         model_instance.save()
 
@@ -1359,7 +1359,7 @@ class CenturionMixnPyTest(
 
         mocker.patch('django.db.models.base.Model.save', return_value = None)
 
-        full_clean = mocker.patch('core.mixins.centurion.Centurion.full_clean', return_value = None)
+        full_clean = mocker.patch('centurion_erp.core.mixins.centurion.Centurion.full_clean', return_value = None)
 
         model_instance.save()
 
@@ -1388,7 +1388,7 @@ class CenturionMixnPyTest(
 
         super_save = mocker.patch('django.db.models.base.Model.save', return_value = None)
 
-        mocker.patch('core.mixins.centurion.Centurion.full_clean', return_value = None)
+        mocker.patch('centurion_erp.core.mixins.centurion.Centurion.full_clean', return_value = None)
 
         model_instance.save()
 
@@ -1425,9 +1425,9 @@ class CenturionMixnPyTest(
 
         mocker.patch('django.db.models.base.Model.save', return_value = None)
 
-        mocker.patch('core.mixins.centurion.Centurion.full_clean', return_value = None)
+        mocker.patch('centurion_erp.core.mixins.centurion.Centurion.full_clean', return_value = None)
 
-        get_audit_values = mocker.patch('core.mixins.centurion.Centurion.get_audit_values', return_value = None)
+        get_audit_values = mocker.patch('centurion_erp.core.mixins.centurion.Centurion.get_audit_values', return_value = None)
 
 
         model_instance.save()

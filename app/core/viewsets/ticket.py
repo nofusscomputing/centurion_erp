@@ -16,8 +16,8 @@ from centurion_erp.access.permissions.super_user import SuperUserPermissions
 
 from api.viewsets.common.tenancy import SubModelViewSet
 
-from core.permissions.ticket import TicketPermission
-from core.models.ticket_base import TicketBase
+from centurion_erp.core.permissions.ticket import TicketPermission
+from centurion_erp.core.models.ticket_base import TicketBase
 
 
 

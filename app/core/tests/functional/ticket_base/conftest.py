@@ -1,6 +1,6 @@
 import pytest
 
-from core.models.ticket_base import TicketBase
+from centurion_erp.core.models.ticket_base import TicketBase
 
 
 
@@ -18,7 +18,7 @@ def model(request):
 @pytest.fixture(scope='function')
 def create_serializer():
 
-    from core.serializers.ticketbase import ModelSerializer
+    from centurion_erp.core.serializers.ticketbase import ModelSerializer
 
 
     yield ModelSerializer

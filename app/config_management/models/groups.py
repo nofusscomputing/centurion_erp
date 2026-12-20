@@ -10,7 +10,7 @@ from centurion_erp.access.fields import AutoLastModifiedField
 from centurion.lib.decorators import depreciate
 from centurion.helpers.merge_software import merge_software
 
-from core.models.centurion import CenturionModel
+from centurion_erp.core.models.centurion import CenturionModel
 
 from itam.models.device import Device, DeviceSoftware
 from itam.models import Software

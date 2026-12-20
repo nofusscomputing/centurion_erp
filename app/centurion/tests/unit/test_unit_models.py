@@ -9,7 +9,7 @@ from centurion_erp.access.tests.unit.tenancy_object.test_unit_tenancy_object_mod
     TenancyObjectInheritedCases as AccessTenancyObjectInheritedCases
 )
 
-from core.tests.unit.mixin.test_unit_history_save import (
+from centurion_erp.core.tests.unit.mixin.test_unit_history_save import (
     SaveHistory,
     SaveHistoryMixinInheritedCases
 )

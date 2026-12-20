@@ -9,7 +9,7 @@ from centurion_erp.access.fields import AutoLastModifiedField
 from centurion_erp.access.managers.user import UserManager
 from centurion_erp.access.models.tenant import Tenant
 
-from core.models.centurion import CenturionModel
+from centurion_erp.core.models.centurion import CenturionModel
 
 sorted_timezones = sorted(zoneinfo.available_timezones())
 

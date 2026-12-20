@@ -13,12 +13,12 @@ from centurion_erp.access.serializers.organization import TenantBaseSerializer
 from centurion.serializers.content_type import (
     ContentTypeBaseSerializer
 )
-from core import fields as centurion_field
-from core.serializers.ticketbase import (
+from centurion_erp.core import fields as centurion_field
+from centurion_erp.core.serializers.ticketbase import (
     BaseSerializer as TicketBaseSerializer
 )
 
-from core.models.model_tickets import ModelTicket
+from centurion_erp.core.models.model_tickets import ModelTicket
 
 
 

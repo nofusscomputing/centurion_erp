@@ -3,8 +3,8 @@ import random
 
 from django.db import models
 
-from core.models.ticket_base import TicketBase
-from core.tests.functional.ticket_comment_base.test_functional_ticket_comment_base_api_fields import (
+from centurion_erp.core.models.ticket_base import TicketBase
+from centurion_erp.core.tests.functional.ticket_comment_base.test_functional_ticket_comment_base_api_fields import (
     TicketCommentBaseAPIFieldsInheritedCases
 )
 

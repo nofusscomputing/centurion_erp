@@ -8,8 +8,8 @@ from rest_framework.response import Response
 
 from api.viewsets.common.tenancy import ModelCreateViewSet
 
-from core import exceptions as centurion_exception
-from core.http.common import Http
+from centurion_erp.core import exceptions as centurion_exception
+from centurion_erp.core.http.common import Http
 
 from itam.models.device import Device
 from itam.serializers.inventory import InventorySerializer

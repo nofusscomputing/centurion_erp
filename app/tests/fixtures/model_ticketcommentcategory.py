@@ -2,8 +2,8 @@ import pytest
 
 from datetime import datetime
 
-from core.models.ticket.ticket_comment_category import TicketCommentCategory
-from core.serializers.ticket_comment_category import (
+from centurion_erp.core.models.ticket.ticket_comment_category import TicketCommentCategory
+from centurion_erp.core.serializers.ticket_comment_category import (
     TicketCommentCategoryBaseSerializer,
     TicketCommentCategoryModelSerializer,
     TicketCommentCategoryViewSerializer

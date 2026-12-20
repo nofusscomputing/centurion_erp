@@ -1,6 +1,6 @@
 import pytest
 
-from core.tests.functional.ticket_comment_base.test_functional_ticket_comment_base_model import TicketCommentBaseModelInheritedTestCases
+from centurion_erp.core.tests.functional.ticket_comment_base.test_functional_ticket_comment_base_model import TicketCommentBaseModelInheritedTestCases
 
 
 @pytest.mark.model_ticketcommentaction

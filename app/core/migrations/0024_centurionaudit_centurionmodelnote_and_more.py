@@ -2,7 +2,7 @@
 
 import centurion_erp.access.fields
 import centurion_erp.access.models.tenancy_abstract
-import core.models.centurion
+import centurion_erp.core.models.centurion
 import django.db.models.deletion
 import django.utils.timezone
 from django.conf import settings
@@ -49,7 +49,7 @@ class Migration(migrations.Migration):
                         help_text="Value before Change",
                         null=True,
                         validators=[
-                            core.models.centurion.CenturionModel.validate_field_not_none
+                            centurion_erp.core.models.centurion.CenturionModel.validate_field_not_none
                         ],
                         verbose_name="Before",
                     ),
@@ -61,7 +61,7 @@ class Migration(migrations.Migration):
                         help_text="Value Change to",
                         null=True,
                         validators=[
-                            core.models.centurion.CenturionModel.validate_field_not_none
+                            centurion_erp.core.models.centurion.CenturionModel.validate_field_not_none
                         ],
                         verbose_name="After",
                     ),
@@ -73,7 +73,7 @@ class Migration(migrations.Migration):
                         help_text="History action performed",
                         null=True,
                         validators=[
-                            core.models.centurion.CenturionModel.validate_field_not_none
+                            centurion_erp.core.models.centurion.CenturionModel.validate_field_not_none
                         ],
                         verbose_name="Action",
                     ),
@@ -86,7 +86,7 @@ class Migration(migrations.Migration):
                         on_delete=django.db.models.deletion.CASCADE,
                         to="contenttypes.contenttype",
                         validators=[
-                            core.models.centurion.CenturionModel.validate_field_not_none
+                            centurion_erp.core.models.centurion.CenturionModel.validate_field_not_none
                         ],
                         verbose_name="Content Model",
                     ),
@@ -111,7 +111,7 @@ class Migration(migrations.Migration):
                         on_delete=django.db.models.deletion.DO_NOTHING,
                         to=settings.AUTH_USER_MODEL,
                         validators=[
-                            core.models.centurion.CenturionModel.validate_field_not_none
+                            centurion_erp.core.models.centurion.CenturionModel.validate_field_not_none
                         ],
                         verbose_name="User",
                     ),

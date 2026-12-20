@@ -13,7 +13,7 @@ from rest_framework.reverse import reverse
 from rest_framework import viewsets
 
 from centurion.logging import CenturionLogger
-from core.mixins.centurion import Centurion
+from centurion_erp.core.mixins.centurion import Centurion
 
 from api.permissions.default import DefaultDenyPermission
 from api.react_ui_metadata import ReactUIMetadata
@@ -676,7 +676,7 @@ class CommonViewSet(
         {
             HTTP_METHOD: [ 'permission string' ]
         }
-        i.e. { 'GET': [ 'core.view_ticketbase' ] }
+        i.e. { 'GET': [ 'centurion_erp.core.view_ticketbase' ] }
 
     Permissions in this map will be added in addition to the common CRUD
     permissions. This will force the user to require **ALL** permissions.

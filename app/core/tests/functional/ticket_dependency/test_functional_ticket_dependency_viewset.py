@@ -6,7 +6,7 @@ from api.tests.functional.viewset.test_functional_tenancy_viewset import (
     ModelViewSetInheritedCases
 )
 
-from core.viewsets.ticket_dependency import (
+from centurion_erp.core.viewsets.ticket_dependency import (
     ViewSet,
 )
 

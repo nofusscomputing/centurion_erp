@@ -13,8 +13,8 @@ from centurion_erp.access.models.tenancy import (
     TenancyObject,
 )
 
-from core.lib.feature_not_used import FeatureNotUsed
-from core.tests.unit.mixin.test_unit_history_save import (
+from centurion_erp.core.lib.feature_not_used import FeatureNotUsed
+from centurion_erp.core.tests.unit.mixin.test_unit_history_save import (
     SaveHistory,
     SaveHistoryMixinInheritedCases
 )

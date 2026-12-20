@@ -6,7 +6,7 @@ from centurion_erp.access.serializers.organization import TenantBaseSerializer
 
 from api.serializers import common
 
-from core.fields.badge import BadgeField
+from centurion_erp.core.fields.badge import BadgeField
 
 from devops.models.git_repository.base import GitRepository
 from devops.serializers.git_group import BaseSerializer as GitGroupBaseSerializer

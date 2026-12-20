@@ -6,7 +6,7 @@ from centurion.models.meta import (    # pylint: disable=E0401:import-error disa
     DeviceTicket as ModelLinkedtoTicket
 )
 
-from core.serializers.modelticket import (    # pylint: disable=W0611:unused-import
+from centurion_erp.core.serializers.modelticket import (    # pylint: disable=W0611:unused-import
     BaseSerializer,
     ModelSerializer as ModelTicketModelSerializer,
     ViewSerializer as ModelTicketViewSerializer,

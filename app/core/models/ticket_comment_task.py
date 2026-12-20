@@ -1,7 +1,7 @@
 from django.db import models
 from django.conf import settings
 
-from core.models.ticket_comment_base import TicketCommentBase
+from centurion_erp.core.models.ticket_comment_base import TicketCommentBase
 
 
 

@@ -5,7 +5,7 @@ from centurion_erp.access.serializers.organization import TenantBaseSerializer
 
 from api.serializers import common
 
-from core import exceptions as centurion_exception
+from centurion_erp.core import exceptions as centurion_exception
 
 from itam.models.device import Device, DeviceOperatingSystem
 from itam.serializers.device import DeviceBaseSerializer

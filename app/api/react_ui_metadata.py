@@ -13,9 +13,9 @@ from rest_framework_json_api.utils import get_related_resource_type
 from centurion.serializers.user import UserBaseSerializer
 User = django.contrib.auth.get_user_model()
 
-from core import fields as centurion_field
-from core.fields.badge import BadgeField
-from core.fields.icon import IconField
+from centurion_erp.core import fields as centurion_field
+from centurion_erp.core.fields.badge import BadgeField
+from centurion_erp.core.fields.icon import IconField
 
 
 

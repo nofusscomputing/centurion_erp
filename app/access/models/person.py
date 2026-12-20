@@ -1,6 +1,6 @@
 from django.db import models
 
-from core.exceptions import ValidationError
+from centurion_erp.core.exceptions import ValidationError
 
 from centurion_erp.access.models.entity import Entity
 

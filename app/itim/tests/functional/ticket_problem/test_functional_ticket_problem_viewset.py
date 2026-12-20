@@ -1,7 +1,7 @@
 
 import pytest
 
-from core.tests.functional.ticket_base.test_functional_ticket_base_viewset import (
+from centurion_erp.core.tests.functional.ticket_base.test_functional_ticket_base_viewset import (
     TicketBaseViewsetInheritedCases
 )
 

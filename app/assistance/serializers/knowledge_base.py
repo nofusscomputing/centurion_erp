@@ -13,7 +13,7 @@ from api.serializers import common
 from assistance.models.knowledge_base import KnowledgeBase
 from assistance.serializers.knowledge_base_category import KnowledgeBaseCategoryBaseSerializer
 
-from core import fields as centurion_field
+from centurion_erp.core import fields as centurion_field
 
 
 

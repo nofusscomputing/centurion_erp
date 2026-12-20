@@ -1,7 +1,7 @@
 
 import pytest
 
-from core.tests.functional.ticket_comment_base.test_functional_ticket_comment_base_viewset import (
+from centurion_erp.core.tests.functional.ticket_comment_base.test_functional_ticket_comment_base_viewset import (
     TicketCommentBaseViewsetInheritedCases
 )
 

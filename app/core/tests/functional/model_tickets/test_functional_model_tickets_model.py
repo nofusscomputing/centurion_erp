@@ -2,7 +2,7 @@ from django.contrib.auth.password_validation import password_validators_help_tex
 import pytest
 import random
 
-from core.tests.functional.centurion_abstract.test_functional_centurion_abstract_model import (
+from centurion_erp.core.tests.functional.centurion_abstract.test_functional_centurion_abstract_model import (
     CenturionAbstractTenancyModelInheritedCases
 )
 

@@ -8,7 +8,7 @@ from centurion_erp.access.models.tenancy import TenancyObject
 
 from assistance.models.knowledge_base import KnowledgeBase
 
-from core.lib.feature_not_used import FeatureNotUsed
+from centurion_erp.core.lib.feature_not_used import FeatureNotUsed
 
 
 def all_models() -> list(tuple()):

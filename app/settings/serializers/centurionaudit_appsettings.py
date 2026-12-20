@@ -6,7 +6,7 @@ from api.serializers import common
 
 from centurion.models.meta import AppSettingsAuditHistory # pylint: disable=E0401:import-error disable=E0611:no-name-in-module
 
-from core.serializers.centurionaudit import (
+from centurion_erp.core.serializers.centurionaudit import (
     BaseSerializer,
     ViewSerializer as AuditHistoryViewSerializer
 )

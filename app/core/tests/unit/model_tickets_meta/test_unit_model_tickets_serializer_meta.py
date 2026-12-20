@@ -4,7 +4,7 @@ from api.serializers.common import CommonModelSerializer
 
 from centurion.tests.abstract.mock_view import MockView
 
-from core.tests.unit.model_tickets.test_unit_model_tickets_serializer import (
+from centurion_erp.core.tests.unit.model_tickets.test_unit_model_tickets_serializer import (
     ModelTicketSerializerInheritedCases
 )
 

@@ -4,7 +4,7 @@ from api.tests.functional.viewset.test_functional_tenancy_viewset import (
     ModelViewSetInheritedCases
 )
 
-from core.viewsets.audit_history import (
+from centurion_erp.core.viewsets.audit_history import (
     ViewSet,
 )
 

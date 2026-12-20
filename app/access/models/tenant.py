@@ -7,7 +7,7 @@ from centurion_erp.access.fields import (
 )
 from centurion_erp.access.managers.tenancy import TenancyManager
 
-from core.mixins.centurion import Centurion
+from centurion_erp.core.mixins.centurion import Centurion
 
 
 

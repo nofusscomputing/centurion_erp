@@ -10,7 +10,7 @@ from centurion_erp.access.tests.unit.managers.test_unit_user_manager import (
     UserManagerInheritedCases
 )
 
-from core.tests.unit.centurion_abstract.test_unit_centurion_abstract_model import (
+from centurion_erp.core.tests.unit.centurion_abstract.test_unit_centurion_abstract_model import (
     CenturionAbstractTenancyModelInheritedCases
 )
 

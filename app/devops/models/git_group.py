@@ -5,7 +5,7 @@ from django.db import models
 
 from centurion_erp.access.fields import AutoLastModifiedField
 
-from core.models.centurion import CenturionModel
+from centurion_erp.core.models.centurion import CenturionModel
 
 
 class GitGroup(
@@ -122,7 +122,7 @@ class GitGroup(
     @property
     def provider_badge(self):
 
-        from core.classes.badge import Badge
+        from centurion_erp.core.classes.badge import Badge
 
         text: str = self.get_provider_display()
 

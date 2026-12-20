@@ -6,7 +6,7 @@ from django.core.exceptions import (
 from django.db import models
 
 from centurion_erp.access.fields import AutoLastModifiedField
-from core.models.centurion import (
+from centurion_erp.core.models.centurion import (
     CenturionModel,
 )
 

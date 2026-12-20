@@ -16,8 +16,8 @@ from centurion_erp.access.models.team import Team
 
 from centurion.lib.decorators import depreciate
 
-from core.lib.feature_not_used import FeatureNotUsed
-from core.mixins.history_save import SaveHistory
+from centurion_erp.core.lib.feature_not_used import FeatureNotUsed
+from centurion_erp.core.mixins.history_save import SaveHistory
 
 User = django.contrib.auth.get_user_model()
 

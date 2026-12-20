@@ -4,7 +4,7 @@ from django.db import models
 
 from centurion_erp.access.fields import AutoLastModifiedField
 
-from core.models.centurion import CenturionModel
+from centurion_erp.core.models.centurion import CenturionModel
 
 from itam.models.device import Device
 

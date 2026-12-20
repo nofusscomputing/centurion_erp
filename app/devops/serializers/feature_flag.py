@@ -6,7 +6,7 @@ from centurion_erp.access.serializers.organization import Organization, TenantBa
 
 from api.serializers import common
 
-from core import exceptions as centurion_exceptions
+from centurion_erp.core import exceptions as centurion_exceptions
 
 from devops.models.feature_flag import FeatureFlag
 

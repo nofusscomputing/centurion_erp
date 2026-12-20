@@ -13,7 +13,7 @@ from drf_spectacular.utils import (
 
 from api.viewsets.common.tenancy import SubModelViewSet_ReWrite
 
-from core.models.centurion_notes import CenturionModelNote
+from centurion_erp.core.models.centurion_notes import CenturionModelNote
 
 
 

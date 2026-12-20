@@ -13,10 +13,10 @@ from api.tests.functional.test_functional_permissions_api import (
 
 from centurion.tests.helpers import get_models
 
-from core.mixins.centurion import Centurion
-from core.models.audit import CenturionAudit
-from core.models.centurion_notes import CenturionModelNote
-from core.models.model_tickets import ModelTicket
+from centurion_erp.core.mixins.centurion import Centurion
+from centurion_erp.core.models.audit import CenturionAudit
+from centurion_erp.core.models.centurion_notes import CenturionModelNote
+from centurion_erp.core.models.model_tickets import ModelTicket
 
 
 

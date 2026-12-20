@@ -1,8 +1,8 @@
 import pytest
 import random
 
-from core.models.ticket_comment_base import TicketCommentBase
-from core.serializers.ticketcommentbase import (
+from centurion_erp.core.models.ticket_comment_base import TicketCommentBase
+from centurion_erp.core.serializers.ticketcommentbase import (
     BaseSerializer,
     ModelSerializer,
     ViewSerializer,

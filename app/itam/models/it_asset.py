@@ -11,7 +11,7 @@ from django.utils.timezone import now
 
 from centurion.helpers.merge_software import merge_software
 
-from core.classes.icon import Icon
+from centurion_erp.core.classes.icon import Icon
 
 from .itam_asset_base import ITAMAssetBase
 

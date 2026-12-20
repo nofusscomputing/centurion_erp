@@ -12,8 +12,8 @@ from rest_framework.reverse import reverse
 
 from centurion_erp.access.models.tenant import Tenant
 
-from core.mixins.centurion import Centurion
-from core import fields as centurion_field
+from centurion_erp.core.mixins.centurion import Centurion
+from centurion_erp.core import fields as centurion_field
 
 
 

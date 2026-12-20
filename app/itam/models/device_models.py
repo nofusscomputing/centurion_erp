@@ -10,9 +10,9 @@ from centurion_erp.access.models.company_base import (
 
 from centurion.lib.decorators import depreciate
 
-from core.models.centurion import CenturionModel
+from centurion_erp.core.models.centurion import CenturionModel
 
-from core.models.manufacturer import Manufacturer
+from centurion_erp.core.models.manufacturer import Manufacturer
 
 from settings.models.app_settings import AppSettings
 

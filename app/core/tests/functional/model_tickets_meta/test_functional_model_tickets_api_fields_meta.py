@@ -7,7 +7,7 @@ import pytest
 # from api.tests.functional.test_functional_api_fields import (
 #     APIFieldsInheritedCases,
 # )
-from core.tests.functional.model_tickets.test_functional_model_tickets_api_fields import (
+from centurion_erp.core.tests.functional.model_tickets.test_functional_model_tickets_api_fields import (
     ModelTicketAPIInheritedCases
 )
 

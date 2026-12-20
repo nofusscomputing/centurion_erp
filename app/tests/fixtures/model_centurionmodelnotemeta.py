@@ -1,6 +1,6 @@
 import pytest
 
-from core.models.centurion_notes import NoteMetaModel
+from centurion_erp.core.models.centurion_notes import NoteMetaModel
 
 
 

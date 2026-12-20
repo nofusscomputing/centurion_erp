@@ -9,7 +9,7 @@ from rest_framework.permissions import (
 
 from centurion_feature_flag.lib.feature_flag import CenturionFeatureFlagging
 
-from core.mixins.centurion import Centurion
+from centurion_erp.core.mixins.centurion import Centurion
 
 
 

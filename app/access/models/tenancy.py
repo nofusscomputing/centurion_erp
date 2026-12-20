@@ -9,8 +9,8 @@ from centurion_erp.access.models.tenant import Tenant
 
 from centurion.lib.decorators import depreciate
 
-from core import exceptions as centurion_exceptions
-from core.mixins.history_save import SaveHistory
+from centurion_erp.core import exceptions as centurion_exceptions
+from centurion_erp.core.mixins.history_save import SaveHistory
 
 
 @depreciate(

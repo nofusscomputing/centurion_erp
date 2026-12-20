@@ -4,7 +4,7 @@ from centurion_erp.access.serializers.organization import TenantBaseSerializer
 
 from api.serializers import common
 
-from core.models.ticket.ticket_comment_category import TicketCommentCategory
+from centurion_erp.core.models.ticket.ticket_comment_category import TicketCommentCategory
 
 
 

@@ -7,7 +7,7 @@ from django.utils.module_loading import import_string
 
 from centurion.tests.helpers import get_models
 
-from core.models.centurion_notes import CenturionModelNote
+from centurion_erp.core.models.centurion_notes import CenturionModelNote
 
 from api.tests.functional.test_functional_permissions_api import (
     APIPermissionsInheritedCases
@@ -141,7 +141,7 @@ for model in get_models():
     try:
 
         additional_testcases = import_string(
-            model._meta.app_label + '.tests.functional.additional_meta_model_note_' +
+            dotted_path = 'centurion_erp.' + model._meta.app_label + '.tests.functional.additional_meta_model_note_' +
             str( model._meta.object_name ).replace('CenturionModelNote', '').lower() + '_permissions_api.AdditionalTestCases'
         )
 

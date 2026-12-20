@@ -1,6 +1,6 @@
 from django.db import models
 
-from core.mixins.centurion import Centurion
+from centurion_erp.core.mixins.centurion import Centurion
 
 
 
@@ -113,7 +113,7 @@ class ITAssetSoftware(
     @property
     def action_badge(self):
 
-        from core.classes.badge import Badge
+        from centurion_erp.core.classes.badge import Badge
 
         text:str = 'Add'
 

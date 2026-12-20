@@ -2,8 +2,8 @@ import pytest
 
 from datetime import datetime
 
-from core.models.audit import CenturionAudit
-from core.serializers.centurionaudit import (
+from centurion_erp.core.models.audit import CenturionAudit
+from centurion_erp.core.serializers.centurionaudit import (
     BaseSerializer,
     ModelSerializer,
     ViewSerializer

@@ -2,7 +2,7 @@ from django.apps import apps
 
 from centurion_feature_flag.urls.routers import DefaultRouter
 
-from core.viewsets import (
+from centurion_erp.core.viewsets import (
     ticket
 )
 

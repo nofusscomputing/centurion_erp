@@ -13,7 +13,7 @@ from centurion_erp.access.models.team_user import TeamUsers
 from api.tests.abstract.api_permissions_viewset import APIPermissions
 from api.tests.abstract.api_serializer_viewset import SerializersTestCases
 
-from core.models.ticket.ticket import Ticket
+from centurion_erp.core.models.ticket.ticket import Ticket
 
 from project_management.models.projects import Project
 

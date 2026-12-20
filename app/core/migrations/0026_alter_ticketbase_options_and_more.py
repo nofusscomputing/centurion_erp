@@ -2,7 +2,7 @@
 
 import centurion_erp.access.fields
 import centurion_erp.access.models.tenancy_abstract
-import core.models.centurion
+import centurion_erp.core.models.centurion
 import django.db.models.deletion
 import django.utils.timezone
 from django.db import migrations, models
@@ -82,7 +82,7 @@ class Migration(migrations.Migration):
                         on_delete=django.db.models.deletion.CASCADE,
                         to="contenttypes.contenttype",
                         validators=[
-                            core.models.centurion.CenturionModel.validate_field_not_none
+                            centurion_erp.core.models.centurion.CenturionModel.validate_field_not_none
                         ],
                         verbose_name="Content Model",
                     ),

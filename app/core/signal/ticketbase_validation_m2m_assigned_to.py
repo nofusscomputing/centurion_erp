@@ -5,7 +5,7 @@ from django.db.models.signals import (
 from django.dispatch import receiver
 
 from centurion_erp.access.models.person import Person
-from core.models.ticket_base import TicketBase
+from centurion_erp.core.models.ticket_base import TicketBase
 
 
 

@@ -2,10 +2,10 @@ import pytest
 
 from django.core.exceptions import ValidationError
 
-from core.tests.unit.centurion_sub_abstract.test_unit_centurion_sub_abstract_model import (
+from centurion_erp.core.tests.unit.centurion_sub_abstract.test_unit_centurion_sub_abstract_model import (
     CenturionSubAbstractModelInheritedCases,
 )
-from core.tests.unit.centurion_audit.test_unit_centurion_audit_model import (
+from centurion_erp.core.tests.unit.centurion_audit.test_unit_centurion_audit_model import (
     CenturionAuditModelInheritedCases,
 )
 
@@ -24,7 +24,7 @@ class MetaAbstractModelTestCases(
         Ensure method `CenturionSubAbstractModel.clean_fields` is called.
         """
 
-        clean_fields = mocker.patch('core.models.audit.AuditMetaModel.clean_fields', return_value = None)
+        clean_fields = mocker.patch('centurion_erp.core.models.audit.AuditMetaModel.clean_fields', return_value = None)
 
         model_instance.clean_fields()
 
@@ -182,9 +182,9 @@ class MetaAbstractModelPyTest(
 
         model_instance.model = model_instance
 
-        mocker.patch('core.models.audit.CenturionAudit.get_model_history', return_value = True)
+        mocker.patch('centurion_erp.core.models.audit.CenturionAudit.get_model_history', return_value = True)
 
-        super_clean_fields = mocker.patch('core.models.audit.CenturionAudit.clean_fields', return_value = None)
+        super_clean_fields = mocker.patch('centurion_erp.core.models.audit.CenturionAudit.clean_fields', return_value = None)
 
         model_instance.clean_fields()
 
@@ -203,7 +203,7 @@ class MetaAbstractModelPyTest(
 
         model_instance.model = model_instance
 
-        mocker.patch('core.models.audit.CenturionAudit.get_model_history', return_value = False)
+        mocker.patch('centurion_erp.core.models.audit.CenturionAudit.get_model_history', return_value = False)
 
         with pytest.raises( ValidationError ) as e:
 

@@ -9,7 +9,7 @@ from api.tests.unit.viewset.test_unit_tenancy_viewset import (
     ModelListRetrieveDeleteViewSetInheritedCases
 )
 
-from core.viewsets.ticket_dependency import (
+from centurion_erp.core.viewsets.ticket_dependency import (
     TicketBase,
     TicketDependency,
     ViewSet

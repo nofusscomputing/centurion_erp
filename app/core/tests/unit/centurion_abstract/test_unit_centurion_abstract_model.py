@@ -10,9 +10,9 @@ from centurion_erp.access.tests.unit.tenancy_abstract.test_unit_tenancy_abstract
     TenancyAbstractModelInheritedCases
 )
 
-from core.tests.unit.mixin_centurion.test_unit_centurion_mixin import CenturionMixnInheritedCases
-from core.tests.unit.field_markdown.test_unit_markdown_field import MarkdownFieldModelTestCases
-from core.models.centurion import CenturionModel
+from centurion_erp.core.tests.unit.mixin_centurion.test_unit_centurion_mixin import CenturionMixnInheritedCases
+from centurion_erp.core.tests.unit.field_markdown.test_unit_markdown_field import MarkdownFieldModelTestCases
+from centurion_erp.core.models.centurion import CenturionModel
 
 
 
@@ -98,7 +98,7 @@ class CenturionAbstractBaseModelTestCases(
             pytest.xfail( reason = 'Model is an abstract model. test not required.' )
 
         super_clean = mocker.patch(
-            'core.models.centurion.CenturionModel.clean_fields', return_value = None
+            'centurion_erp.core.models.centurion.CenturionModel.clean_fields', return_value = None
         )
 
         model_instance.clean_fields()
@@ -114,7 +114,7 @@ class CenturionAbstractBaseModelTestCases(
         """
 
         super_clean = mocker.patch(
-            'core.models.centurion.CenturionModel.clean', return_value = None
+            'centurion_erp.core.models.centurion.CenturionModel.clean', return_value = None
         )
 
         model_instance.clean()
@@ -130,7 +130,7 @@ class CenturionAbstractBaseModelTestCases(
         """
 
         super_clean = mocker.patch(
-            'core.models.centurion.CenturionModel.validate_constraints', return_value = None
+            'centurion_erp.core.models.centurion.CenturionModel.validate_constraints', return_value = None
         )
 
         model_instance.validate_constraints()
@@ -146,7 +146,7 @@ class CenturionAbstractBaseModelTestCases(
         """
 
         super_clean = mocker.patch(
-            'core.models.centurion.CenturionModel.validate_unique', return_value = None
+            'centurion_erp.core.models.centurion.CenturionModel.validate_unique', return_value = None
         )
 
         model_instance.validate_unique()
@@ -162,7 +162,7 @@ class CenturionAbstractBaseModelTestCases(
         """
 
         super_clean = mocker.patch(
-            'core.models.centurion.CenturionModel.full_clean', return_value = None
+            'centurion_erp.core.models.centurion.CenturionModel.full_clean', return_value = None
         )
 
         model_instance.full_clean()

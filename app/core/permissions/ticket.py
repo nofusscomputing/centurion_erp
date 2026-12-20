@@ -1,6 +1,6 @@
 from centurion_erp.access.permissions.tenancy import TenancyPermissions
 
-from core.models.ticket_base import TicketBase
+from centurion_erp.core.models.ticket_base import TicketBase
 
 
 

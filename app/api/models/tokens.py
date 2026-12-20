@@ -12,7 +12,7 @@ from centurion_erp.access.fields import (
 )
 from centurion_erp.access.managers.user import UserManager
 
-from core.mixins.centurion import Centurion
+from centurion_erp.core.mixins.centurion import Centurion
 
 
 class AuthToken(

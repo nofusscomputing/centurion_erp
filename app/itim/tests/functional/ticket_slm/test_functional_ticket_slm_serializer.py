@@ -1,6 +1,6 @@
 import pytest
 
-from core.tests.functional.ticket_base.test_functional_ticket_base_serializer import TicketBaseSerializerInheritedCases
+from centurion_erp.core.tests.functional.ticket_base.test_functional_ticket_base_serializer import TicketBaseSerializerInheritedCases
 
 
 

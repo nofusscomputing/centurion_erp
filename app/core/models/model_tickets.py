@@ -4,9 +4,9 @@ from django.utils.ipv6 import ValidationError
 
 from centurion_erp.access.fields import AutoLastModifiedField
 
-from core.managers.ticketmodel import TicketModelManager
-from core.models.centurion import CenturionModel
-from core.models.ticket_base import TicketBase
+from centurion_erp.core.managers.ticketmodel import TicketModelManager
+from centurion_erp.core.models.centurion import CenturionModel
+from centurion_erp.core.models.ticket_base import TicketBase
 
 
 

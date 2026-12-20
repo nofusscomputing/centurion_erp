@@ -8,7 +8,7 @@ from django.db import migrations, models
 
 from django.contrib.auth.models import User, ContentType
 
-# from core.models.notes import Notes
+# from centurion_erp.core.models.notes import Notes
 
 # from config_management.models.config_group_notes import ConfigGroupNotes
 

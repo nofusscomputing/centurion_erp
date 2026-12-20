@@ -8,9 +8,9 @@ from rest_framework.exceptions import (
 
 from centurion_erp.access.models.entity import Entity
 
-from core.fields.markdown import MarkdownField
-from core.models.ticket.ticket_category import TicketCategory
-from core.models.ticket_base import TicketBase
+from centurion_erp.core.fields.markdown import MarkdownField
+from centurion_erp.core.models.ticket.ticket_category import TicketCategory
+from centurion_erp.core.models.ticket_base import TicketBase
 
 from project_management.models.project_milestone import (
     Project,

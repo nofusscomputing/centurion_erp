@@ -8,7 +8,7 @@ from assistance.models.model_knowledge_base_article import all_models, ModelKnow
 from assistance.serializers.knowledge_base import KnowledgeBaseBaseSerializer
 from assistance.serializers.knowledge_base_category import KnowledgeBaseCategoryBaseSerializer
 
-from core import exceptions as centurion_exceptions
+from centurion_erp.core import exceptions as centurion_exceptions
 
 
 

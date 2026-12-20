@@ -3,9 +3,9 @@ from django.db import models
 
 from centurion_erp.access.models.entity import Entity
 
-from core.classes.icon import Icon
-from core.models.centurion import CenturionModel
-from core.models.ticket_base import TicketBase
+from centurion_erp.core.classes.icon import Icon
+from centurion_erp.core.models.centurion import CenturionModel
+from centurion_erp.core.models.ticket_base import TicketBase
 
 
 

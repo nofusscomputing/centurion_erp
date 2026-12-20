@@ -10,11 +10,11 @@ from django.utils.module_loading import import_string
 from centurion_erp.access.models.company_base import Company    # pylint: disable=W0611:unused-import
 from centurion_erp.access.models.role import Role   # pylint: disable=W0611:unused-import
 ## EoF Include block
-from centurion.lib.decorators.depreciated import depreciate
+from centurion_erp.centurion.lib.decorators.depreciated import depreciate
 
 
 
-module_path = f'centurion.models.meta'
+module_path = f'centurion_erp.centurion.models.meta'
 
 if module_path not in sys.modules:
 
@@ -59,7 +59,9 @@ if apps.models_ready:
 
             AuditMetaModel = type(
                 audit_meta_name,
-                ( import_string("core.models.audit.AuditMetaModel"), ),
+                ( import_string(
+                    dotted_path = "centurion_erp.core.models.audit.AuditMetaModel"
+                ), ),
                 {
                     '__module__': module_path,
                     '__qualname__': audit_meta_name,
@@ -73,7 +75,7 @@ if apps.models_ready:
                                 'verbose_name_plural': model._meta.verbose_name + ' Histories',
                             }),
                     'model': models.ForeignKey(
-                        model,
+                        to = f'{model._meta.app_label}.{model._meta.object_name}',
                         blank = False,
                         help_text = 'Model this history belongs to',
                         null = False,
@@ -100,7 +102,9 @@ if apps.models_ready:
 
             NotesMetaModel = type(
                 notes_meta_name,
-                ( import_string("core.models.centurion_notes.NoteMetaModel"), ),
+                ( import_string(
+                    dotted_path = "centurion_erp.core.models.centurion_notes.NoteMetaModel"
+                ), ),
                 {
                     '__module__': module_path,
                     '__qualname__': notes_meta_name,
@@ -113,7 +117,7 @@ if apps.models_ready:
                                 'verbose_name_plural': model._meta.verbose_name + ' Notes',
                             }),
                     'model': models.ForeignKey(
-                        model,
+                        to = f'{model._meta.app_label}.{model._meta.object_name}',
                         blank = False,
                         help_text = 'Model this note belongs to',
                         null = False,
@@ -143,7 +147,9 @@ if apps.models_ready:
 
             TicketLinkedModel = type(
                 ticketlinkedmodel_meta_name,
-                ( import_string("core.models.model_tickets.ModelTicketMetaModel"), ),
+                ( import_string(
+                    dotted_path = "centurion_erp.core.models.model_tickets.ModelTicketMetaModel"
+                ), ),
                 {
                     '__module__': module_path,
                     '__qualname__': ticketlinkedmodel_meta_name,
@@ -156,7 +162,7 @@ if apps.models_ready:
                                 'verbose_name_plural': model._meta.verbose_name + ' Tickets',
                             }),
                     'model': models.ForeignKey(
-                        model,
+                        to = f'{model._meta.app_label}.{model._meta.object_name}',
                         blank = False,
                         help_text = 'Model the ticket is for.',
                         null = False,

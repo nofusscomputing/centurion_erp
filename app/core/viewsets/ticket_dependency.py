@@ -6,8 +6,8 @@ from drf_spectacular.utils import extend_schema, extend_schema_view, OpenApiPara
 
 from api.viewsets.common.tenancy import ModelListRetrieveDeleteViewSet
 
-from core.models.ticket_base import TicketBase
-from core.serializers.ticket_dependency import (    # pylint: disable=W0611:unused-import
+from centurion_erp.core.models.ticket_base import TicketBase
+from centurion_erp.core.serializers.ticket_dependency import (    # pylint: disable=W0611:unused-import
     TicketDependency,
     ModelSerializer,
     ViewSerializer

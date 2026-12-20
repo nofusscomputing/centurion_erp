@@ -6,7 +6,7 @@ from centurion_erp.access.serializers.organization import (TenantBaseSerializer)
 
 from centurion.models.meta import AssetBaseCenturionModelNote    # pylint: disable=E0401:import-error disable=E0611:no-name-in-module
 
-from core.serializers.centurionmodelnote import (    # pylint: disable=W0611:unused-import
+from centurion_erp.core.serializers.centurionmodelnote import (    # pylint: disable=W0611:unused-import
     BaseSerializer,
     ModelSerializer as BaseModelModelSerializer,
     ViewSerializer as BaseModelViewSerializer

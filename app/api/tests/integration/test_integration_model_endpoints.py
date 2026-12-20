@@ -11,8 +11,8 @@ from centurion.tests.integration.test_integration_common import (
 
 from centurion.tests.helpers import get_models
 
-from core.mixins.centurion import Centurion
-from core.models.model_tickets import ModelTicketMetaModel
+from centurion_erp.core.mixins.centurion import Centurion
+from centurion_erp.core.models.model_tickets import ModelTicketMetaModel
 
 
 

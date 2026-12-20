@@ -2,7 +2,7 @@ import pytest
 
 from datetime import datetime
 
-from core.models.manufacturer import Manufacturer
+from centurion_erp.core.models.manufacturer import Manufacturer
 
 
 

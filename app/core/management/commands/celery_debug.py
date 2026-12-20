@@ -12,7 +12,7 @@ class Command(BaseCommand):
 
     def handle(self, *args, **options):
         result = celery_app.send_task(
-            "centurion.celery.DebugTask",
+            "centurion_erp.centurion.celery.DebugTask",
             kwargs={
                 "test": True,
                 "type": 'management command',

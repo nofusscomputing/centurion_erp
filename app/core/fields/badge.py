@@ -1,7 +1,7 @@
 from rest_framework import serializers
 from rest_framework.fields import empty
 
-from core.classes.badge import Badge
+from centurion_erp.core.classes.badge import Badge
 
 
 
