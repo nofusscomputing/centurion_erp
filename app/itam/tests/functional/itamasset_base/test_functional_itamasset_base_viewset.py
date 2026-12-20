@@ -6,7 +6,7 @@ from accounting.viewsets.asset import (
     ViewSet,
 )
 
-from itam.models.itam_asset_base import ITAMAssetBase
+from centurion_erp.itam.models.itam_asset_base import ITAMAssetBase
 
 
 

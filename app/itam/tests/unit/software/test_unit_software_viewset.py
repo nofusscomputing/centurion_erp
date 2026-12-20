@@ -2,7 +2,7 @@ import pytest
 
 from api.tests.unit.viewset.test_unit_tenancy_viewset import ModelViewSetInheritedCases
 
-from itam.viewsets.software import (
+from centurion_erp.itam.viewsets.software import (
     Software,
     ViewSet,
 )

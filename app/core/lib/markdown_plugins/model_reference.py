@@ -75,7 +75,7 @@ def plugin(
 
             elif item_type == 'device':
 
-                from itam.models.device import Device
+                from centurion_erp.itam.models.device import Device
 
                 model = Device
 
@@ -83,7 +83,7 @@ def plugin(
 
             elif  item_type == 'operating_system':
 
-                from itam.models import OperatingSystem
+                from centurion_erp.itam.models import OperatingSystem
 
                 model = OperatingSystem
 
@@ -99,7 +99,7 @@ def plugin(
 
             elif item_type == 'software':
 
-                from itam.models import Software
+                from centurion_erp.itam.models import Software
 
                 model = Software
 
@@ -107,7 +107,7 @@ def plugin(
 
             elif item_type == 'software_version':
 
-                from itam.models import SoftwareVersion
+                from centurion_erp.itam.models import SoftwareVersion
 
                 model = SoftwareVersion
 

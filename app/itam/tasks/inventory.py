@@ -8,10 +8,10 @@ from celery.utils.log import get_task_logger
 
 from centurion_erp.access.models.tenant import Tenant as Organization
 
-from itam.serializers.inventory import InventorySerializer
+from centurion_erp.itam.serializers.inventory import InventorySerializer
 
-from itam.models.device import Device, DeviceOperatingSystem, DeviceSoftware
-from itam.models import (
+from centurion_erp.itam.models.device import Device, DeviceOperatingSystem, DeviceSoftware
+from centurion_erp.itam.models import (
     OperatingSystem,
     OperatingSystemVersion,
     Software,

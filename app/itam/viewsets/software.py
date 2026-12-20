@@ -2,11 +2,11 @@ import importlib
 
 from drf_spectacular.utils import extend_schema, extend_schema_view, OpenApiResponse
 
-from itam.serializers.itassetsoftware import (
+from centurion_erp.itam.serializers.itassetsoftware import (
     ModelSerializer as ITAssetSoftwareModelSerializer,
     ViewSerializer as ITAssetSoftwareViewSerializer
 )
-from itam.serializers.software import (
+from centurion_erp.itam.serializers.software import (
     Software,
     ModelSerializer as SoftwareModelSerializer,
     ViewSerializer as SoftwareViewSerializer

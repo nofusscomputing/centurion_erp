@@ -9,7 +9,7 @@ from centurion_erp.access.models.tenant import Tenant as Organization
 from config_management.serializers.config_group_software import ConfigGroupSoftware, ConfigGroupSoftwareModelSerializer
 from config_management.models.groups import ConfigGroups
 
-from itam.models import Software, SoftwareVersion
+from centurion_erp.itam.models import Software, SoftwareVersion
 
 
 

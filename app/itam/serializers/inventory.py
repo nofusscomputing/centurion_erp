@@ -4,7 +4,7 @@ from rest_framework import serializers
 
 from centurion_erp.core import exceptions as centurion_exceptions
 
-from itam.models.device import Device
+from centurion_erp.itam.models.device import Device
 
 
 

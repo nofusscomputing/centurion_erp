@@ -10,8 +10,8 @@ from centurion_erp.access.serializers.entity_company import (
 
 from api.serializers import common
 
-from itam.models import Software
-from itam.serializers.software_category import SoftwareCategoryBaseSerializer
+from centurion_erp.itam.models import Software
+from centurion_erp.itam.serializers.software_category import SoftwareCategoryBaseSerializer
 
 
 

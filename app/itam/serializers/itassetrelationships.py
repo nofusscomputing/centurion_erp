@@ -10,9 +10,9 @@ from centurion_erp.access.serializers.entity_company import (
 
 from api.serializers import common
 
-from itam.models import ITAssetRelationships
+from centurion_erp.itam.models import ITAssetRelationships
 
-from itam.serializers.itassetmodel import (
+from centurion_erp.itam.serializers.itassetmodel import (
     BaseSerializer as DeviceModelBaseSerializer
 )
 from .assetbase_itasset import (

@@ -8,7 +8,7 @@ from api.tests.unit.test_unit_serializer import (
 
 from centurion.tests.abstract.mock_view import MockView
 
-from itam.tests.unit.itam_asset_base.test_unit_asset_base_serializer import (
+from centurion_erp.itam.tests.unit.itam_asset_base.test_unit_asset_base_serializer import (
     ITAMAssetBaseSerializerInheritedCases
 )
 

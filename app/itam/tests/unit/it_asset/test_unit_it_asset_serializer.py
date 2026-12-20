@@ -1,6 +1,6 @@
 import pytest
 
-from itam.tests.unit.itam_asset_base.test_unit_asset_base_serializer import (
+from centurion_erp.itam.tests.unit.itam_asset_base.test_unit_asset_base_serializer import (
     ITAMAssetBaseSerializerInheritedCases
 )
 

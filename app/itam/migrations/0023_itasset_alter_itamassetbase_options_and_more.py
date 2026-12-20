@@ -4,7 +4,7 @@ import centurion_erp.access.fields
 import centurion_erp.access.models.tenancy_abstract
 import django.db.models.deletion
 import django.utils.timezone
-import itam.models.it_asset
+import centurion_erp.itam.models.it_asset
 from django.db import migrations, models
 
 
@@ -38,7 +38,7 @@ class Migration(migrations.Migration):
                         max_length=50,
                         unique=True,
                         validators=[
-                            itam.models.it_asset.ITAsset.validate_hostname_format
+                            centurion_erp.itam.models.it_asset.ITAsset.validate_hostname_format
                         ],
                         verbose_name="Name",
                     ),
@@ -50,7 +50,7 @@ class Migration(migrations.Migration):
                         help_text="System GUID/UUID.",
                         null=True,
                         unique=True,
-                        validators=[itam.models.it_asset.ITAsset.validate_uuid_format],
+                        validators=[centurion_erp.itam.models.it_asset.ITAsset.validate_uuid_format],
                         verbose_name="UUID",
                     ),
                 ),
@@ -74,7 +74,7 @@ class Migration(migrations.Migration):
                         null=True,
                         unique=True,
                         validators=[
-                            itam.models.it_asset.ITAsset.validate_mac_address_format
+                            centurion_erp.itam.models.it_asset.ITAsset.validate_mac_address_format
                         ],
                         verbose_name="MAC Address",
                     ),
@@ -108,7 +108,7 @@ class Migration(migrations.Migration):
                         help_text="Configuration for this device",
                         null=True,
                         validators=[
-                            itam.models.it_asset.ITAsset.validate_config_keys_not_reserved
+                            centurion_erp.itam.models.it_asset.ITAsset.validate_config_keys_not_reserved
                         ],
                         verbose_name="Host Configuration",
                     ),

@@ -151,7 +151,7 @@ urlpatterns += [
     path(route = "/core", view = include("centurion_erp.core.urls_api")),
     path(route = "/devops", view = include("devops.urls")),
     path(route = "/hr", view = include('human_resources.urls')),
-    path(route = "/itam", view = include("itam.urls_api")),
+    path(route = "/itam", view = include("centurion_erp.itam.urls_api")),
     path(route = "/itim", view = include("itim.urls_api")),
     path(route = "/project_management", view = include("project_management.urls_api")),
     path(route = "/settings", view = include("settings.urls_api")),

@@ -2,7 +2,7 @@
 
 import centurion_erp.access.models.tenancy
 import django.db.models.deletion
-import itam.models.itam_asset_base
+import centurion_erp.itam.models.itam_asset_base
 from django.db import migrations, models
 
 

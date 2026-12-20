@@ -26,7 +26,7 @@ from api.tests.abstract.test_metadata_functional import MetadataAttributesFuncti
 
 from assistance.models.model_knowledge_base_article import KnowledgeBase, ModelKnowledgeBaseArticle
 
-from itam.models.device import Device
+from centurion_erp.itam.models.device import Device
 
 User = django.contrib.auth.get_user_model()
 

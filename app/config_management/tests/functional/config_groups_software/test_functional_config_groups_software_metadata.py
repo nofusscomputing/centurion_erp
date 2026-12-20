@@ -7,7 +7,7 @@ from api.tests.abstract.test_metadata_functional import MetadataAttributesFuncti
 
 from config_management.models.groups import ConfigGroups, ConfigGroupSoftware
 
-from itam.models import Software, SoftwareVersion
+from centurion_erp.itam.models import Software, SoftwareVersion
 
 User = django.contrib.auth.get_user_model()
 

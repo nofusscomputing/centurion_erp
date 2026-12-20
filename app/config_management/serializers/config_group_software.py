@@ -8,10 +8,10 @@ from api.serializers import common
 from config_management.models.groups import ConfigGroupSoftware
 from config_management.serializers.config_group import ConfigGroups, ConfigGroupBaseSerializer
 
-from itam.serializers.software import (
+from centurion_erp.itam.serializers.software import (
     BaseSerializer as SoftwareBaseSerializer
 )
-from itam.serializers.softwareversion import (
+from centurion_erp.itam.serializers.softwareversion import (
     SoftwareVersion,
     BaseSerializer as SoftwareVersionBaseSerializer
 )

@@ -12,8 +12,8 @@ from centurion.helpers.merge_software import merge_software
 
 from centurion_erp.core.models.centurion import CenturionModel
 
-from itam.models.device import Device, DeviceSoftware
-from itam.models import Software
+from centurion_erp.itam.models.device import Device, DeviceSoftware
+from centurion_erp.itam.models import Software
 
 
 

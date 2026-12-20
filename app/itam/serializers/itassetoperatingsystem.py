@@ -12,7 +12,7 @@ from .operatingsystemversion import (
 
 from api.serializers import common
 
-from itam.models import ITAssetOperatingSystem
+from centurion_erp.itam.models import ITAssetOperatingSystem
 from .assetbase_itasset import (
     BaseSerializer as ITAssetBaseSerializer
 )

@@ -21,7 +21,7 @@ from centurion.lib.decorators import depreciate
 from centurion_erp.core.classes.icon import Icon
 from centurion_erp.core.models.centurion import CenturionModel
 
-from itam.models.device_models import DeviceModel
+from centurion_erp.itam.models.device_models import DeviceModel
 
 from settings.models.app_settings import AppSettings
 

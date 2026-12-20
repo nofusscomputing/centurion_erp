@@ -19,11 +19,11 @@ from centurion_erp.access.models.team_user import TeamUsers
 # from api.views.mixin import OrganizationPermissionAPI
 from api.serializers.inventory import Inventory
 
-from itam.models.device import Device, DeviceOperatingSystem, DeviceSoftware
-from itam.models import OperatingSystemVersion
-from itam.models import OperatingSystem, SoftwareCategory
-from itam.models import Software, SoftwareVersion
-from itam.tasks.inventory import process_inventory
+from centurion_erp.itam.models.device import Device, DeviceOperatingSystem, DeviceSoftware
+from centurion_erp.itam.models import OperatingSystemVersion
+from centurion_erp.itam.models import OperatingSystem, SoftwareCategory
+from centurion_erp.itam.models import Software, SoftwareVersion
+from centurion_erp.itam.tasks.inventory import process_inventory
 
 from settings.models.user_settings import UserSettings
 

@@ -15,7 +15,7 @@ from centurion_erp.core.viewsets import (
 
 )
 
-from itam.viewsets import (
+from centurion_erp.itam.viewsets import (
     asset_model,
     device_type,
     software_category as software_category_v2,

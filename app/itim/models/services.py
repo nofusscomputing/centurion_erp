@@ -7,7 +7,7 @@ from centurion_erp.access.fields import AutoLastModifiedField
 
 from centurion_erp.core.models.centurion import CenturionModel
 
-from itam.models.device import Device
+from centurion_erp.itam.models.device import Device
 
 
 

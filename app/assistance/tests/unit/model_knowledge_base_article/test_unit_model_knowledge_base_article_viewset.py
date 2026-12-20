@@ -8,7 +8,7 @@ from api.tests.unit.viewset.test_unit_tenancy_viewset import ModelViewSetInherit
 
 from assistance.viewsets.model_knowledge_base_article import ViewSet
 
-from itam.models.device import Device
+from centurion_erp.itam.models.device import Device
 
 
 @pytest.mark.skip(reason = 'see #895 #903, tests being refactored')

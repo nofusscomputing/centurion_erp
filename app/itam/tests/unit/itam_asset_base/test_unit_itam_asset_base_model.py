@@ -7,7 +7,7 @@ from accounting.tests.unit.asset_base.test_unit_asset_base_model import (
     AssetBase
 )
 
-from itam.models.itam_asset_base import ITAMAssetBase
+from centurion_erp.itam.models.itam_asset_base import ITAMAssetBase
 
 
 

@@ -4,11 +4,11 @@ from drf_spectacular.utils import extend_schema, extend_schema_view, OpenApiResp
 
 from api.viewsets.common.tenancy import ModelViewSet
 
-from itam.serializers.itassetoperatingsystem import (
+from centurion_erp.itam.serializers.itassetoperatingsystem import (
     ModelSerializer as ITAssetOperatingSystemModelSerializer,
     ViewSerializer as ITAssetOperatingSystemViewSerializer
 )
-from itam.serializers.operatingsystem import (    # pylint: disable=W0611:unused-import
+from centurion_erp.itam.serializers.operatingsystem import (    # pylint: disable=W0611:unused-import
     OperatingSystem,
     ModelSerializer,
     ViewSerializer

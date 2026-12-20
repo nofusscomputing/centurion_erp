@@ -2,7 +2,7 @@
 
 import centurion_erp.access.models.tenancy_abstract
 import django.db.models.deletion
-import itam.models.device
+import centurion_erp.itam.models.device
 from django.db import migrations, models
 
 
@@ -95,7 +95,7 @@ class Migration(migrations.Migration):
                 help_text="Configuration for this device",
                 null=True,
                 validators=[
-                    itam.models.device.Device.validate_config_keys_not_reserved
+                    centurion_erp.itam.models.device.Device.validate_config_keys_not_reserved
                 ],
                 verbose_name="Host Configuration",
             ),
@@ -179,7 +179,7 @@ class Migration(migrations.Migration):
                 help_text="System GUID/UUID.",
                 null=True,
                 unique=True,
-                validators=[itam.models.device.Device.validate_uuid_format],
+                validators=[centurion_erp.itam.models.device.Device.validate_uuid_format],
                 verbose_name="UUID",
             ),
         ),

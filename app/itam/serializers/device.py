@@ -9,8 +9,8 @@ from api.serializers import common
 
 from centurion_erp.core.fields.icon import IconField
 
-from itam.models.device import Device
-from itam.serializers.device_type import DeviceTypeBaseSerializer
+from centurion_erp.itam.models.device import Device
+from centurion_erp.itam.serializers.device_type import DeviceTypeBaseSerializer
 
 
 

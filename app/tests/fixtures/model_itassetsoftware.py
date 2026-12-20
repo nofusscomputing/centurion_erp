@@ -1,7 +1,7 @@
 import pytest
 
-from itam.models import ITAssetSoftware
-from itam.serializers.itassetsoftware import (
+from centurion_erp.itam.models import ITAssetSoftware
+from centurion_erp.itam.serializers.itassetsoftware import (
     BaseSerializer,
     ModelSerializer,
     ViewSerializer

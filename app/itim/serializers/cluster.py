@@ -5,7 +5,7 @@ from centurion_erp.access.serializers.organization import TenantBaseSerializer
 
 from api.serializers import common
 
-from itam.serializers.assetbase_itasset import (
+from centurion_erp.itam.serializers.assetbase_itasset import (
     BaseSerializer as DeviceBaseSerializer
 )
 

@@ -2,7 +2,7 @@
 
 import centurion_erp.access.models
 import django.db.models.deletion
-import itam.models.device
+import centurion_erp.itam.models.device
 from django.db import migrations, models
 
 
@@ -88,7 +88,7 @@ class Migration(migrations.Migration):
         migrations.AlterField(
             model_name='device',
             name='name',
-            field=models.CharField(help_text='Hostname of this device', max_length=50, unique=True, validators=[itam.models.device.Device.validate_hostname_format], verbose_name='Name'),
+            field=models.CharField(help_text='Hostname of this device', max_length=50, unique=True, validators=[centurion_erp.itam.models.device.Device.validate_hostname_format], verbose_name='Name'),
         ),
         migrations.AlterField(
             model_name='device',

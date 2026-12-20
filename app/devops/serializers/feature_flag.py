@@ -10,7 +10,7 @@ from centurion_erp.core import exceptions as centurion_exceptions
 
 from devops.models.feature_flag import FeatureFlag
 
-from itam.serializers.software import (
+from centurion_erp.itam.serializers.software import (
     Software,
     BaseSerializer as SoftwareBaseSerializer
 )

@@ -12,7 +12,7 @@ from centurion_erp.core.serializers.modelticket import (    # pylint: disable=W0
     ViewSerializer as ModelTicketViewSerializer,
 )
 
-from itam.serializers.device import DeviceBaseSerializer
+from centurion_erp.itam.serializers.device import DeviceBaseSerializer
 
 
 

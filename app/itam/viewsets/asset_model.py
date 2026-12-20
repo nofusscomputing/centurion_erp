@@ -2,7 +2,7 @@ from drf_spectacular.utils import extend_schema, extend_schema_view, OpenApiResp
 
 from api.viewsets.common.tenancy import ModelViewSet
 
-from itam.serializers.itassetmodel import (
+from centurion_erp.itam.serializers.itassetmodel import (
     ITAssetModel,
     ModelSerializer,
     ViewSerializer

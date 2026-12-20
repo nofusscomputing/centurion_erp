@@ -8,7 +8,7 @@ from devops.serializers.software_enable_feature_flag import (
     ViewSerializer,
 )
 
-from itam.models import Software
+from centurion_erp.itam.models import Software
 
 
 

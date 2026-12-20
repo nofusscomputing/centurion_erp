@@ -2,7 +2,7 @@ import pytest
 
 from rest_framework.permissions import OperandHolder
 
-from itam.viewsets.it_asset_related import (
+from centurion_erp.itam.viewsets.it_asset_related import (
     ViewSet
 )
 

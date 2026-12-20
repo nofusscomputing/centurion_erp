@@ -6,7 +6,7 @@ from devops.viewsets import (
     software_enable_feature_flag,
 )
 
-from itam.viewsets import (
+from centurion_erp.itam.viewsets import (
     index as itam_index_v2,
     device,
     it_asset_connection,

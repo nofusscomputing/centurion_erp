@@ -313,7 +313,7 @@ INSTALLED_APPS = [
     'django_celery_results',
     'centurion_erp.core',
     'centurion_erp.access',
-    'itam.apps.ItamConfig',
+    'centurion_erp.itam',
     'itim.apps.ItimConfig',
     'assistance.apps.AssistanceConfig',
     'settings.apps.SettingsConfig',

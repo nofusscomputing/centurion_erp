@@ -8,14 +8,14 @@ from api.serializers import common
 from centurion_erp.core import exceptions as centurion_exception
 from centurion_erp.core.fields.badge import BadgeField
 
-from itam.models.device import Device, DeviceSoftware
-from itam.serializers.device import DeviceBaseSerializer
-from itam.serializers.software import (
+from centurion_erp.itam.models.device import Device, DeviceSoftware
+from centurion_erp.itam.serializers.device import DeviceBaseSerializer
+from centurion_erp.itam.serializers.software import (
     Software,
     BaseSerializer as SoftwareBaseSerializer
 )
-from itam.serializers.software_category import SoftwareCategoryBaseSerializer
-from itam.serializers.softwareversion import (
+from centurion_erp.itam.serializers.software_category import SoftwareCategoryBaseSerializer
+from centurion_erp.itam.serializers.softwareversion import (
     BaseSerializer as SoftwareVersionBaseSerializer
 )
 

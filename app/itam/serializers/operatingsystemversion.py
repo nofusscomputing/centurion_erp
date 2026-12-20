@@ -5,11 +5,11 @@ from centurion_erp.access.serializers.organization import TenantBaseSerializer
 
 from api.serializers import common
 
-from itam.models import (
+from centurion_erp.itam.models import (
     OperatingSystem,
 )
-from itam.models import OperatingSystemVersion
-from itam.serializers.operatingsystem import (
+from centurion_erp.itam.models import OperatingSystemVersion
+from centurion_erp.itam.serializers.operatingsystem import (
     BaseSerializer as OperatingSystemBaseSerializer
 )
 

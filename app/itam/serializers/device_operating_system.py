@@ -7,9 +7,9 @@ from api.serializers import common
 
 from centurion_erp.core import exceptions as centurion_exception
 
-from itam.models.device import Device, DeviceOperatingSystem
-from itam.serializers.device import DeviceBaseSerializer
-from itam.serializers.operatingsystemversion import BaseSerializer as OperatingSystemVersionBaseSerializer
+from centurion_erp.itam.models.device import Device, DeviceOperatingSystem
+from centurion_erp.itam.serializers.device import DeviceBaseSerializer
+from centurion_erp.itam.serializers.operatingsystemversion import BaseSerializer as OperatingSystemVersionBaseSerializer
 
 
 

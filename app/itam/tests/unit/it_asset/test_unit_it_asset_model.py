@@ -13,8 +13,8 @@ from accounting.tests.unit.asset_base.test_unit_asset_base_model import (
     AssetBase
 )
 
-from itam.models import ITAsset
-from itam.tests.unit.itam_asset_base.test_unit_itam_asset_base_model  import (
+from centurion_erp.itam.models import ITAsset
+from centurion_erp.itam.tests.unit.itam_asset_base.test_unit_itam_asset_base_model  import (
     ITAMAssetModelInheritedCases
 )
 

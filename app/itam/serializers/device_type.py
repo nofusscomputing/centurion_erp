@@ -4,7 +4,7 @@ from centurion_erp.access.serializers.organization import TenantBaseSerializer
 
 from api.serializers import common
 
-from itam.models import DeviceType
+from centurion_erp.itam.models import DeviceType
 
 
 

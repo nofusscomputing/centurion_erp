@@ -8,7 +8,7 @@ from api.serializers import common
 
 from devops.models.software_enable_feature_flag import SoftwareEnableFeatureFlag
 
-from itam.serializers.software import (
+from centurion_erp.itam.serializers.software import (
     BaseSerializer as SoftwareBaseSerializer
 )
 

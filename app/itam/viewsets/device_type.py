@@ -2,7 +2,7 @@ from drf_spectacular.utils import extend_schema, extend_schema_view, OpenApiResp
 
 from api.viewsets.common.tenancy import ModelViewSet
 
-from itam.serializers.device_type import (    # pylint: disable=W0611:unused-import
+from centurion_erp.itam.serializers.device_type import (    # pylint: disable=W0611:unused-import
     DeviceType,
     DeviceTypeModelSerializer,
     DeviceTypeViewSerializer

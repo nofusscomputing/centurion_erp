@@ -19,16 +19,16 @@ from django.db import migrations, models
 # from centurion_erp.core.models.history import History
 # from centurion_erp.core.models.manufacturer_history import Manufacturer, ManufacturerHistory
 
-# from itam.models.device_history import Device, DeviceHistory
-# from itam.models.device_model_history import DeviceModel, DeviceModelHistory
-# from itam.models.device_operating_system_history import DeviceOperatingSystem, DeviceOperatingSystemHistory
-# from itam.models.device_software_history import DeviceSoftware, DeviceSoftwareHistory
-# from itam.models.device_type_history import DeviceType, DeviceTypeHistory
-# from itam.models.operating_system_history import OperatingSystem, OperatingSystemHistory
-# from itam.models.operating_system_version_history import OperatingSystemVersion, OperatingSystemVersionHistory
-# from itam.models.software_history import Software, SoftwareHistory
-# from itam.models.software_category_history import SoftwareCategory, SoftwareCategoryHistory
-# from itam.models.software_version_history import SoftwareVersion, SoftwareVersionHistory
+# from centurion_erp.itam.models.device_history import Device, DeviceHistory
+# from centurion_erp.itam.models.device_model_history import DeviceModel, DeviceModelHistory
+# from centurion_erp.itam.models.device_operating_system_history import DeviceOperatingSystem, DeviceOperatingSystemHistory
+# from centurion_erp.itam.models.device_software_history import DeviceSoftware, DeviceSoftwareHistory
+# from centurion_erp.itam.models.device_type_history import DeviceType, DeviceTypeHistory
+# from centurion_erp.itam.models.operating_system_history import OperatingSystem, OperatingSystemHistory
+# from centurion_erp.itam.models.operating_system_version_history import OperatingSystemVersion, OperatingSystemVersionHistory
+# from centurion_erp.itam.models.software_history import Software, SoftwareHistory
+# from centurion_erp.itam.models.software_category_history import SoftwareCategory, SoftwareCategoryHistory
+# from centurion_erp.itam.models.software_version_history import SoftwareVersion, SoftwareVersionHistory
 
 # from itim.models.cluster_history import Cluster, ClusterHistory
 # from itim.models.cluster_type_history import ClusterType, ClusterTypeHistory

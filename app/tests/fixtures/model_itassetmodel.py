@@ -3,9 +3,9 @@ import pytest
 
 from datetime import datetime
 
-from itam.models import ITAssetModel
+from centurion_erp.itam.models import ITAssetModel
 
-from itam.serializers.itassetmodel import (
+from centurion_erp.itam.serializers.itassetmodel import (
     BaseSerializer,
     ModelSerializer,
     ViewSerializer,

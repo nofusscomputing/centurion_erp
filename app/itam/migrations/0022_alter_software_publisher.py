@@ -4,7 +4,7 @@ import centurion_erp.access.fields
 import centurion_erp.access.models.tenancy_abstract
 import django.db.models.deletion
 import django.utils.timezone
-import itam.models.it_asset
+import centurion_erp.itam.models.it_asset
 from django.db import migrations, models
 
 

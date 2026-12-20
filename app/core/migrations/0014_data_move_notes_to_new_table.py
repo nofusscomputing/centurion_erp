@@ -12,9 +12,9 @@ from django.contrib.auth.models import User, ContentType
 
 # from config_management.models.config_group_notes import ConfigGroupNotes
 
-# from itam.models.device_notes import DeviceNotes
-# from itam.models.operating_system_notes import OperatingSystemNotes
-# from itam.models.software_notes import SoftwareNotes
+# from centurion_erp.itam.models.device_notes import DeviceNotes
+# from centurion_erp.itam.models.operating_system_notes import OperatingSystemNotes
+# from centurion_erp.itam.models.software_notes import SoftwareNotes
 
 # from itim.models.service_notes import ServiceNotes
 

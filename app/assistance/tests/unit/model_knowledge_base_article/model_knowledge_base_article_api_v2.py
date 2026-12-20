@@ -17,7 +17,7 @@ from api.tests.abstract.api_fields import APITenancyObject
 from assistance.models.model_knowledge_base_article import KnowledgeBase, ModelKnowledgeBaseArticle
 from assistance.models.knowledge_base import KnowledgeBaseCategory
 
-from itam.models.device import Device
+from centurion_erp.itam.models.device import Device
 
 User = django.contrib.auth.get_user_model()
 

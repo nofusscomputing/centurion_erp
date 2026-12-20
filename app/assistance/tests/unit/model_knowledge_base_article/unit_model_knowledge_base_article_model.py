@@ -11,7 +11,7 @@ from centurion.tests.unit.test_unit_models import (
 
 from assistance.models.model_knowledge_base_article import KnowledgeBase, ModelKnowledgeBaseArticle
 
-from itam.models.device import Device
+from centurion_erp.itam.models.device import Device
 
 
 

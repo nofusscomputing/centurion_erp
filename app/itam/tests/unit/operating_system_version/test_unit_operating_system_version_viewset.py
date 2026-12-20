@@ -4,7 +4,7 @@ from django.db import models
 
 from api.tests.unit.viewset.test_unit_tenancy_viewset import ModelViewSetInheritedCases
 
-from itam.viewsets.operating_system_version import (
+from centurion_erp.itam.viewsets.operating_system_version import (
     OperatingSystem,
     OperatingSystemVersion,
     ViewSet,

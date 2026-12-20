@@ -1,6 +1,6 @@
 import pytest
 
-from itam.viewsets.asset_model import (
+from centurion_erp.itam.viewsets.asset_model import (
     ViewSet,
 )
 

@@ -9,7 +9,7 @@ from itim.serializers.cluster import ClusterBaseSerializer
 from itim.serializers.port import PortBaseSerializer
 from itim.models.services import Service
 
-from itam.serializers.assetbase_itasset import (
+from centurion_erp.itam.serializers.assetbase_itasset import (
     ITAsset,
     BaseSerializer as DeviceBaseSerializer
 )

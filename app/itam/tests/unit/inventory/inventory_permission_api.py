@@ -17,7 +17,7 @@ from centurion_erp.access.models.tenant import Tenant as Organization
 from centurion_erp.access.models.team import Team
 from centurion_erp.access.models.team_user import TeamUsers
 
-from itam.models.device import Device
+from centurion_erp.itam.models.device import Device
 
 from settings.models.user_settings import UserSettings
 

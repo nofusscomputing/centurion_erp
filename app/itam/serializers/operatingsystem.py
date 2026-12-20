@@ -11,7 +11,7 @@ from centurion_erp.access.serializers.entity_company import (
 
 from api.serializers import common
 
-from itam.models import OperatingSystem
+from centurion_erp.itam.models import OperatingSystem
 
 
 

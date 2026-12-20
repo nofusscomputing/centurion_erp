@@ -1,6 +1,6 @@
 import pytest
 
-from itam.tests.functional.it_asset_related_viewset.test_functional_it_asset_related_viewset import (
+from centurion_erp.itam.tests.functional.it_asset_related_viewset.test_functional_it_asset_related_viewset import (
     ITAssetRelatedViewsetInheritedCases
 )
 

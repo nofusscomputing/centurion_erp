@@ -6,7 +6,7 @@ from rest_framework.exceptions import ValidationError
 
 from centurion_erp.access.models.tenant import Tenant as Organization
 
-from itam.serializers.inventory import (
+from centurion_erp.itam.serializers.inventory import (
     InventorySerializer
 )
 

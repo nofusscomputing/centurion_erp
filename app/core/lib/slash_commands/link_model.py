@@ -66,7 +66,7 @@ For this command to process the following conditions must be met:
 
                 if model_type == 'device':
                     #
-                    # See itam.Device for notes for this scope.
+                    # See centurion_erp.itam.Device for notes for this scope.
                     #
 
                     model_type = 'itasset'
@@ -83,7 +83,7 @@ For this command to process the following conditions must be met:
 
                 elif model_type == 'device_model':
                     #
-                    # See itam.DeviceModel for notes for this scope.
+                    # See centurion_erp.itam.DeviceModel for notes for this scope.
                     #
 
                     model_type = 'itasset_model'

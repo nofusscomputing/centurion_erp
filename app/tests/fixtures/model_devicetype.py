@@ -2,8 +2,8 @@ import pytest
 
 from datetime import datetime
 
-from itam.models import DeviceType
-from itam.serializers.device_type import (
+from centurion_erp.itam.models import DeviceType
+from centurion_erp.itam.serializers.device_type import (
     DeviceTypeBaseSerializer,
     DeviceTypeModelSerializer,
     DeviceTypeViewSerializer,

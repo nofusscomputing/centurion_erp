@@ -20,8 +20,8 @@ from api.tests.abstract.api_permissions_viewset import (
 )
 from api.tests.abstract.test_metadata_functional import MetadataAttributesFunctional, MetaDataNavigationEntriesFunctional
 
-from itam.models.device import Device
-from itam.tasks.inventory import process_inventory
+from centurion_erp.itam.models.device import Device
+from centurion_erp.itam.tasks.inventory import process_inventory
 
 from settings.models.user_settings import UserSettings
 

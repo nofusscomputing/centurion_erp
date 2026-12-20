@@ -9,7 +9,7 @@ from centurion_erp.access.models.tenant import Tenant as Organization
 from devops.models.feature_flag import FeatureFlag
 from devops.models.software_enable_feature_flag import SoftwareEnableFeatureFlag
 
-from itam.models import Software
+from centurion_erp.itam.models import Software
 
 from devops.models.check_ins import CheckIn
 
