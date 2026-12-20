@@ -154,6 +154,6 @@ urlpatterns += [
     path(route = "/itam", view = include("centurion_erp.itam.urls_api")),
     path(route = "/itim", view = include("centurion_erp.itim.urls_api")),
     path(route = "/project_management", view = include("project_management.urls_api")),
-    path(route = "/settings", view = include("settings.urls_api")),
+    path(route = "/settings", view = include("centurion_erp.settings.urls_api")),
     path(route = '/public', view = include('api.urls_public')),
 ]

@@ -23,7 +23,7 @@ from api.tests.abstract.test_metadata_functional import MetadataAttributesFuncti
 from centurion_erp.itam.models.device import Device
 from centurion_erp.itam.tasks.inventory import process_inventory
 
-from settings.models.user_settings import UserSettings
+from centurion_erp.settings.models.user_settings import UserSettings
 
 User = django.contrib.auth.get_user_model()
 

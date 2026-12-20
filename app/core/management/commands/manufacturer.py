@@ -3,7 +3,7 @@ from django.db.models import Q
 
 from centurion_erp.access.models.company_base import Company
 
-from settings.models.app_settings import AppSettings
+from centurion_erp.settings.models.app_settings import AppSettings
 
 
 

@@ -6,7 +6,7 @@ from api.tests.unit.viewset.test_unit_super_user_viewset import (
     ModelRetrieveUpdateViewSetInheritedCases
 )
 
-from settings.viewsets.app_settings import (
+from centurion_erp.settings.viewsets.app_settings import (
     AppSettings,
     ViewSet,
 )

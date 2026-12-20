@@ -31,7 +31,7 @@ from project_management.viewsets import (
     project_type,
 )
 
-from settings.viewsets import (
+from centurion_erp.settings.viewsets import (
     app_settings,
     external_link,
     index as settings_index_v2,

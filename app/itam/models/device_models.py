@@ -14,7 +14,7 @@ from centurion_erp.core.models.centurion import CenturionModel
 
 from centurion_erp.core.models.manufacturer import Manufacturer
 
-from settings.models.app_settings import AppSettings
+from centurion_erp.settings.models.app_settings import AppSettings
 
 
 

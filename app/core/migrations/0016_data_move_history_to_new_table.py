@@ -40,7 +40,7 @@ from django.db import migrations, models
 # from project_management.models.project_state_history import ProjectState, ProjectStateHistory
 # from project_management.models.project_type_history import ProjectType, ProjectTypeHistory
 
-# from settings.models.external_link_history import ExternalLink, ExternalLinkHistory
+# from centurion_erp.settings.models.external_link_history import ExternalLink, ExternalLinkHistory
 
 
 

@@ -19,7 +19,7 @@ from devops.models.software_enable_feature_flag import SoftwareEnableFeatureFlag
 
 from centurion_erp.itam.models import Software
 
-from settings.models.app_settings import AppSettings
+from centurion_erp.settings.models.app_settings import AppSettings
 
 
 

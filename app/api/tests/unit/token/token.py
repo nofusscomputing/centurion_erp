@@ -11,7 +11,7 @@ from centurion_erp.access.models.tenant import Tenant as Organization
 
 from api.models.tokens import AuthToken
 
-from settings.models.user_settings import UserSettings
+from centurion_erp.settings.models.user_settings import UserSettings
 
 User = django.contrib.auth.get_user_model()
 

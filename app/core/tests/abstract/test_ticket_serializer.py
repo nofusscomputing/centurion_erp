@@ -17,7 +17,7 @@ from centurion_erp.core.models.ticket.ticket_category import TicketCategory
 from project_management.models.projects import Project
 from project_management.models.project_milestone import ProjectMilestone
 
-from settings.models.app_settings import AppSettings
+from centurion_erp.settings.models.app_settings import AppSettings
 
 User = django.contrib.auth.get_user_model()
 

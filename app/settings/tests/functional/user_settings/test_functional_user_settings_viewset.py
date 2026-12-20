@@ -9,7 +9,7 @@ from api.tests.functional.viewset.test_functional_user_viewset import (
     ModelRetrieveUpdateViewSetInheritedCases
 )
 
-from settings.viewsets.user_settings import (
+from centurion_erp.settings.viewsets.user_settings import (
     ViewSet,
 )
 

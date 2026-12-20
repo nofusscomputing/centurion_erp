@@ -3,7 +3,7 @@ from django.db.models import Q
 
 from centurion_erp.itam.models import SoftwareCategory
 
-from settings.models.app_settings import AppSettings
+from centurion_erp.settings.models.app_settings import AppSettings
 
 
 

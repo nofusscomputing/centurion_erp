@@ -31,7 +31,7 @@ from api.viewsets.common.common import (
     CommonReadOnlyListModelViewSet,
 )
 
-from settings.models.app_settings import AppSettings
+from centurion_erp.settings.models.app_settings import AppSettings
 
 User = django.contrib.auth.get_user_model()
 

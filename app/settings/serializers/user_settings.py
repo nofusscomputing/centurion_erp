@@ -4,7 +4,7 @@ from rest_framework import serializers
 
 from centurion_erp.access.serializers.organization import TenantBaseSerializer
 
-from settings.models.user_settings import UserSettings
+from centurion_erp.settings.models.user_settings import UserSettings
 
 
 

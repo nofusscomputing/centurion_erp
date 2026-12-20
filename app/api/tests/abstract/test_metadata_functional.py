@@ -12,7 +12,7 @@ from rest_framework.reverse import reverse
 from centurion_erp.access.models.role import Role
 from centurion_erp.access.models.tenant import Tenant
 
-from settings.models.app_settings import AppSettings
+from centurion_erp.settings.models.app_settings import AppSettings
 
 
 #

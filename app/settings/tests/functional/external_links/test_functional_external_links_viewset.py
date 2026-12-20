@@ -4,7 +4,7 @@ from api.tests.functional.viewset.test_functional_tenancy_viewset import (
     ModelRetrieveUpdateViewSetInheritedCases
 )
 
-from settings.viewsets.external_link import (
+from centurion_erp.settings.viewsets.external_link import (
     ViewSet,
 )
 

@@ -6,7 +6,7 @@ from centurion.lib.decorators import depreciate
 
 from centurion_erp.core.models.centurion import CenturionModel
 
-from settings.models.app_settings import AppSettings
+from centurion_erp.settings.models.app_settings import AppSettings
 
 
 
