@@ -4,9 +4,9 @@ from centurion_erp.access.serializers.organization import TenantBaseSerializer
 
 from api.serializers import common
 
-from assistance.models.model_knowledge_base_article import all_models, ModelKnowledgeBaseArticle
-from assistance.serializers.knowledge_base import KnowledgeBaseBaseSerializer
-from assistance.serializers.knowledge_base_category import KnowledgeBaseCategoryBaseSerializer
+from centurion_erp.assistance.models.model_knowledge_base_article import all_models, ModelKnowledgeBaseArticle
+from centurion_erp.assistance.serializers.knowledge_base import KnowledgeBaseBaseSerializer
+from centurion_erp.assistance.serializers.knowledge_base_category import KnowledgeBaseCategoryBaseSerializer
 
 from centurion_erp.core import exceptions as centurion_exceptions
 

@@ -4,7 +4,7 @@ from django.db import models
 
 from centurion_erp.access.fields import *
 
-from assistance.models.knowledge_base_category import KnowledgeBaseCategory
+from centurion_erp.assistance.models.knowledge_base_category import KnowledgeBaseCategory
 
 from centurion_erp.core.models.centurion import CenturionModel
 

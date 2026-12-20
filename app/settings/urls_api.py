@@ -1,4 +1,4 @@
-from assistance.viewsets import (
+from centurion_erp.assistance.viewsets import (
     knowledge_base_category as knowledge_base_category_v2,
 )
 

@@ -10,8 +10,8 @@ from centurion.serializers.user import UserBaseSerializer
 
 from api.serializers import common
 
-from assistance.models.knowledge_base import KnowledgeBase
-from assistance.serializers.knowledge_base_category import KnowledgeBaseCategoryBaseSerializer
+from centurion_erp.assistance.models.knowledge_base import KnowledgeBase
+from centurion_erp.assistance.serializers.knowledge_base_category import KnowledgeBaseCategoryBaseSerializer
 
 from centurion_erp.core import fields as centurion_field
 

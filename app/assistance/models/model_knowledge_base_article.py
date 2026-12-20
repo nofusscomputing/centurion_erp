@@ -6,7 +6,7 @@ from django.db import models
 from centurion_erp.access.fields import *
 from centurion_erp.access.models.tenancy import TenancyObject
 
-from assistance.models.knowledge_base import KnowledgeBase
+from centurion_erp.assistance.models.knowledge_base import KnowledgeBase
 
 from centurion_erp.core.lib.feature_not_used import FeatureNotUsed
 

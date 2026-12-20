@@ -2,7 +2,7 @@ import pytest
 
 from api.tests.unit.viewset.test_unit_tenancy_viewset import ModelViewSetInheritedCases
 
-from assistance.viewsets.knowledge_base_category import (
+from centurion_erp.assistance.viewsets.knowledge_base_category import (
     KnowledgeBaseCategory,
     ViewSet,
 )

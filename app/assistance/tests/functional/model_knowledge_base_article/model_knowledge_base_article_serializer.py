@@ -9,8 +9,8 @@ from rest_framework.exceptions import ValidationError
 from centurion_erp.access.models.tenant import Tenant as Organization
 from centurion_erp.access.models.team import Team
 
-from assistance.models.model_knowledge_base_article import KnowledgeBase, ModelKnowledgeBaseArticle
-from assistance.serializers.model_knowledge_base_article import ModelKnowledgeBaseArticleModelSerializer
+from centurion_erp.assistance.models.model_knowledge_base_article import KnowledgeBase, ModelKnowledgeBaseArticle
+from centurion_erp.assistance.serializers.model_knowledge_base_article import ModelKnowledgeBaseArticleModelSerializer
 
 from centurion_erp.itam.models.device import Device
 

@@ -5,7 +5,7 @@ from django.test import TestCase
 
 from api.tests.abstract.test_metadata_functional import MetadataAttributesFunctional, MetaDataNavigationEntriesFunctional
 
-from assistance.models.knowledge_base import KnowledgeBase, KnowledgeBaseCategory
+from centurion_erp.assistance.models.knowledge_base import KnowledgeBase, KnowledgeBaseCategory
 
 
 

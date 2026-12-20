@@ -7,7 +7,7 @@ from rest_framework.reverse import reverse
 
 from centurion_erp.access.models.tenancy import TenancyObject
 
-from assistance.models.knowledge_base import KnowledgeBase
+from centurion_erp.assistance.models.knowledge_base import KnowledgeBase
 
 from centurion.lib.decorators import depreciate
 

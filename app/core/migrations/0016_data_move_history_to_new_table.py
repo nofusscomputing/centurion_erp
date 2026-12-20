@@ -9,8 +9,8 @@ from django.db import migrations, models
 # from centurion_erp.access.models.organization_history import Tenant, OrganizationHistory
 # from centurion_erp.access.models.team_history import Team, TeamHistory
 
-# from assistance.models.knowledge_base_history import KnowledgeBase, KnowledgeBaseHistory
-# from assistance.models.knowledge_base_category_history import KnowledgeBaseCategory, KnowledgeBaseCategoryHistory
+# from centurion_erp.assistance.models.knowledge_base_history import KnowledgeBase, KnowledgeBaseHistory
+# from centurion_erp.assistance.models.knowledge_base_category_history import KnowledgeBaseCategory, KnowledgeBaseCategoryHistory
 
 # from config_management.models.config_groups_history import ConfigGroups, ConfigGroupsHistory
 # from config_management.models.config_groups_hosts_history import ConfigGroupHosts, ConfigGroupHostsHistory

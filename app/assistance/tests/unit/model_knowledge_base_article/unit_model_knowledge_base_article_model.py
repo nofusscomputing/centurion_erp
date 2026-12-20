@@ -9,7 +9,7 @@ from centurion.tests.unit.test_unit_models import (
     TenancyObjectInheritedCases
 )
 
-from assistance.models.model_knowledge_base_article import KnowledgeBase, ModelKnowledgeBaseArticle
+from centurion_erp.assistance.models.model_knowledge_base_article import KnowledgeBase, ModelKnowledgeBaseArticle
 
 from centurion_erp.itam.models.device import Device
 

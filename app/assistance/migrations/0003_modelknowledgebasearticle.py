@@ -2,7 +2,7 @@
 
 import centurion_erp.access.fields
 import centurion_erp.access.models
-import assistance.models.model_knowledge_base_article
+import centurion_erp.assistance.models.model_knowledge_base_article
 import django.db.models.deletion
 import django.utils.timezone
 from django.db import migrations, models
@@ -21,7 +21,7 @@ class Migration(migrations.Migration):
             fields=[
                 ('is_global', models.BooleanField(default=False, help_text='Is this a global object?', verbose_name='Global Object')),
                 ('id', models.AutoField(help_text='ID of this KB article link', primary_key=True, serialize=False, unique=True, verbose_name='ID')),
-                ('model', models.CharField(choices=assistance.models.model_knowledge_base_article.all_models, help_text='Model type to link to article article', max_length=50, verbose_name='Model Type')),
+                ('model', models.CharField(choices=centurion_erp.assistance.models.model_knowledge_base_article.all_models, help_text='Model type to link to article article', max_length=50, verbose_name='Model Type')),
                 ('model_pk', models.IntegerField(help_text='PK of the model the article is linked to', verbose_name='Model Primary Key')),
                 ('created', centurion_erp.access.fields.AutoCreatedField(default=django.utils.timezone.now, editable=False, help_text='Date and time of creation', verbose_name='Created')),
                 ('modified', centurion_erp.access.fields.AutoLastModifiedField(default=django.utils.timezone.now, editable=False, help_text='Date and time of last modification', verbose_name='Modified')),

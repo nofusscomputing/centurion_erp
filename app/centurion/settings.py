@@ -315,7 +315,7 @@ INSTALLED_APPS = [
     'centurion_erp.access',
     'centurion_erp.itam',
     'centurion_erp.itim',
-    'assistance.apps.AssistanceConfig',
+    'centurion_erp.assistance',
     'settings.apps.SettingsConfig',
     'drf_spectacular',
     'drf_spectacular_sidecar',

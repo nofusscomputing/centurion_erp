@@ -4,7 +4,7 @@ from centurion_erp.access.serializers.organization import TenantBaseSerializer
 
 from api.serializers import common
 
-from assistance.serializers.knowledge_base import KnowledgeBaseBaseSerializer
+from centurion_erp.assistance.serializers.knowledge_base import KnowledgeBaseBaseSerializer
 
 from project_management.models.project_states import ProjectState
 
