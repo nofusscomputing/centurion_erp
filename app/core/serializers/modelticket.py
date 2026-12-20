@@ -115,6 +115,7 @@ class ModelSerializer(
         ):    # Sub-model does not match serializer model
 
             serializer_module = (
+                    'centurion_erp.' +
                     f'{serializer_model.model._meta.app_label}.serializers.'
                     f'{serializer_model._base_model._meta.model_name}_'
                     f'{serializer_model.model._meta.model_name}'

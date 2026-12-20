@@ -46,7 +46,7 @@ def spectacular_request_serializers( serializer_type = 'Model'):
                 serializer_name += '_' + model._meta.model_name
 
             serializer_module = importlib.import_module(
-                model._meta.app_label + '.serializers.' + str(
+                'centurion_erp.' + model._meta.app_label + '.serializers.' + str(
                     serializer_name
                 )
             )
