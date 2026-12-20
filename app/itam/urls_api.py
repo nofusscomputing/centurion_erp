@@ -1,6 +1,6 @@
 from centurion_erp.centurion_feature_flag.urls.routers import DefaultRouter
 
-from accounting.viewsets import asset
+from centurion_erp.accounting.viewsets import asset
 
 from centurion_erp.devops.viewsets import (
     software_enable_feature_flag,

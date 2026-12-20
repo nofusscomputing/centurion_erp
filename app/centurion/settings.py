@@ -325,7 +325,7 @@ INSTALLED_APPS = [
     'centurion_erp.centurion_feature_flag',
     'centurion_erp.human_resources',
     'centurion_erp.itops',
-    'accounting.apps.AccountingConfig',
+    'centurion_erp.accounting',
 ]
 
 MIDDLEWARE = [

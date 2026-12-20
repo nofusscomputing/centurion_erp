@@ -1,6 +1,6 @@
 import pytest
 
-from accounting.models.asset_base import AssetBase
+from centurion_erp.accounting.models.asset_base import AssetBase
 
 from api.tests.functional.test_functional_api_fields import (
     APIFieldsInheritedCases,

@@ -1,6 +1,6 @@
 import pytest
 
-from accounting.tests.functional.asset_base.test_functional_asset_base_serializer import (
+from centurion_erp.accounting.tests.functional.asset_base.test_functional_asset_base_serializer import (
     MockView
 )
 

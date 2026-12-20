@@ -2,7 +2,7 @@ import pytest
 
 from django.db import models
 
-from accounting.tests.unit.asset_base.test_unit_asset_base_model import (
+from centurion_erp.accounting.tests.unit.asset_base.test_unit_asset_base_model import (
     AssetBaseModelInheritedCases,
     AssetBase
 )

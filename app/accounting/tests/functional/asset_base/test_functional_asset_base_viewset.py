@@ -5,7 +5,7 @@ from rest_framework.reverse import reverse
 
 from api.tests.functional.viewset.test_functional_tenancy_viewset import SubModelViewSetInheritedCases
 
-from accounting.viewsets.asset import (
+from centurion_erp.accounting.viewsets.asset import (
     NoDocsViewSet,
     ViewSet,
 )

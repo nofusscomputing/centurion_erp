@@ -1,6 +1,6 @@
 import pytest
 
-from accounting.viewsets.asset import (
+from centurion_erp.accounting.viewsets.asset import (
     NoDocsViewSet,
     ViewSet,
 )

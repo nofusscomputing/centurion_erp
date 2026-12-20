@@ -1,6 +1,6 @@
 import pytest
 
-from accounting.models.asset_base import AssetBase
+from centurion_erp.accounting.models.asset_base import AssetBase
 
 
 
@@ -18,7 +18,7 @@ def model(request):
 @pytest.fixture(scope='function')
 def create_serializer():
 
-    from accounting.serializers.assetbase import ModelSerializer
+    from centurion_erp.accounting.serializers.assetbase import ModelSerializer
 
 
     yield ModelSerializer

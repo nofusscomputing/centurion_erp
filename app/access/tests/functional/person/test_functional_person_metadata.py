@@ -7,7 +7,7 @@ from centurion_erp.access.tests.functional.entity.test_functional_entity_metadat
     EntityMetadataInheritedCases
 )
 
-from accounting.models.asset_base import AssetBase
+from centurion_erp.accounting.models.asset_base import AssetBase
 
 
 
