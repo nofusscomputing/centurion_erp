@@ -44,10 +44,19 @@ if settings.API_ENABLED:
 
     ]
 
+    auth_urlpatterns = [
+        path(
+            'login',
+            auth_views.LoginView.as_view(
+                template_name='rest_framework/login.html'
+            ),
+            name='login',
+        ),
+    ]
 
     urlpatterns += [
-        path('api/v2/auth/login', auth_views.LoginView.as_view(template_name='rest_framework/login.html'), name='login'),
-        path('api/v2/auth/logout', auth_views.LogoutView.as_view(), name='logout'),
+        path(route = 'api/v2/auth/', view = include((auth_urlpatterns, 'rest_framework'))),
+        path(route = 'api/v2/auth/logout', view = auth_views.LogoutView.as_view(), name='logout'),
     ]
 
 
