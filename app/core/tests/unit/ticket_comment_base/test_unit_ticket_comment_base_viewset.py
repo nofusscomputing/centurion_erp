@@ -3,7 +3,7 @@ import pytest
 from django.db import models
 from types import NoneType
 
-from access.permissions.super_user import SuperUserPermissions
+from centurion_erp.access.permissions.super_user import SuperUserPermissions
 
 from api.tests.unit.viewset.test_unit_tenancy_viewset import (
     SubModelViewSetInheritedCases

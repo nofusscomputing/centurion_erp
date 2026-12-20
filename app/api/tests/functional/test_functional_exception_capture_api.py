@@ -63,7 +63,7 @@ class APIExceptionAddInheritedCases(
         )
 
         mocker.patch(
-            "access.managers.tenancy.TenancyManager.create",
+            "centurion_erp.access.managers.tenancy.TenancyManager.create",
             side_effect = param_exception("an integrity error occured....")
         )
 

@@ -3,7 +3,7 @@ import pytest
 
 from django.test import TestCase
 
-from access.models.tenant import Tenant as Organization
+from centurion_erp.access.models.tenant import Tenant as Organization
 
 from api.tests.abstract.test_metadata_functional import MetadataAttributesFunctional, MetaDataNavigationEntriesFunctional
 

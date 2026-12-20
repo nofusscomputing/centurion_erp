@@ -1,6 +1,6 @@
 import pytest
 
-from access.models.entity import Entity
+from centurion_erp.access.models.entity import Entity
 
 
 
@@ -18,7 +18,7 @@ def model(request):
 @pytest.fixture(scope='function')
 def create_serializer():
 
-    from access.serializers.entity import ModelSerializer
+    from centurion_erp.access.serializers.entity import ModelSerializer
 
 
     yield ModelSerializer

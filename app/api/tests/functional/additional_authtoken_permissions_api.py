@@ -417,7 +417,7 @@ class AdditionalTestCases:
         url = the_model.get_url( many = True )
 
         mocker.patch(
-            # "access.managers.tenancy.TenancyManager.create",
+            # "centurion_erp.access.managers.tenancy.TenancyManager.create",
             f"{model.__module__}.{model.__name__}.objects.create",
             side_effect = param_exception("an integrity error occured....")
         )

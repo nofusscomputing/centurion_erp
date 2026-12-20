@@ -144,7 +144,7 @@ urlpatterns = [
 urlpatterns += router.urls
 
 urlpatterns += [
-    path(route = "/access", view = include("access.urls_api")),
+    path(route = "/access", view = include("centurion_erp.access.urls_api")),
     path(route = "/accounting", view = include("accounting.urls")),
     path(route = "/assistance", view = include("assistance.urls_api")),
     path(route = "/config_management", view = include("config_management.urls_api")),

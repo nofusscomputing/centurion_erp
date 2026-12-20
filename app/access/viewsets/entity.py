@@ -12,7 +12,7 @@ from drf_spectacular.utils import (
 
 from rest_framework.reverse import reverse
 
-from access.models import (    # pylint: disable=W0611:unused-import
+from centurion_erp.access.models import (    # pylint: disable=W0611:unused-import
     contact,
     company_base,
     person,
@@ -20,7 +20,7 @@ from access.models import (    # pylint: disable=W0611:unused-import
 
 )
 
-from access.models.entity import (
+from centurion_erp.access.models.entity import (
     Entity,
 )
 

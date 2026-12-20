@@ -3,13 +3,13 @@ from django.contrib.auth.models import Group
 
 from rest_framework.reverse import reverse
 
-from access.fields import (
+from centurion_erp.access.fields import (
     AutoCreatedField,
     AutoLastModifiedField
 )
 
-from access.models.tenant import Tenant
-from access.models.tenancy import TenancyObject
+from centurion_erp.access.models.tenant import Tenant
+from centurion_erp.access.models.tenancy import TenancyObject
 
 from centurion.lib.decorators import depreciate
 
@@ -20,7 +20,7 @@ from core import exceptions as centurion_exceptions
 @depreciate(
     depreciated_in = '1.21.0',
     removed_in = '2.0',
-    replacement = 'access.models.roles',
+    replacement = 'centurion_erp.access.models.roles',
     skip_tests = True,
 )
 class Team(Group, TenancyObject):    # pragma: no cover

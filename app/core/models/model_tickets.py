@@ -2,7 +2,7 @@ from django.contrib.auth.models import ContentType
 from django.db import models
 from django.utils.ipv6 import ValidationError
 
-from access.fields import AutoLastModifiedField
+from centurion_erp.access.fields import AutoLastModifiedField
 
 from core.managers.ticketmodel import TicketModelManager
 from core.models.centurion import CenturionModel

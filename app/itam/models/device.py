@@ -13,7 +13,7 @@ from django.core.exceptions import (
 from django.db import models
 from django.utils.timezone import now
 
-from access.fields import AutoLastModifiedField
+from centurion_erp.access.fields import AutoLastModifiedField
 
 from centurion.helpers.merge_software import merge_software
 from centurion.lib.decorators import depreciate

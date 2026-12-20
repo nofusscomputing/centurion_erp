@@ -2,7 +2,7 @@ import pytest
 
 from django.db import models
 
-from access.tests.unit.contact.test_unit_contact_model import (
+from centurion_erp.access.tests.unit.contact.test_unit_contact_model import (
     ContactModelInheritedCases
 )
 

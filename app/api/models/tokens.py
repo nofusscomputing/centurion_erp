@@ -6,11 +6,11 @@ from django.conf import settings
 from django.db import models
 from django.forms import ValidationError
 
-from access.fields import (
+from centurion_erp.access.fields import (
     AutoCreatedField,
     AutoLastModifiedField
 )
-from access.managers.user import UserManager
+from centurion_erp.access.managers.user import UserManager
 
 from core.mixins.centurion import Centurion
 

@@ -3,8 +3,8 @@ import importlib
 from django.apps import apps
 from django.db import models
 
-from access.fields import *
-from access.models.tenancy import TenancyObject
+from centurion_erp.access.fields import *
+from centurion_erp.access.models.tenancy import TenancyObject
 
 from assistance.models.knowledge_base import KnowledgeBase
 

@@ -4,8 +4,8 @@ from django.db import models
 
 from rest_framework.reverse import reverse
 
-from access.managers.tenancy import TenancyManager
-from access.models.tenant import Tenant
+from centurion_erp.access.managers.tenancy import TenancyManager
+from centurion_erp.access.models.tenant import Tenant
 
 from centurion.lib.decorators import depreciate
 
@@ -16,7 +16,7 @@ from core.mixins.history_save import SaveHistory
 @depreciate(
     depreciated_in = '1.19.0',
     removed_in = '2.0',
-    replacement = 'access.models.roles',
+    replacement = 'centurion_erp.access.models.roles',
     skip_tests = True,
 )
 class TenancyObject(SaveHistory):    # pragma: no cover

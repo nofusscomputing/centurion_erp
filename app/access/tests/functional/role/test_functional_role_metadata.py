@@ -2,7 +2,7 @@ import pytest
 
 from django.test import TestCase
 
-from access.models.role import Role
+from centurion_erp.access.models.role import Role
 
 from api.tests.abstract.test_metadata_functional import MetadataAttributesFunctional
 

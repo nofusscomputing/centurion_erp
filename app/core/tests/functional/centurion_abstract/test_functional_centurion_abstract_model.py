@@ -2,7 +2,7 @@ import pytest
 
 from django.apps import apps
 
-from access.tests.functional.tenancy_abstract.test_functional_tenancy_abstract_model import (
+from centurion_erp.access.tests.functional.tenancy_abstract.test_functional_tenancy_abstract_model import (
     TenancyAbstractModelInheritedCases
 )
 

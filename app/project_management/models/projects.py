@@ -3,7 +3,7 @@ from django.contrib.auth.models import Group
 from django.core.exceptions import ValidationError
 from django.db import models
 
-from access.fields import AutoLastModifiedField
+from centurion_erp.access.fields import AutoLastModifiedField
 
 from core.models.centurion import CenturionModel
 from core.models.ticket.ticket_enum_values import TicketValues

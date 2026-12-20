@@ -1,7 +1,7 @@
 import pytest
 
-from access.models.company_base import Company
-from access.tests.unit.entity.test_unit_entity_viewset import (
+from centurion_erp.access.models.company_base import Company
+from centurion_erp.access.tests.unit.entity.test_unit_entity_viewset import (
     EntityViewsetInheritedCases
 )
 

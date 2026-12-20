@@ -1,6 +1,6 @@
 import pytest
 
-from access.models.entity import Entity
+from centurion_erp.access.models.entity import Entity
 
 from api.tests.functional.test_functional_api_fields import (
     APIFieldsInheritedCases,

@@ -4,8 +4,8 @@ from django.db.models import fields
 
 from rest_framework.exceptions import ValidationError
 
-from access.models.tenant import Tenant as Organization
-from access.tests.unit.tenancy_object.test_unit_tenancy_object_model import (
+from centurion_erp.access.models.tenant import Tenant as Organization
+from centurion_erp.access.tests.unit.tenancy_object.test_unit_tenancy_object_model import (
     TenancyObjectInheritedCases as AccessTenancyObjectInheritedCases
 )
 
@@ -295,7 +295,7 @@ class TenancyObjectInheritedCases(
 ):
     """Test Cases for models that inherit from
 
-    access.models.tenancy.TenancyObject"""
+    centurion_erp.access.models.tenancy.TenancyObject"""
 
     model = None
 
@@ -371,7 +371,7 @@ class NonTenancyObjectInheritedCases(
 ):
     """Test Cases for models that don't inherit from
 
-    access.models.tenancy.TenancyObject"""
+    centurion_erp.access.models.tenancy.TenancyObject"""
 
     model = None
 

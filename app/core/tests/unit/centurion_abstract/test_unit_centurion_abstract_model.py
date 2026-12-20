@@ -6,7 +6,7 @@ from django.utils.timezone import now
 
 from pytest_simplified import NOT_USED
 
-from access.tests.unit.tenancy_abstract.test_unit_tenancy_abstract_model import (
+from centurion_erp.access.tests.unit.tenancy_abstract.test_unit_tenancy_abstract_model import (
     TenancyAbstractModelInheritedCases
 )
 

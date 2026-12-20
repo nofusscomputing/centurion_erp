@@ -6,8 +6,8 @@ from django.conf import settings
 from django.contrib.auth.models import ContentType
 from django.db import migrations, models
 
-# from access.models.organization_history import Tenant, OrganizationHistory
-# from access.models.team_history import Team, TeamHistory
+# from centurion_erp.access.models.organization_history import Tenant, OrganizationHistory
+# from centurion_erp.access.models.team_history import Team, TeamHistory
 
 # from assistance.models.knowledge_base_history import KnowledgeBase, KnowledgeBaseHistory
 # from assistance.models.knowledge_base_category_history import KnowledgeBaseCategory, KnowledgeBaseCategoryHistory

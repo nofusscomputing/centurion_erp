@@ -13,9 +13,9 @@ from pytest_simplified.suites.attributes import ClassAttributesTestCases
 from pytest_simplified.suites.functions import ClassFunctionsTestCases
 
 from api.permissions.default import DefaultDenyPermission
-from access.models.tenant import Tenant as Organization, Tenant
-from access.models.team import Team
-from access.models.team_user import TeamUsers
+from centurion_erp.access.models.tenant import Tenant as Organization, Tenant
+from centurion_erp.access.models.team import Team
+from centurion_erp.access.models.team_user import TeamUsers
 
 from api.react_ui_metadata import ReactUIMetadata
 from api.viewsets.common.common import (

@@ -3,7 +3,7 @@ from rest_framework.reverse import reverse
 from rest_framework import serializers
 from rest_framework.exceptions import ValidationError
 
-from access.serializers.organization import TenantBaseSerializer
+from centurion_erp.access.serializers.organization import TenantBaseSerializer
 
 from centurion.serializers.group import GroupBaseSerializer
 from centurion.serializers.user import UserBaseSerializer

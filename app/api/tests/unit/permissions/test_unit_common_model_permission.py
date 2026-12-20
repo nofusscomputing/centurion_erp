@@ -305,7 +305,7 @@ class CenturionModelPermissionTestCases(
         """Test Function called
 
         Ensure that fn `permission_allowed_finaliser` is Not called for anon
-        user, as they should be denied access.
+        user, as they should be denied centurion_erp.access.
         """
 
         view = viewset(

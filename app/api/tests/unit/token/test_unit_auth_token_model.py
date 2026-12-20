@@ -6,7 +6,7 @@ from django.utils.timezone import now
 
 from pytest_simplified import NOT_USED
 
-from access.tests.unit.managers.test_unit_user_manager import (
+from centurion_erp.access.tests.unit.managers.test_unit_user_manager import (
     UserManagerInheritedCases
 )
 

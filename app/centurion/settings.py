@@ -312,7 +312,7 @@ INSTALLED_APPS = [
     'social_django',
     'django_celery_results',
     'core.apps.CoreConfig',
-    'access.apps.AccessConfig',
+    'centurion_erp.access',
     'itam.apps.ItamConfig',
     'itim.apps.ItimConfig',
     'assistance.apps.AssistanceConfig',
@@ -339,7 +339,7 @@ MIDDLEWARE = [
     'django.middleware.clickjacking.XFrameOptionsMiddleware',
 
     'centurion.middleware.trace_calls.TraceCallsMiddleware',
-    'access.middleware.request.RequestTenancy',
+    'centurion_erp.access.middleware.request.RequestTenancy',
     'core.middleware.get_request.RequestMiddleware',
     'centurion.middleware.timezone.TimezoneMiddleware',
     'centurion_feature_flag.middleware.feature_flag.FeatureFlagMiddleware',

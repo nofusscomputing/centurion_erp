@@ -4,9 +4,9 @@ import pytest
 from django.contrib.auth.models import Permission
 from django.contrib.contenttypes.models import ContentType
 
-from access.models.tenant import Tenant as Organization
-from access.models.team import Team
-from access.models.team_user import TeamUsers
+from centurion_erp.access.models.tenant import Tenant as Organization
+from centurion_erp.access.models.team import Team
+from centurion_erp.access.models.team_user import TeamUsers
 
 from rest_framework.exceptions import ValidationError
 

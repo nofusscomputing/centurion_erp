@@ -2,11 +2,11 @@ from rest_framework import serializers
 
 from drf_spectacular.utils import extend_schema_serializer
 
-from access.models.entity import Entity
+from centurion_erp.access.models.entity import Entity
 
 from api.serializers import common
 
-from access.serializers.organization import TenantBaseSerializer
+from centurion_erp.access.serializers.organization import TenantBaseSerializer
 
 
 

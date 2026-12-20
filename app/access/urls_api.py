@@ -2,7 +2,7 @@ from django.apps import apps
 
 from centurion_feature_flag.urls.routers import DefaultRouter
 
-from access.viewsets import (
+from centurion_erp.access.viewsets import (
     entity,
     index as access_v2,
     organization,

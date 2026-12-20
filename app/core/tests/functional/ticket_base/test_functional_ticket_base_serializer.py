@@ -6,7 +6,7 @@ from rest_framework.exceptions import (
     ValidationError
 )
 
-from access.models.entity import Entity
+from centurion_erp.access.models.entity import Entity
 
 from core.fields.markdown import MarkdownField
 from core.models.ticket.ticket_category import TicketCategory

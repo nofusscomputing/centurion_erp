@@ -6,7 +6,7 @@ from django.utils import timezone
 from celery import shared_task
 from celery.utils.log import get_task_logger
 
-from access.models.tenant import Tenant as Organization
+from centurion_erp.access.models.tenant import Tenant as Organization
 
 from itam.serializers.inventory import InventorySerializer
 

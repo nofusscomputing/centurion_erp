@@ -9,8 +9,8 @@ from rest_framework.reverse import reverse
 from rest_framework.test import APIClient
 from rest_framework.permissions import OperandHolder
 
-from access.models.tenant import Tenant
-from access.models.role import Role
+from centurion_erp.access.models.tenant import Tenant
+from centurion_erp.access.models.role import Role
 from api.viewsets.common.common import (
     Create,
     Destroy,

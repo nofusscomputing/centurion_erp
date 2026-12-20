@@ -1,6 +1,6 @@
 from rest_framework import viewsets
 
-from access.permissions.user import UserPermissions
+from centurion_erp.access.permissions.user import UserPermissions
 
 from .common import (
     CommonModelCreateViewSet,

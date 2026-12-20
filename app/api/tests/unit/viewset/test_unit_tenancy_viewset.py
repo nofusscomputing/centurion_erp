@@ -3,7 +3,7 @@ import pytest
 
 from pytest_simplified import NOT_USED
 
-from access.tests.unit.mixin_tenancy.test_unit_tenancy_permission_mixin import (
+from centurion_erp.access.tests.unit.mixin_tenancy.test_unit_tenancy_permission_mixin import (
     TenancyMixinInheritedCases
 )
 

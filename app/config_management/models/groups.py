@@ -5,7 +5,7 @@ from django.core.exceptions import (
 )
 from django.db import models
 
-from access.fields import AutoLastModifiedField
+from centurion_erp.access.fields import AutoLastModifiedField
 
 from centurion.lib.decorators import depreciate
 from centurion.helpers.merge_software import merge_software

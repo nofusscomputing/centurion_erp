@@ -7,9 +7,9 @@ from django.test import TestCase
 
 from rest_framework.relations import Hyperlink
 
-from access.models.tenant import Tenant as Organization
-from access.models.team import Team
-from access.models.team_user import TeamUsers
+from centurion_erp.access.models.tenant import Tenant as Organization
+from centurion_erp.access.models.team import Team
+from centurion_erp.access.models.team_user import TeamUsers
 
 from api.tests.abstract.api_fields import APITenancyObject
 

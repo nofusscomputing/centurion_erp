@@ -1,6 +1,6 @@
 from django.db import models
 
-from access.fields import AutoLastModifiedField
+from centurion_erp.access.fields import AutoLastModifiedField
 
 from core import exceptions as centurion_exceptions
 from core.models.centurion import CenturionModel

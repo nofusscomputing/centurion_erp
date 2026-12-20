@@ -3,7 +3,7 @@ import re
 from django.db import models
 from django.forms import ValidationError
 
-from access.fields import AutoLastModifiedField
+from centurion_erp.access.fields import AutoLastModifiedField
 
 from core.models.centurion import CenturionModel
 

@@ -3,8 +3,8 @@ from drf_spectacular.utils import extend_schema_serializer
 from rest_framework.reverse import reverse
 from rest_framework import serializers
 
-from access.serializers.organization import TenantBaseSerializer
-from access.serializers.entity_company import (
+from centurion_erp.access.serializers.organization import TenantBaseSerializer
+from centurion_erp.access.serializers.entity_company import (
     BaseSerializer as CompanyBaseSerializer,
 )
 

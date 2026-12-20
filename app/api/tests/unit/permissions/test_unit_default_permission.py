@@ -1,6 +1,6 @@
 import pytest
 
-from access.tests.unit.permission_tenancy.test_unit_tenancy_permission import (
+from centurion_erp.access.tests.unit.permission_tenancy.test_unit_tenancy_permission import (
     MyMockView
 )
 

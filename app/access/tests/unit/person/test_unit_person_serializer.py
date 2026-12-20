@@ -4,7 +4,7 @@ from rest_framework.exceptions import (
     ValidationError
 )
 
-from access.tests.unit.entity.test_unit_entity_serializer import (
+from centurion_erp.access.tests.unit.entity.test_unit_entity_serializer import (
     EntitySerializerInheritedCases
 )
 

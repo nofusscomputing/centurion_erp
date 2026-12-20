@@ -5,7 +5,7 @@ from django.test import Client, TestCase
 
 from api.tests.unit.viewset.test_unit_authenticated_viewset import IndexViewsetInheritedCases
 
-from access.viewsets.index import Index
+from centurion_erp.access.viewsets.index import Index
 
 
 

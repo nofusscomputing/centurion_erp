@@ -3,7 +3,7 @@ import pytest
 from django.apps import apps
 from django.db import models
 
-from access.tests.unit.managers.test_unit_tenancy_manager import has_arg_kwarg
+from centurion_erp.access.tests.unit.managers.test_unit_tenancy_manager import has_arg_kwarg
 
 from core.models.ticket_comment_solution import TicketCommentSolution
 

@@ -12,9 +12,9 @@ from django.test.utils import override_settings
 
 from unittest.mock import patch
 
-from access.models.tenant import Tenant as Organization
-from access.models.team import Team
-from access.models.team_user import TeamUsers
+from centurion_erp.access.models.tenant import Tenant as Organization
+from centurion_erp.access.models.team import Team
+from centurion_erp.access.models.team_user import TeamUsers
 
 # from api.views.mixin import OrganizationPermissionAPI
 from api.serializers.inventory import Inventory

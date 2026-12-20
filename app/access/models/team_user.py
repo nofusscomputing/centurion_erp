@@ -6,13 +6,13 @@ from django.contrib.auth.models import Group
 
 from rest_framework.reverse import reverse
 
-from access.fields import (
+from centurion_erp.access.fields import (
     AutoCreatedField,
     AutoLastModifiedField
 )
 
-from access.models.tenant import Tenant
-from access.models.team import Team
+from centurion_erp.access.models.tenant import Tenant
+from centurion_erp.access.models.team import Team
 
 from centurion.lib.decorators import depreciate
 

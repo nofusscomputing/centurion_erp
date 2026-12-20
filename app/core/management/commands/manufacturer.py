@@ -1,7 +1,7 @@
 from django.core.management.base import BaseCommand
 from django.db.models import Q
 
-from access.models.company_base import Company
+from centurion_erp.access.models.company_base import Company
 
 from settings.models.app_settings import AppSettings
 

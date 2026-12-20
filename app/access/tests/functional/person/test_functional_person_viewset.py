@@ -1,6 +1,6 @@
 import pytest
 
-from access.tests.functional.entity.test_functional_entity_viewset import (
+from centurion_erp.access.tests.functional.entity.test_functional_entity_viewset import (
     EntityViewsetInheritedCases
 )
 

@@ -1,7 +1,7 @@
 from django.apps import apps
 from django.contrib.auth.models import Permission, AbstractUser
 
-from access.models.tenant import Tenant
+from centurion_erp.access.models.tenant import Tenant
 
 
 

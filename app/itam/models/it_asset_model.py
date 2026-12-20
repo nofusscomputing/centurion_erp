@@ -3,7 +3,7 @@ import re
 from django.apps import apps
 from django.db import models
 
-from access.fields import AutoLastModifiedField
+from centurion_erp.access.fields import AutoLastModifiedField
 
 from core.models.centurion import CenturionModel
 
