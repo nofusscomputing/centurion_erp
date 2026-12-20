@@ -7,7 +7,7 @@ from api.tests.abstract.test_metadata_functional import (
     MetaDataNavigationEntriesFunctional
 )
 
-from itim.models.clusters import Cluster
+from centurion_erp.itim.models.clusters import Cluster
 
 
 

@@ -8,7 +8,7 @@ from centurion_erp.core.viewsets.ticket import (
     ViewSet,
 )
 
-from itim.models.ticket_problem import (
+from centurion_erp.itim.models.ticket_problem import (
     ProblemTicket
 )
 

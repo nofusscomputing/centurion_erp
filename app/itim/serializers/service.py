@@ -5,9 +5,9 @@ from centurion_erp.access.serializers.organization import TenantBaseSerializer
 
 from api.serializers import common
 
-from itim.serializers.cluster import ClusterBaseSerializer
-from itim.serializers.port import PortBaseSerializer
-from itim.models.services import Service
+from centurion_erp.itim.serializers.cluster import ClusterBaseSerializer
+from centurion_erp.itim.serializers.port import PortBaseSerializer
+from centurion_erp.itim.models.services import Service
 
 from centurion_erp.itam.serializers.assetbase_itasset import (
     ITAsset,

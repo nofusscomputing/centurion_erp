@@ -59,7 +59,7 @@ def plugin(
 
             if item_type == 'cluster':
 
-                from itim.models.clusters import Cluster
+                from centurion_erp.itim.models.clusters import Cluster
 
                 model = Cluster
 
@@ -91,7 +91,7 @@ def plugin(
 
             elif item_type == 'service':
 
-                from itim.models.services import Service
+                from centurion_erp.itim.models.services import Service
 
                 model = Service
 

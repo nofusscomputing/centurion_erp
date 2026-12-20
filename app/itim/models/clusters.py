@@ -319,7 +319,7 @@ class Cluster(
     @property
     def rendered_config(self):
 
-        from itim.models.services import Service
+        from centurion_erp.itim.models.services import Service
 
         rendered_config: dict = {}
 

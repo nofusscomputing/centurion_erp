@@ -470,7 +470,7 @@ class Device(
 
                 config.update(self.config)
 
-            from itim.models.services import Service
+            from centurion_erp.itim.models.services import Service
             services = Service.objects.filter(
                 device = self.pk
             )

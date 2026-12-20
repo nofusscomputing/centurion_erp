@@ -2,7 +2,7 @@ import pytest
 
 from api.tests.functional.viewset.test_functional_tenancy_viewset import ModelViewSetInheritedCases
 
-from itim.viewsets.cluster import (
+from centurion_erp.itim.viewsets.cluster import (
     ViewSet,
 )
 

@@ -6,7 +6,7 @@ from centurion_erp.core.serializers.ticketbase import (
     ViewSerializer as TicketViewSerializer
 )
 
-from itim.models.ticket_problem import ProblemTicket
+from centurion_erp.itim.models.ticket_problem import ProblemTicket
 
 
 

@@ -21,7 +21,7 @@ from centurion_erp.itam.viewsets import (
     software_category as software_category_v2,
 )
 
-from itim.viewsets import (
+from centurion_erp.itim.viewsets import (
     cluster_type as cluster_type_v2,
     port as port_v2,
 )

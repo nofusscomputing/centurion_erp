@@ -1,6 +1,6 @@
 from centurion_feature_flag.urls.routers import DefaultRouter
 
-from itim.viewsets import (
+from centurion_erp.itim.viewsets import (
     index as itim_v2,
     cluster as cluster_v2,
     service as service,

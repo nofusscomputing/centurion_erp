@@ -4,7 +4,7 @@ from centurion_erp.access.serializers.organization import TenantBaseSerializer
 
 from api.serializers import common
 
-from itim.models.clusters import ClusterType
+from centurion_erp.itim.models.clusters import ClusterType
 
 
 

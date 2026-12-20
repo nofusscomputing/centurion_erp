@@ -6,7 +6,7 @@ from api.tests.abstract.test_metadata_functional import MetadataAttributesFuncti
 
 from centurion_erp.itam.models import ITAsset
 
-from itim.models.services import Service, Port
+from centurion_erp.itim.models.services import Service, Port
 
 
 

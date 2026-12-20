@@ -1,4 +1,4 @@
-from itim.models.slm_ticket_base import SLMTicket
+from centurion_erp.itim.models.slm_ticket_base import SLMTicket
 
 
 

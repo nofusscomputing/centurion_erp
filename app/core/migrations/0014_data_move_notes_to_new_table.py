@@ -16,7 +16,7 @@ from django.contrib.auth.models import User, ContentType
 # from centurion_erp.itam.models.operating_system_notes import OperatingSystemNotes
 # from centurion_erp.itam.models.software_notes import SoftwareNotes
 
-# from itim.models.service_notes import ServiceNotes
+# from centurion_erp.itim.models.service_notes import ServiceNotes
 
 
 def move_notes(apps, schema_editor):

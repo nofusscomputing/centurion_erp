@@ -4,7 +4,7 @@ from django.test import TestCase
 
 from api.tests.abstract.test_metadata_functional import MetadataAttributesFunctional
 
-from itim.models.clusters import ClusterType
+from centurion_erp.itim.models.clusters import ClusterType
 
 
 

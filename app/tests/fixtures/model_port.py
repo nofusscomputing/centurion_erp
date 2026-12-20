@@ -1,8 +1,8 @@
 import pytest
 import random
 
-from itim.models.services import Port
-from itim.serializers.port import (
+from centurion_erp.itim.models.services import Port
+from centurion_erp.itim.serializers.port import (
     PortBaseSerializer,
     PortModelSerializer,
     PortViewSerializer

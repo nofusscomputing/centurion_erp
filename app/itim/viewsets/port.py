@@ -2,7 +2,7 @@ from drf_spectacular.utils import extend_schema, extend_schema_view, OpenApiResp
 
 from api.viewsets.common.tenancy import ModelViewSet
 
-from itim.serializers.port import (    # pylint: disable=W0611:unused-import
+from centurion_erp.itim.serializers.port import (    # pylint: disable=W0611:unused-import
     Port,
     PortModelSerializer,
     PortViewSerializer

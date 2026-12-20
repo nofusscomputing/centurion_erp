@@ -18,7 +18,7 @@ from centurion_erp.itam.viewsets import (
     software_version,
 )
 
-from itim.viewsets import (
+from centurion_erp.itim.viewsets import (
     service_device as service_device_v2,
 )
 

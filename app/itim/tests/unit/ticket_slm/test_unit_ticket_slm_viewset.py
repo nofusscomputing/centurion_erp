@@ -8,7 +8,7 @@ from centurion_erp.core.viewsets.ticket import (
     ViewSet,
 )
 
-from itim.models.slm_ticket_base import (
+from centurion_erp.itim.models.slm_ticket_base import (
     SLMTicket
 )
 

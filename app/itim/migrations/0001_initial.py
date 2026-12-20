@@ -4,7 +4,7 @@ import centurion_erp.access.fields
 import centurion_erp.access.models
 import django.db.models.deletion
 import django.utils.timezone
-import itim.models.services
+import centurion_erp.itim.models.services
 from django.db import migrations, models
 
 
@@ -63,7 +63,7 @@ class Migration(migrations.Migration):
                 ('is_global', models.BooleanField(default=False)),
                 ('model_notes', models.TextField(blank=True, default=None, null=True, verbose_name='Notes')),
                 ('id', models.AutoField(primary_key=True, serialize=False, unique=True)),
-                ('number', models.IntegerField(help_text='The port number', validators=[itim.models.services.Port.validation_port_number], verbose_name='Port Number')),
+                ('number', models.IntegerField(help_text='The port number', validators=[centurion_erp.itim.models.services.Port.validation_port_number], verbose_name='Port Number')),
                 ('description', models.CharField(blank=True, default=None, help_text='Short description of port', max_length=80, null=True, verbose_name='Description')),
                 ('protocol', models.CharField(choices=[('TCP', 'TCP'), ('UDP', 'UDP')], default='TCP', help_text='Layer 4 Network Protocol', max_length=3, verbose_name='Protocol')),
                 ('created', centurion_erp.access.fields.AutoCreatedField(default=django.utils.timezone.now, editable=False)),
@@ -85,7 +85,7 @@ class Migration(migrations.Migration):
                 ('is_template', models.BooleanField(default=False, help_text='Is this service to be used as a template', verbose_name='Template')),
                 ('name', models.CharField(help_text='Name of the Service', max_length=50, verbose_name='Name')),
                 ('config', models.JSONField(blank=True, default=None, help_text='Cluster Configuration', null=True, verbose_name='Configuration')),
-                ('config_key_variable', models.CharField(help_text='Key name to use when merging with cluster/device config.', max_length=50, null=True, validators=[itim.models.services.Service.validate_config_key_variable], verbose_name='Configuration Key')),
+                ('config_key_variable', models.CharField(help_text='Key name to use when merging with cluster/device config.', max_length=50, null=True, validators=[centurion_erp.itim.models.services.Service.validate_config_key_variable], verbose_name='Configuration Key')),
                 ('created', centurion_erp.access.fields.AutoCreatedField(default=django.utils.timezone.now, editable=False)),
                 ('modified', centurion_erp.access.fields.AutoLastModifiedField(default=django.utils.timezone.now, editable=False)),
                 ('cluster', models.ForeignKey(blank=True, default=None, help_text='Cluster the service is assigned to', null=True, on_delete=django.db.models.deletion.CASCADE, to='itim.cluster', verbose_name='Cluster')),

@@ -3,8 +3,8 @@ import random
 
 from datetime import datetime
 
-from itim.models.clusters import Cluster
-from itim.serializers.cluster import (
+from centurion_erp.itim.models.clusters import Cluster
+from centurion_erp.itim.serializers.cluster import (
     ClusterBaseSerializer,
     ClusterModelSerializer,
     ClusterViewSerializer

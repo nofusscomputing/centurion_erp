@@ -30,10 +30,10 @@ from django.db import migrations, models
 # from centurion_erp.itam.models.software_category_history import SoftwareCategory, SoftwareCategoryHistory
 # from centurion_erp.itam.models.software_version_history import SoftwareVersion, SoftwareVersionHistory
 
-# from itim.models.cluster_history import Cluster, ClusterHistory
-# from itim.models.cluster_type_history import ClusterType, ClusterTypeHistory
-# from itim.models.port_history import Port, PortHistory
-# from itim.models.service_history import Service, ServiceHistory
+# from centurion_erp.itim.models.cluster_history import Cluster, ClusterHistory
+# from centurion_erp.itim.models.cluster_type_history import ClusterType, ClusterTypeHistory
+# from centurion_erp.itim.models.port_history import Port, PortHistory
+# from centurion_erp.itim.models.service_history import Service, ServiceHistory
 
 # from project_management.models.project_history import Project, ProjectHistory
 # from project_management.models.project_milestone_history import ProjectMilestone, ProjectMilestoneHistory

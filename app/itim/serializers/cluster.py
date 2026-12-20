@@ -9,8 +9,8 @@ from centurion_erp.itam.serializers.assetbase_itasset import (
     BaseSerializer as DeviceBaseSerializer
 )
 
-from itim.serializers.cluster_type import ClusterTypeBaseSerializer
-from itim.models.clusters import Cluster
+from centurion_erp.itim.serializers.cluster_type import ClusterTypeBaseSerializer
+from centurion_erp.itim.models.clusters import Cluster
 
 
 

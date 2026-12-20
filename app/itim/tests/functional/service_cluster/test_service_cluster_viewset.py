@@ -4,8 +4,8 @@ from django.test import TestCase
 
 from api.tests.abstract.test_metadata_functional import MetadataAttributesFunctional
 
-from itim.models.clusters import Cluster
-from itim.models.services import Service, Port
+from centurion_erp.itim.models.clusters import Cluster
+from centurion_erp.itim.models.services import Service, Port
 
 
 

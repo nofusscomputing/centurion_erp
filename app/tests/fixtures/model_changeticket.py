@@ -1,7 +1,7 @@
 import pytest
 
-from itim.models.ticket_change import ChangeTicket
-from itim.serializers.ticketbase_changeticket import (
+from centurion_erp.itim.models.ticket_change import ChangeTicket
+from centurion_erp.itim.serializers.ticketbase_changeticket import (
     BaseSerializer,
     ModelSerializer,
     ViewSerializer

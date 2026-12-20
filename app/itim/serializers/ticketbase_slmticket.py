@@ -6,7 +6,7 @@ from centurion_erp.core.serializers.ticketbase import (
     ViewSerializer as TicketViewSerializer
 )
 
-from itim.models.slm_ticket_base import SLMTicket
+from centurion_erp.itim.models.slm_ticket_base import SLMTicket
 
 
 
