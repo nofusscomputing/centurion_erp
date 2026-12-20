@@ -1,10 +1,10 @@
 from rest_framework import serializers
 
-from access.serializers.organization import TenantBaseSerializer
+from centurion_erp.access.serializers.organization import TenantBaseSerializer
 
-from api.serializers import common
+from centurion_erp.api.serializers import common
 
-from core.models.ticket.ticket_category import TicketCategory
+from centurion_erp.core.models.ticket.ticket_category import TicketCategory
 
 
 

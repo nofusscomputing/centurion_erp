@@ -5,15 +5,15 @@ from django.dispatch import receiver
 
 from rest_framework.reverse import reverse
 
-from access.models.tenancy import TenancyObject
+from centurion_erp.access.models.tenancy import TenancyObject
 
-from assistance.models.knowledge_base import KnowledgeBase
+from centurion_erp.assistance.models.knowledge_base import KnowledgeBase
 
-from centurion.lib.decorators import depreciate
+from centurion_erp.centurion.lib.decorators import depreciate
 
-from core.lib.feature_not_used import FeatureNotUsed
-from core.middleware.get_request import get_request
-from core.models.ticket.ticket import Ticket
+from centurion_erp.core.lib.feature_not_used import FeatureNotUsed
+from centurion_erp.core.middleware.get_request import get_request
+from centurion_erp.core.models.ticket.ticket import Ticket
 
 deleted_model = dispatch.Signal()
 
@@ -22,7 +22,7 @@ deleted_model = dispatch.Signal()
 @depreciate(
     depreciated_in = '1.16.0',
     removed_in = '2.0',
-    replacement = 'core.models.models_ticket',
+    replacement = 'centurion_erp.core.models.models_ticket',
     skip_tests = True,
 )
 class TicketLinkedItem(TenancyObject):    # pragma: no cover
@@ -216,7 +216,7 @@ class TicketLinkedItem(TenancyObject):    # pragma: no cover
             comment_user = None
 
 
-        from core.models.ticket.ticket_comment import TicketComment
+        from centurion_erp.core.models.ticket.ticket_comment import TicketComment
 
         comment = TicketComment.objects.create(
             ticket = self.ticket,

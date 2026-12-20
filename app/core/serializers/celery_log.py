@@ -3,7 +3,7 @@ from rest_framework import serializers
 
 from django_celery_results.models import TaskResult
 
-from core import fields as centurion_field
+from centurion_erp.core import fields as centurion_field
 
 
 

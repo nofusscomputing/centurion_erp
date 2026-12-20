@@ -1,5 +1,7 @@
 ## Version 1.40.0
 
+- Updated development environment. Only effects those whom develop Centurion. Of particular note, the commands have changed for launching and "manage" command.
+
 
 ## Version v1.39.0
 

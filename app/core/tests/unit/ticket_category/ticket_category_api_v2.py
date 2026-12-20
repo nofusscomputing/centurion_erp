@@ -7,13 +7,13 @@ from django.contrib.contenttypes.models import ContentType
 from django.shortcuts import reverse
 from django.test import Client, TestCase
 
-from access.models.tenant import Tenant as Organization
-from access.models.team import Team
-from access.models.team_user import TeamUsers
+from centurion_erp.access.models.tenant import Tenant as Organization
+from centurion_erp.access.models.team import Team
+from centurion_erp.access.models.team_user import TeamUsers
 
-from api.tests.abstract.api_fields import APITenancyObject
+from centurion_erp.api.tests.abstract.api_fields import APITenancyObject
 
-from core.models.ticket.ticket_category import TicketCategory
+from centurion_erp.core.models.ticket.ticket_category import TicketCategory
 
 User = django.contrib.auth.get_user_model()
 

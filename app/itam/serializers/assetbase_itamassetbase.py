@@ -2,15 +2,15 @@ from rest_framework import serializers
 
 from drf_spectacular.utils import extend_schema_serializer
 
-from access.serializers.organization import TenantBaseSerializer
+from centurion_erp.access.serializers.organization import TenantBaseSerializer
 
-from accounting.serializers.assetbase import (
+from centurion_erp.accounting.serializers.assetbase import (
     BaseSerializer,
     ModelSerializer as AssetBaseModelSerializer, 
     ViewSerializer as AssetBaseViewSerializer,
 )
 
-from itam.models.itam_asset_base import ITAMAssetBase
+from centurion_erp.itam.models.itam_asset_base import ITAMAssetBase
 
 
 

@@ -2,12 +2,12 @@ import pytest
 
 from django.db import models
 
-from access.tests.unit.managers.test_unit_tenancy_manager import (
+from centurion_erp.access.tests.unit.managers.test_unit_tenancy_manager import (
     has_arg_kwarg,
     TenancyManagerInheritedCases
 )
 
-from core.tests.unit.mixin_centurion.test_unit_centurion_mixin import (
+from centurion_erp.core.tests.unit.mixin_centurion.test_unit_centurion_mixin import (
     CenturionMixnInheritedCases,
 )
 

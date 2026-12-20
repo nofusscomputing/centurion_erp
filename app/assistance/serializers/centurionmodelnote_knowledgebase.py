@@ -2,11 +2,11 @@ from rest_framework import serializers
 
 from drf_spectacular.utils import extend_schema_serializer
 
-from access.serializers.organization import (TenantBaseSerializer)
+from centurion_erp.access.serializers.organization import (TenantBaseSerializer)
 
-from centurion.models.meta import KnowledgeBaseCenturionModelNote    # pylint: disable=E0401:import-error disable=E0611:no-name-in-module
+from centurion_erp.centurion.models.meta import KnowledgeBaseCenturionModelNote    # pylint: disable=E0401:import-error disable=E0611:no-name-in-module
 
-from core.serializers.centurionmodelnote import (    # pylint: disable=W0611:unused-import
+from centurion_erp.core.serializers.centurionmodelnote import (    # pylint: disable=W0611:unused-import
     BaseSerializer,
     ModelSerializer as BaseModelModelSerializer,
     ViewSerializer as BaseModelViewSerializer

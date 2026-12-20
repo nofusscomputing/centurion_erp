@@ -9,9 +9,9 @@ from rest_framework.exceptions import (
     PermissionDenied,
 )
 
-from core.permissions.ticket import TicketPermission
+from centurion_erp.core.permissions.ticket import TicketPermission
 
-from access.tests.unit.permission_tenancy.test_unit_tenancy_permission import (
+from centurion_erp.access.tests.unit.permission_tenancy.test_unit_tenancy_permission import (
     TenancyPermissionsInheritedCases,
     MockObj,
     MockLogger,
@@ -19,7 +19,7 @@ from access.tests.unit.permission_tenancy.test_unit_tenancy_permission import (
     MyMockView
 )
 
-from core.mixins.centurion import Centurion
+from centurion_erp.core.mixins.centurion import Centurion
 
 
 
@@ -56,9 +56,9 @@ class TicketPermissionTestCases(
             )
         )
 
-        mocker.patch('core.permissions.ticket.TicketPermission.get_tenancy', return_value = 'Tenancy')
+        mocker.patch('centurion_erp.core.permissions.ticket.TicketPermission.get_tenancy', return_value = 'Tenancy')
 
-        mocker.patch('access.permissions.tenancy.TenancyPermissions.has_permission', return_value = True)
+        mocker.patch('centurion_erp.access.permissions.tenancy.TenancyPermissions.has_permission', return_value = True)
 
         mocker.patch.object(view.request.user, 'has_perm', return_value = True)
 
@@ -89,9 +89,9 @@ class TicketPermissionTestCases(
             )
         )
 
-        mocker.patch('core.permissions.ticket.TicketPermission.get_tenancy', return_value = 'Tenancy')
+        mocker.patch('centurion_erp.core.permissions.ticket.TicketPermission.get_tenancy', return_value = 'Tenancy')
 
-        mocker.patch('access.permissions.tenancy.TenancyPermissions.has_permission', return_value = False)
+        mocker.patch('centurion_erp.access.permissions.tenancy.TenancyPermissions.has_permission', return_value = False)
 
         mocker.patch.object(view.request.user, 'has_perm', return_value = True)
 
@@ -124,9 +124,9 @@ class TicketPermissionTestCases(
             )
         )
 
-        mocker.patch('core.permissions.ticket.TicketPermission.get_tenancy', return_value = 'Tenancy')
+        mocker.patch('centurion_erp.core.permissions.ticket.TicketPermission.get_tenancy', return_value = 'Tenancy')
 
-        mocker.patch('access.permissions.tenancy.TenancyPermissions.has_permission', return_value = True)
+        mocker.patch('centurion_erp.access.permissions.tenancy.TenancyPermissions.has_permission', return_value = True)
 
         mocker.patch.object(view.request.user, 'has_perm', return_value = False)
 
@@ -177,9 +177,9 @@ class TicketPermissionTestCases(
 
         view.action = action
 
-        mocker.patch('core.permissions.ticket.TicketPermission.get_tenancy', return_value = None)
+        mocker.patch('centurion_erp.core.permissions.ticket.TicketPermission.get_tenancy', return_value = None)
 
-        mocker.patch('access.permissions.tenancy.TenancyPermissions.has_permission', return_value = True)
+        mocker.patch('centurion_erp.access.permissions.tenancy.TenancyPermissions.has_permission', return_value = True)
 
         has_perm = mocker.patch.object(view.request.user, 'has_perm', return_value = True)
 
@@ -219,9 +219,9 @@ class TicketPermissionTestCases(
             )
         )
 
-        mocker.patch('core.permissions.ticket.TicketPermission.get_tenancy', return_value = 'Tenancy')
+        mocker.patch('centurion_erp.core.permissions.ticket.TicketPermission.get_tenancy', return_value = 'Tenancy')
 
-        mocker.patch('access.permissions.tenancy.TenancyPermissions.has_permission', return_value = True)
+        mocker.patch('centurion_erp.access.permissions.tenancy.TenancyPermissions.has_permission', return_value = True)
 
         mocker.patch.object(view.request.user, 'has_perm', return_value = True)
 
@@ -252,9 +252,9 @@ class TicketPermissionTestCases(
             )
         )
 
-        mocker.patch('core.permissions.ticket.TicketPermission.get_tenancy', return_value = 'Tenancy')
+        mocker.patch('centurion_erp.core.permissions.ticket.TicketPermission.get_tenancy', return_value = 'Tenancy')
 
-        mocker.patch('access.permissions.tenancy.TenancyPermissions.has_permission', return_value = False)
+        mocker.patch('centurion_erp.access.permissions.tenancy.TenancyPermissions.has_permission', return_value = False)
 
         mocker.patch.object(view.request.user, 'has_perm', return_value = True)
 
@@ -287,9 +287,9 @@ class TicketPermissionTestCases(
             )
         )
 
-        mocker.patch('core.permissions.ticket.TicketPermission.get_tenancy', return_value = 'Tenancy')
+        mocker.patch('centurion_erp.core.permissions.ticket.TicketPermission.get_tenancy', return_value = 'Tenancy')
 
-        mocker.patch('access.permissions.tenancy.TenancyPermissions.has_permission', return_value = True)
+        mocker.patch('centurion_erp.access.permissions.tenancy.TenancyPermissions.has_permission', return_value = True)
 
         mocker.patch.object(view.request.user, 'has_perm', return_value = False)
 
@@ -329,9 +329,9 @@ class TicketPermissionTestCases(
 
         view.action = action
 
-        mocker.patch('core.permissions.ticket.TicketPermission.get_tenancy', return_value = None)
+        mocker.patch('centurion_erp.core.permissions.ticket.TicketPermission.get_tenancy', return_value = None)
 
-        mocker.patch('access.permissions.tenancy.TenancyPermissions.has_permission', return_value = True)
+        mocker.patch('centurion_erp.access.permissions.tenancy.TenancyPermissions.has_permission', return_value = True)
 
         has_perm = mocker.patch.object(view.request.user, 'has_perm', return_value = True)
 
@@ -375,13 +375,13 @@ class TicketPermissionTestCases(
             ),
         )
 
-        mocker.patch('core.permissions.ticket.TicketPermission.get_tenancy', return_value = 'Tenancy')
+        mocker.patch('centurion_erp.core.permissions.ticket.TicketPermission.get_tenancy', return_value = 'Tenancy')
 
-        mocker.patch('access.permissions.tenancy.TenancyPermissions.has_permission', return_value = True)
+        mocker.patch('centurion_erp.access.permissions.tenancy.TenancyPermissions.has_permission', return_value = True)
 
         mocker.patch.object(view.request.user, 'has_perm', return_value = True)
 
-        ticket_model = mocker.patch('core.models.ticket_base.TicketBase.objects', return_value = [ 1234 ])
+        ticket_model = mocker.patch('centurion_erp.core.models.ticket_base.TicketBase.objects', return_value = [ 1234 ])
 
         view.permission_classes[0]().has_permission(
             request = view.request,
@@ -415,13 +415,13 @@ class TicketPermissionTestCases(
             ),
         )
 
-        mocker.patch('core.permissions.ticket.TicketPermission.get_tenancy', return_value = 'Tenancy')
+        mocker.patch('centurion_erp.core.permissions.ticket.TicketPermission.get_tenancy', return_value = 'Tenancy')
 
-        mocker.patch('access.permissions.tenancy.TenancyPermissions.has_permission', return_value = True)
+        mocker.patch('centurion_erp.access.permissions.tenancy.TenancyPermissions.has_permission', return_value = True)
 
         mocker.patch.object(view.request.user, 'has_perm', return_value = True)
 
-        ticket_model = mocker.patch('core.models.ticket_base.TicketBase.objects', return_value = [ 1234 ])
+        ticket_model = mocker.patch('centurion_erp.core.models.ticket_base.TicketBase.objects', return_value = [ 1234 ])
 
         view.permission_classes[0]().has_permission(
             request = view.request,

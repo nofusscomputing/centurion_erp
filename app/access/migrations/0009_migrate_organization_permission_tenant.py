@@ -2,7 +2,7 @@
 from django.contrib.auth.models import ContentType, Permission
 from django.db import migrations
 
-from access.models.team import Team
+from centurion_erp.access.models.team import Team
 
 ContentType.DoesNotExist
 

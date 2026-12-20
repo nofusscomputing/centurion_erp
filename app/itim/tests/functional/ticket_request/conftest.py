@@ -1,6 +1,6 @@
 import pytest
 
-from itim.models.request_ticket import RequestTicket
+from centurion_erp.itim.models.request_ticket import RequestTicket
 
 
 

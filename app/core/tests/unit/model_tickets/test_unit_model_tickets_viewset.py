@@ -2,12 +2,12 @@ import pytest
 
 from django.db import models
 
-from api.tests.unit.viewset.test_unit_tenancy_viewset import (
+from centurion_erp.api.tests.unit.viewset.test_unit_tenancy_viewset import (
     SubModelViewSetInheritedCases,
 )
 
-from core.models.ticket_base import TicketBase
-from core.viewsets.ticket_model_link import (
+from centurion_erp.core.models.ticket_base import TicketBase
+from centurion_erp.core.viewsets.ticket_model_link import (
     ModelTicket,
     ViewSet,
 )

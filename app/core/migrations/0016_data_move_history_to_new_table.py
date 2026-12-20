@@ -6,41 +6,41 @@ from django.conf import settings
 from django.contrib.auth.models import ContentType
 from django.db import migrations, models
 
-# from access.models.organization_history import Tenant, OrganizationHistory
-# from access.models.team_history import Team, TeamHistory
+# from centurion_erp.access.models.organization_history import Tenant, OrganizationHistory
+# from centurion_erp.access.models.team_history import Team, TeamHistory
 
-# from assistance.models.knowledge_base_history import KnowledgeBase, KnowledgeBaseHistory
-# from assistance.models.knowledge_base_category_history import KnowledgeBaseCategory, KnowledgeBaseCategoryHistory
+# from centurion_erp.assistance.models.knowledge_base_history import KnowledgeBase, KnowledgeBaseHistory
+# from centurion_erp.assistance.models.knowledge_base_category_history import KnowledgeBaseCategory, KnowledgeBaseCategoryHistory
 
-# from config_management.models.config_groups_history import ConfigGroups, ConfigGroupsHistory
-# from config_management.models.config_groups_hosts_history import ConfigGroupHosts, ConfigGroupHostsHistory
-# from config_management.models.config_groups_software_history import ConfigGroupSoftware, ConfigGroupSoftwareHistory
+# from centurion_erp.config_management.models.config_groups_history import ConfigGroups, ConfigGroupsHistory
+# from centurion_erp.config_management.models.config_groups_hosts_history import ConfigGroupHosts, ConfigGroupHostsHistory
+# from centurion_erp.config_management.models.config_groups_software_history import ConfigGroupSoftware, ConfigGroupSoftwareHistory
 
-# from core.models.history import History
-# from core.models.manufacturer_history import Manufacturer, ManufacturerHistory
+# from centurion_erp.core.models.history import History
+# from centurion_erp.core.models.manufacturer_history import Manufacturer, ManufacturerHistory
 
-# from itam.models.device_history import Device, DeviceHistory
-# from itam.models.device_model_history import DeviceModel, DeviceModelHistory
-# from itam.models.device_operating_system_history import DeviceOperatingSystem, DeviceOperatingSystemHistory
-# from itam.models.device_software_history import DeviceSoftware, DeviceSoftwareHistory
-# from itam.models.device_type_history import DeviceType, DeviceTypeHistory
-# from itam.models.operating_system_history import OperatingSystem, OperatingSystemHistory
-# from itam.models.operating_system_version_history import OperatingSystemVersion, OperatingSystemVersionHistory
-# from itam.models.software_history import Software, SoftwareHistory
-# from itam.models.software_category_history import SoftwareCategory, SoftwareCategoryHistory
-# from itam.models.software_version_history import SoftwareVersion, SoftwareVersionHistory
+# from centurion_erp.itam.models.device_history import Device, DeviceHistory
+# from centurion_erp.itam.models.device_model_history import DeviceModel, DeviceModelHistory
+# from centurion_erp.itam.models.device_operating_system_history import DeviceOperatingSystem, DeviceOperatingSystemHistory
+# from centurion_erp.itam.models.device_software_history import DeviceSoftware, DeviceSoftwareHistory
+# from centurion_erp.itam.models.device_type_history import DeviceType, DeviceTypeHistory
+# from centurion_erp.itam.models.operating_system_history import OperatingSystem, OperatingSystemHistory
+# from centurion_erp.itam.models.operating_system_version_history import OperatingSystemVersion, OperatingSystemVersionHistory
+# from centurion_erp.itam.models.software_history import Software, SoftwareHistory
+# from centurion_erp.itam.models.software_category_history import SoftwareCategory, SoftwareCategoryHistory
+# from centurion_erp.itam.models.software_version_history import SoftwareVersion, SoftwareVersionHistory
 
-# from itim.models.cluster_history import Cluster, ClusterHistory
-# from itim.models.cluster_type_history import ClusterType, ClusterTypeHistory
-# from itim.models.port_history import Port, PortHistory
-# from itim.models.service_history import Service, ServiceHistory
+# from centurion_erp.itim.models.cluster_history import Cluster, ClusterHistory
+# from centurion_erp.itim.models.cluster_type_history import ClusterType, ClusterTypeHistory
+# from centurion_erp.itim.models.port_history import Port, PortHistory
+# from centurion_erp.itim.models.service_history import Service, ServiceHistory
 
-# from project_management.models.project_history import Project, ProjectHistory
-# from project_management.models.project_milestone_history import ProjectMilestone, ProjectMilestoneHistory
-# from project_management.models.project_state_history import ProjectState, ProjectStateHistory
-# from project_management.models.project_type_history import ProjectType, ProjectTypeHistory
+# from centurion_erp.project_management.models.project_history import Project, ProjectHistory
+# from centurion_erp.project_management.models.project_milestone_history import ProjectMilestone, ProjectMilestoneHistory
+# from centurion_erp.project_management.models.project_state_history import ProjectState, ProjectStateHistory
+# from centurion_erp.project_management.models.project_type_history import ProjectType, ProjectTypeHistory
 
-# from settings.models.external_link_history import ExternalLink, ExternalLinkHistory
+# from centurion_erp.settings.models.external_link_history import ExternalLink, ExternalLinkHistory
 
 
 

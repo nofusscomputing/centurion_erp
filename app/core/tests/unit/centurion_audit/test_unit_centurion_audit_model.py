@@ -8,9 +8,9 @@ from django.core.exceptions import (
 )
 from django.db import models
 
-from core.models.audit import CenturionAudit
+from centurion_erp.core.models.audit import CenturionAudit
 
-from core.tests.unit.centurion_abstract.test_unit_centurion_abstract_model import (
+from centurion_erp.core.tests.unit.centurion_abstract.test_unit_centurion_abstract_model import (
     CenturionAbstractTenancyModelInheritedCases
 )
 

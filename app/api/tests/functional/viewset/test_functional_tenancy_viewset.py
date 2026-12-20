@@ -1,6 +1,6 @@
 import pytest
 
-from api.tests.functional.test_functional_common_viewset import (
+from centurion_erp.api.tests.functional.test_functional_common_viewset import (
     CommonModelViewSetInheritedCases,
     CommonModelCreateViewSetInheritedCases,
     CommonModelListRetrieveDeleteViewSetInheritedCases,
@@ -10,7 +10,7 @@ from api.tests.functional.test_functional_common_viewset import (
     CommonReadOnlyModelViewSetInheritedCases,
     CommonReadOnlyListModelViewSetInheritedCases,
 )
-from api.viewsets.common.tenancy import (
+from centurion_erp.api.viewsets.common.tenancy import (
     ModelViewSet,
     ModelCreateViewSet,
     ModelListRetrieveDeleteViewSet,

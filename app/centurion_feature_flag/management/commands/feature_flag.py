@@ -4,7 +4,7 @@ from django.core.management.base import BaseCommand
 
 from centurion import settings
 
-from centurion_feature_flag.lib.feature_flag import CenturionFeatureFlagging
+from centurion_erp.centurion_feature_flag.lib.feature_flag import CenturionFeatureFlagging
 
 
 

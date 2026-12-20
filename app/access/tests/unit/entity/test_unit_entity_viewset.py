@@ -1,13 +1,13 @@
 import pytest
 import logging
 
-from access.viewsets.entity import (
+from centurion_erp.access.viewsets.entity import (
     Entity,
     NoDocsViewSet,
     ViewSet,
 )
 
-from api.tests.unit.viewset.test_unit_tenancy_viewset import SubModelViewSetInheritedCases
+from centurion_erp.api.tests.unit.viewset.test_unit_tenancy_viewset import SubModelViewSetInheritedCases
 
 
 @pytest.mark.model_entity

@@ -4,11 +4,11 @@ import pytest
 from django.db import models
 
 
-from core.tests.unit.centurion_abstract.test_unit_centurion_abstract_model import (
+from centurion_erp.core.tests.unit.centurion_abstract.test_unit_centurion_abstract_model import (
     CenturionAbstractTenancyModelInheritedCases
 )
 
-from project_management.models.projects import Project
+from centurion_erp.project_management.models.projects import Project
 
 
 

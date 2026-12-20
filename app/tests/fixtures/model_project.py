@@ -1,8 +1,8 @@
 import pytest
 import random
 
-from project_management.models.projects import Project
-from project_management.serializers.project import (
+from centurion_erp.project_management.models.projects import Project
+from centurion_erp.project_management.serializers.project import (
     ProjectBaseSerializer,
     ProjectImportSerializer,
     ProjectModelSerializer,

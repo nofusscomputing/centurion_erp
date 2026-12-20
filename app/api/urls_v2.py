@@ -3,13 +3,13 @@ from django.urls import include, path
 
 from drf_spectacular.views import SpectacularAPIView, SpectacularSwaggerView
 
-from centurion_feature_flag.urls.routers import DefaultRouter
+from centurion_erp.centurion_feature_flag.urls.routers import DefaultRouter
 
-from api.viewsets import (
+from centurion_erp.api.viewsets import (
     index as v2
 )
 
-from centurion.viewsets.base import (
+from centurion_erp.centurion.viewsets.base import (
     index as base_index_v2,
     content_type as content_type_v2,
     group,
@@ -17,7 +17,7 @@ from centurion.viewsets.base import (
     user
 )
 
-from core.viewsets import (
+from centurion_erp.core.viewsets import (
     ticket,
     audit_history,
     centurion_model_notes,
@@ -144,16 +144,16 @@ urlpatterns = [
 urlpatterns += router.urls
 
 urlpatterns += [
-    path(route = "/access", view = include("access.urls_api")),
-    path(route = "/accounting", view = include("accounting.urls")),
-    path(route = "/assistance", view = include("assistance.urls_api")),
-    path(route = "/config_management", view = include("config_management.urls_api")),
-    path(route = "/core", view = include("core.urls_api")),
-    path(route = "/devops", view = include("devops.urls")),
-    path(route = "/hr", view = include('human_resources.urls')),
-    path(route = "/itam", view = include("itam.urls_api")),
-    path(route = "/itim", view = include("itim.urls_api")),
-    path(route = "/project_management", view = include("project_management.urls_api")),
-    path(route = "/settings", view = include("settings.urls_api")),
+    path(route = "/access", view = include("centurion_erp.access.urls_api")),
+    path(route = "/accounting", view = include("centurion_erp.accounting.urls")),
+    path(route = "/assistance", view = include("centurion_erp.assistance.urls_api")),
+    path(route = "/config_management", view = include("centurion_erp.config_management.urls_api")),
+    path(route = "/core", view = include("centurion_erp.core.urls_api")),
+    path(route = "/devops", view = include("centurion_erp.devops.urls")),
+    path(route = "/hr", view = include('centurion_erp.human_resources.urls')),
+    path(route = "/itam", view = include("centurion_erp.itam.urls_api")),
+    path(route = "/itim", view = include("centurion_erp.itim.urls_api")),
+    path(route = "/project_management", view = include("centurion_erp.project_management.urls_api")),
+    path(route = "/settings", view = include("centurion_erp.settings.urls_api")),
     path(route = '/public', view = include('api.urls_public')),
 ]

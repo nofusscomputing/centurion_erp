@@ -1,8 +1,8 @@
 from django.test import TestCase
 
-from access.models.contact import Contact
+from centurion_erp.access.models.contact import Contact
 
-from access.tests.functional.person.test_functional_person_metadata import (
+from centurion_erp.access.tests.functional.person.test_functional_person_metadata import (
     PersonMetadataInheritedCases
 )
 

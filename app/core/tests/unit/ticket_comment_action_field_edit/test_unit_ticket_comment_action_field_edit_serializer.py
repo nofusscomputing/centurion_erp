@@ -1,6 +1,6 @@
 import pytest
 
-from core.tests.unit.ticket_comment_action.test_unit_ticket_comment_action_serializer import (
+from centurion_erp.core.tests.unit.ticket_comment_action.test_unit_ticket_comment_action_serializer import (
     TicketCommentActionSerializerInheritedCases
 )
 

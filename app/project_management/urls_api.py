@@ -1,12 +1,12 @@
 from django.apps import apps
 
-from centurion_feature_flag.urls.routers import DefaultRouter
+from centurion_erp.centurion_feature_flag.urls.routers import DefaultRouter
 
-from core.viewsets import (
+from centurion_erp.core.viewsets import (
     ticket
 )
 
-from project_management.viewsets import (
+from centurion_erp.project_management.viewsets import (
     index as project_management,
     project,
     project_milestone,

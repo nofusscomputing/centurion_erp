@@ -6,7 +6,7 @@ import sys
 
 def main():
     """Run administrative tasks."""
-    os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'centurion.settings')
+    os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'centurion_erp.centurion.settings')
     #
     # Set working directory
     # This is required due to src dir mappped to module name `centurion_erp`

@@ -9,14 +9,14 @@ from django.db import models
 from django.urls.exceptions import NoReverseMatch
 from rest_framework.reverse import reverse
 
-from access.fields import AutoCreatedField, AutoLastModifiedField
-from access.models.entity import Entity
+from centurion_erp.access.fields import AutoCreatedField, AutoLastModifiedField
+from centurion_erp.access.models.entity import Entity
 
-from core import exceptions as centurion_exception
-from core.lib.slash_commands import SlashCommands
-from core.models.centurion import CenturionModel
-from core.models.ticket_base import TicketBase
-from core.models.ticket.ticket_comment_category import TicketCommentCategory
+from centurion_erp.core import exceptions as centurion_exception
+from centurion_erp.core.lib.slash_commands import SlashCommands
+from centurion_erp.core.models.centurion import CenturionModel
+from centurion_erp.core.models.ticket_base import TicketBase
+from centurion_erp.core.models.ticket.ticket_comment_category import TicketCommentCategory
 
 
 

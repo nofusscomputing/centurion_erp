@@ -2,9 +2,9 @@ import pytest
 
 from django.test import TestCase
 
-from api.tests.abstract.test_metadata_functional import MetadataAttributesFunctional
+from centurion_erp.api.tests.abstract.test_metadata_functional import MetadataAttributesFunctional
 
-from itim.models.services import Port
+from centurion_erp.itim.models.services import Port
 
 
 

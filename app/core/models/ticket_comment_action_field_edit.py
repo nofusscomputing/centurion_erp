@@ -2,7 +2,7 @@ import difflib
 
 from django.db import models
 
-from core.models.ticket_comment_action import TicketCommentAction
+from centurion_erp.core.models.ticket_comment_action import TicketCommentAction
 
 
 

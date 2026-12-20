@@ -9,9 +9,9 @@ from django.core.exceptions import (
 from django.db import models
 from django.utils.timezone import now
 
-from centurion.helpers.merge_software import merge_software
+from centurion_erp.centurion.helpers.merge_software import merge_software
 
-from core.classes.icon import Icon
+from centurion_erp.core.classes.icon import Icon
 
 from .itam_asset_base import ITAMAssetBase
 
@@ -443,7 +443,7 @@ class ITAsset(
         #             organization = self.organization,
         #         )
 
-        # from config_management.models.groups import ConfigGroupHosts
+        # from centurion_erp.config_management.models.groups import ConfigGroupHosts
 
         # ConfigGroupHosts.objects.filter(
         #     host = self.id,

@@ -2,13 +2,13 @@ from rest_framework import serializers
 
 from drf_spectacular.utils import extend_schema_serializer
 
-from access.serializers.organization import TenantBaseSerializer
+from centurion_erp.access.serializers.organization import TenantBaseSerializer
 
-from api.serializers import common
+from centurion_erp.api.serializers import common
 
-from devops.models.software_enable_feature_flag import SoftwareEnableFeatureFlag
+from centurion_erp.devops.models.software_enable_feature_flag import SoftwareEnableFeatureFlag
 
-from itam.serializers.software import (
+from centurion_erp.itam.serializers.software import (
     BaseSerializer as SoftwareBaseSerializer
 )
 

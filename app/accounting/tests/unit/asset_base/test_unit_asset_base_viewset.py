@@ -1,12 +1,12 @@
 import pytest
 
-from accounting.viewsets.asset import (
+from centurion_erp.accounting.viewsets.asset import (
     NoDocsViewSet,
     AssetBase,
     ViewSet,
 )
 
-from api.tests.unit.viewset.test_unit_tenancy_viewset import SubModelViewSetInheritedCases
+from centurion_erp.api.tests.unit.viewset.test_unit_tenancy_viewset import SubModelViewSetInheritedCases
 
 
 

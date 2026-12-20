@@ -2,7 +2,7 @@ import pytest
 
 from rest_framework.relations import Hyperlink
 
-from itam.tests.functional.itamasset_base.test_functional_itam_asset_base_api_fields import (
+from centurion_erp.itam.tests.functional.itamasset_base.test_functional_itam_asset_base_api_fields import (
     ITAMAssetBaseAPIInheritedCases
 )
 

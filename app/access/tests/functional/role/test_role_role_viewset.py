@@ -1,10 +1,10 @@
 import pytest
 
-from access.viewsets.role import (
+from centurion_erp.access.viewsets.role import (
     ViewSet,
 )
 
-from api.tests.functional.viewset.test_functional_tenancy_viewset import (
+from centurion_erp.api.tests.functional.viewset.test_functional_tenancy_viewset import (
     ModelViewSetInheritedCases
 )
 

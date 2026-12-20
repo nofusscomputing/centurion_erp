@@ -56,7 +56,7 @@ class TickActionCommentSignalTestCases(
     @pytest.fixture( scope = 'class')
     def test_class(cls):
 
-        from core import signal
+        from centurion_erp.core import signal
 
         yield signal.ticket_action_comment
 
@@ -74,7 +74,7 @@ class TickActionCommentSignalTestCases(
 
         ticket = model_ticketbase.objects.create( **kwargs_ticketbase() )
 
-        create = mocker.patch('core.models.ticket_comment_action_field_edit.TicketCommentActionFieldEdit.objects.create')
+        create = mocker.patch('centurion_erp.core.models.ticket_comment_action_field_edit.TicketCommentActionFieldEdit.objects.create')
 
         test_class.create_action_comment(
             ticket = ticket,
@@ -177,7 +177,7 @@ class TickActionCommentSignalTestCases(
 
         user = model_centurionuser.objects.create( **kwargs_centurionuser() )
 
-        mocker.patch('core.mixins.centurion.Centurion.context', {
+        mocker.patch('centurion_erp.core.mixins.centurion.Centurion.context', {
             'logger': None,
             instance._meta.model_name: user
         })

@@ -3,12 +3,12 @@ import importlib
 from django.apps import apps
 from django.db import models
 
-from access.fields import *
-from access.models.tenancy import TenancyObject
+from centurion_erp.access.fields import *
+from centurion_erp.access.models.tenancy import TenancyObject
 
-from assistance.models.knowledge_base import KnowledgeBase
+from centurion_erp.assistance.models.knowledge_base import KnowledgeBase
 
-from core.lib.feature_not_used import FeatureNotUsed
+from centurion_erp.core.lib.feature_not_used import FeatureNotUsed
 
 
 def all_models() -> list(tuple()):

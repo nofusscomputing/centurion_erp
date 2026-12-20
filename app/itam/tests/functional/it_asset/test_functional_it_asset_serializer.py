@@ -1,10 +1,10 @@
 import pytest
 
-from accounting.tests.functional.asset_base.test_functional_asset_base_serializer import (
+from centurion_erp.accounting.tests.functional.asset_base.test_functional_asset_base_serializer import (
     MockView
 )
 
-from itam.tests.functional.itamasset_base.test_functional_itamasset_base_serializer import (
+from centurion_erp.itam.tests.functional.itamasset_base.test_functional_itamasset_base_serializer import (
     ITAMAssetBaseSerializerInheritedCases
 )
 

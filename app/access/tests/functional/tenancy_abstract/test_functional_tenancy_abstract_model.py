@@ -1,6 +1,6 @@
 import pytest
 
-from centurion.tests.functional_models import ModelTestCases
+from centurion_erp.centurion.tests.functional_models import ModelTestCases
 
 
 

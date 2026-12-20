@@ -1,8 +1,8 @@
 import pytest
 
-from core.models.ticket_comment_action import TicketCommentAction
+from centurion_erp.core.models.ticket_comment_action import TicketCommentAction
 
-from core.tests.unit.ticket_comment_base.test_unit_ticket_comment_base_model import (
+from centurion_erp.core.tests.unit.ticket_comment_base.test_unit_ticket_comment_base_model import (
     TicketCommentBaseModelInheritedCases
 )
 

@@ -4,10 +4,10 @@ import pytest
 from django.db import models
 from django.db.models.query import QuerySet
 
-from core import exceptions as centurion_exceptions
-from core.fields.badge import Badge
-from core.models.ticket_base import TicketBase
-from core.tests.unit.centurion_sub_abstract.test_unit_centurion_sub_abstract_model import (
+from centurion_erp.core import exceptions as centurion_exceptions
+from centurion_erp.core.fields.badge import Badge
+from centurion_erp.core.models.ticket_base import TicketBase
+from centurion_erp.core.tests.unit.centurion_sub_abstract.test_unit_centurion_sub_abstract_model import (
     CenturionSubAbstractModelInheritedCases
 )
 

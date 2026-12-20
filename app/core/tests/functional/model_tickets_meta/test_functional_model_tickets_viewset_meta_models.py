@@ -7,14 +7,14 @@ from django.db import models
 
 from rest_framework.test import APIClient
 
-from api.tests.functional.test_functional_common_viewset import (
+from centurion_erp.api.tests.functional.test_functional_common_viewset import (
     MockRequest
 )
 
-from centurion.tests.helpers import get_models
+from centurion_erp.centurion.tests.helpers import get_models
 
-from core.models.model_tickets import ModelTicketMetaModel
-from core.tests.functional.model_tickets.test_functional_model_tickets_viewset import (
+from centurion_erp.core.models.model_tickets import ModelTicketMetaModel
+from centurion_erp.core.tests.functional.model_tickets.test_functional_model_tickets_viewset import (
     ModelTicketViewsetInheritedCases
 )
 
@@ -289,7 +289,7 @@ for centurion_model in get_models(
         cls_name,
         (ModelTicketMetaViewsetTestCases,),
         {
-            '__module__': 'api.tests.functional.test_functional_meta_permissions_api',
+            '__module__': 'centurion_erp.api.tests.functional.test_functional_meta_permissions_api',
             '__qualname__': cls_name,
             'model': make_fixture_with_args(
                 arg_names = ['model_modelticketmetamodel' ],

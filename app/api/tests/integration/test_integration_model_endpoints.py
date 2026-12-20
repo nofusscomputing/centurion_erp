@@ -5,14 +5,14 @@ from django.conf import settings
 from django.db import models
 from django.utils.module_loading import import_string
 
-from centurion.tests.integration.test_integration_common import (
+from centurion_erp.centurion.tests.integration.test_integration_common import (
     IntegrationCommon
 )
 
-from centurion.tests.helpers import get_models
+from centurion_erp.centurion.tests.helpers import get_models
 
-from core.mixins.centurion import Centurion
-from core.models.model_tickets import ModelTicketMetaModel
+from centurion_erp.core.mixins.centurion import Centurion
+from centurion_erp.core.models.model_tickets import ModelTicketMetaModel
 
 
 
@@ -740,7 +740,7 @@ for centurion_model in get_models(
     try:
 
         additional_testcases = import_string(
-            centurion_model._meta.app_label + '.tests.integration.additional_' +
+            dotted_path = 'centurion_erp.' + centurion_model._meta.app_label + '.tests.integration.additional_' +
             centurion_model._meta.model_name + '_model_endpoints.AdditionalTestCases'
         )
 
@@ -751,7 +751,7 @@ for centurion_model in get_models(
 
 
     class_objects = {
-        '__module__': 'api.tests.integration.test_integration_model_endpoints',
+        '__module__': 'centurion_erp.api.tests.integration.test_integration_model_endpoints',
         '__qualname__': cls_name
     }
 

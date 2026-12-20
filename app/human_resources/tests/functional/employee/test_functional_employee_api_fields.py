@@ -2,7 +2,7 @@ import pytest
 
 from rest_framework.relations import Hyperlink
 
-from access.tests.functional.contact.test_functional_contact_api_fields import (
+from centurion_erp.access.tests.functional.contact.test_functional_contact_api_fields import (
     ContactAPIInheritedCases
 )
 

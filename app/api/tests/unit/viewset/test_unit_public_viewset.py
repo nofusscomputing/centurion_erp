@@ -2,10 +2,10 @@ import pytest
 
 from rest_framework.permissions import IsAuthenticatedOrReadOnly
 
-from api.tests.unit.test_unit_common_viewset import (
+from centurion_erp.api.tests.unit.test_unit_common_viewset import (
     CommonReadOnlyListModelViewSetInheritedCases
 )
-from api.viewsets.common.public import (
+from centurion_erp.api.viewsets.common.public import (
     JSONAPIMetadata,
     PublicReadOnlyViewSet,
     StaticPageNumbering

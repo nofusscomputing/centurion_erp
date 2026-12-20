@@ -311,21 +311,21 @@ INSTALLED_APPS = [
     'django_filters',
     'social_django',
     'django_celery_results',
-    'core.apps.CoreConfig',
-    'access.apps.AccessConfig',
-    'itam.apps.ItamConfig',
-    'itim.apps.ItimConfig',
-    'assistance.apps.AssistanceConfig',
-    'settings.apps.SettingsConfig',
+    'centurion_erp.core',
+    'centurion_erp.access',
+    'centurion_erp.itam',
+    'centurion_erp.itim',
+    'centurion_erp.assistance',
+    'centurion_erp.settings',
     'drf_spectacular',
     'drf_spectacular_sidecar',
-    'config_management.apps.ConfigManagementConfig',
-    'project_management.apps.ProjectManagementConfig',
-    'devops.apps.DevOpsConfig',
-    'centurion_feature_flag.apps.CenturionFeatureFlagConfig',
-    'human_resources.apps.HumanResourcesConfig',
-    'itops.apps.ItOpsConfig',
-    'accounting.apps.AccountingConfig',
+    'centurion_erp.config_management',
+    'centurion_erp.project_management',
+    'centurion_erp.devops',
+    'centurion_erp.centurion_feature_flag',
+    'centurion_erp.human_resources',
+    'centurion_erp.itops',
+    'centurion_erp.accounting',
 ]
 
 MIDDLEWARE = [
@@ -338,15 +338,15 @@ MIDDLEWARE = [
     'django.contrib.messages.middleware.MessageMiddleware',
     'django.middleware.clickjacking.XFrameOptionsMiddleware',
 
-    'centurion.middleware.trace_calls.TraceCallsMiddleware',
-    'access.middleware.request.RequestTenancy',
-    'core.middleware.get_request.RequestMiddleware',
-    'centurion.middleware.timezone.TimezoneMiddleware',
-    'centurion_feature_flag.middleware.feature_flag.FeatureFlagMiddleware',
+    'centurion_erp.centurion.middleware.trace_calls.TraceCallsMiddleware',
+    'centurion_erp.access.middleware.request.RequestTenancy',
+    'centurion_erp.core.middleware.get_request.RequestMiddleware',
+    'centurion_erp.centurion.middleware.timezone.TimezoneMiddleware',
+    'centurion_erp.centurion_feature_flag.middleware.feature_flag.FeatureFlagMiddleware',
 ]
 
 
-ROOT_URLCONF = 'centurion.urls'
+ROOT_URLCONF = 'centurion_erp.centurion.urls'
 
 TEMPLATES = [
     {
@@ -366,7 +366,7 @@ TEMPLATES = [
     },
 ]
 
-WSGI_APPLICATION = 'centurion.wsgi.application'
+WSGI_APPLICATION = 'centurion_erp.centurion.wsgi.application'
 
 
 # Database
@@ -439,7 +439,7 @@ API_ENABLED = True
 if API_ENABLED:
 
     INSTALLED_APPS += [
-    'api.apps.ApiConfig',
+    'centurion_erp.api',
 ]
 
     REST_FRAMEWORK = {
@@ -667,7 +667,7 @@ if SSO_ENABLED:
         'social_core.pipeline.social_auth.social_uid',
         'social_core.pipeline.social_auth.auth_allowed',    # added
         'social_core.pipeline.social_auth.social_user',
-        'centurion.auth.oauth.required_claim',
+        'centurion_erp.centurion.auth.oauth.required_claim',
         'social_core.pipeline.user.get_username',
         'social_core.pipeline.social_auth.associate_by_email',
         'social_core.pipeline.user.create_user',

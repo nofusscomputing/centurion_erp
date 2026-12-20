@@ -1,6 +1,6 @@
 from rest_framework.routers import SimpleRouter
 
-from devops.viewsets import (
+from centurion_erp.devops.viewsets import (
     feature_flag_endpoints,
     public_feature_flag,
 )

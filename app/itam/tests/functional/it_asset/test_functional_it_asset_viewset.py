@@ -1,11 +1,11 @@
 import pytest
 
-from accounting.viewsets.asset import (
+from centurion_erp.accounting.viewsets.asset import (
     NoDocsViewSet,
     ViewSet,
 )
 
-from itam.tests.functional.itamasset_base.test_functional_itamasset_base_viewset import (
+from centurion_erp.itam.tests.functional.itamasset_base.test_functional_itamasset_base_viewset import (
     ITAMAssetBaseViewsetInheritedCases
 )
 

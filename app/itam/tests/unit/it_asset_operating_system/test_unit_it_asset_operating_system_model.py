@@ -1,6 +1,6 @@
 import pytest
 
-from core.tests.unit.mixin_centurion.test_unit_centurion_mixin import CenturionMixnInheritedCases
+from centurion_erp.core.tests.unit.mixin_centurion.test_unit_centurion_mixin import CenturionMixnInheritedCases
 
 
 

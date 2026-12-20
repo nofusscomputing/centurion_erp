@@ -1,37 +1,37 @@
-from assistance.viewsets import (
+from centurion_erp.assistance.viewsets import (
     knowledge_base_category as knowledge_base_category_v2,
 )
 
-from api.viewsets import (
+from centurion_erp.api.viewsets import (
     auth_token,
 )
 
-from centurion_feature_flag.urls.routers import DefaultRouter
+from centurion_erp.centurion_feature_flag.urls.routers import DefaultRouter
 
-from core.viewsets import (
+from centurion_erp.core.viewsets import (
     celery_log as celery_log_v2,
     ticket_category,
     ticket_comment_category,
 
 )
 
-from itam.viewsets import (
+from centurion_erp.itam.viewsets import (
     asset_model,
     device_type,
     software_category as software_category_v2,
 )
 
-from itim.viewsets import (
+from centurion_erp.itim.viewsets import (
     cluster_type as cluster_type_v2,
     port as port_v2,
 )
 
-from project_management.viewsets import (
+from centurion_erp.project_management.viewsets import (
     project_state,
     project_type,
 )
 
-from settings.viewsets import (
+from centurion_erp.settings.viewsets import (
     app_settings,
     external_link,
     index as settings_index_v2,

@@ -1,7 +1,7 @@
 import pytest
 
-from project_management.models.ticket_project_task import ProjectTaskTicket
-# from itim.serializers.ticketbase_request import (
+from centurion_erp.project_management.models.ticket_project_task import ProjectTaskTicket
+# from centurion_erp.itim.serializers.ticketbase_request import (
 #     BaseSerializer,
 #     ModelSerializer,
 #     ViewSerializer

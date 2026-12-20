@@ -3,8 +3,8 @@ import re
 from django.apps import apps
 from django.db.models import ObjectDoesNotExist
 
-from core.fields import CharField
-from core.lib.slash_commands.link_model import CommandLinkModelTicket
+from centurion_erp.core.fields import CharField
+from centurion_erp.core.lib.slash_commands.link_model import CommandLinkModelTicket
 
 
 
@@ -79,8 +79,8 @@ class MarkdownField(CharField):
             dict: All required fields for the UI to render the markdown.
         """
 
-        from core.models.ticket_base import TicketBase
-        from core.models.model_tickets import ModelTicket
+        from centurion_erp.core.models.ticket_base import TicketBase
+        from centurion_erp.core.models.model_tickets import ModelTicket
 
         markdown_render: dict = {
             'markdown': markdown,

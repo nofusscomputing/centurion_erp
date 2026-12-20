@@ -7,13 +7,13 @@ from django.forms import ValidationError
 
 from rest_framework.reverse import reverse
 
-from access.fields import AutoCreatedField, AutoLastModifiedField
-from access.models.tenancy import TenancyObject
+from centurion_erp.access.fields import AutoCreatedField, AutoLastModifiedField
+from centurion_erp.access.models.tenancy import TenancyObject
 
-from centurion.lib.decorators import depreciate
+from centurion_erp.centurion.lib.decorators import depreciate
 
-from core.lib.feature_not_used import FeatureNotUsed
-from core.lib.slash_commands import SlashCommands
+from centurion_erp.core.lib.feature_not_used import FeatureNotUsed
+from centurion_erp.core.lib.slash_commands import SlashCommands
 
 from .ticket import Ticket
 from .ticket_comment_category import TicketCommentCategory
@@ -25,7 +25,7 @@ User = django.contrib.auth.get_user_model()
 @depreciate(
     depreciated_in = '1.16.0',
     removed_in = '2.0',
-    replacement = 'core.models.ticket_comment_base',
+    replacement = 'centurion_erp.core.models.ticket_comment_base',
     skip_tests = True,
 )
 class TicketComment(

@@ -1,6 +1,6 @@
 import pytest
 
-from centurion.tests.integration.test_integration_common import (
+from centurion_erp.centurion.tests.integration.test_integration_common import (
     IntegrationCommon
 )
 

@@ -1,7 +1,7 @@
 import pytest
 import random
 
-from settings.models.app_settings import AppSettings
+from centurion_erp.settings.models.app_settings import AppSettings
 
 
 

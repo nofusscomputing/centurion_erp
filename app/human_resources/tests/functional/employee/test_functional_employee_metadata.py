@@ -2,11 +2,11 @@ import pytest
 
 from django.test import TestCase
 
-from access.tests.functional.contact.test_functional_contact_metadata import (
+from centurion_erp.access.tests.functional.contact.test_functional_contact_metadata import (
     ContactMetadataInheritedCases
 )
 
-from human_resources.models.employee import Employee
+from centurion_erp.human_resources.models.employee import Employee
 
 
 

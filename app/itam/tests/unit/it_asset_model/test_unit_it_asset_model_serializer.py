@@ -2,13 +2,13 @@ import pytest
 
 from rest_framework.exceptions import ValidationError
 
-from api.tests.unit.test_unit_serializer import (
+from centurion_erp.api.tests.unit.test_unit_serializer import (
     SerializerTestCases
 )
 
-from centurion.tests.abstract.mock_view import MockView
+from centurion_erp.centurion.tests.abstract.mock_view import MockView
 
-from itam.tests.unit.itam_asset_base.test_unit_asset_base_serializer import (
+from centurion_erp.itam.tests.unit.itam_asset_base.test_unit_asset_base_serializer import (
     ITAMAssetBaseSerializerInheritedCases
 )
 

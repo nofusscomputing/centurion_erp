@@ -12,7 +12,7 @@ from prometheus_client import multiprocess, start_http_server, REGISTRY
 
 logger = logging.getLogger(__name__)
 
-os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'centurion.settings')
+os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'centurion_erp.centurion.settings')
 #
 # Set working directory
 # This is required due to src dir mappped to module name `centurion_erp`

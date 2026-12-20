@@ -11,18 +11,18 @@ from rest_framework.reverse import reverse
 
 from .ticket_enum_values import TicketValues
 
-from access.fields import AutoCreatedField, AutoLastModifiedField
-from access.models.tenancy import TenancyObject
+from centurion_erp.access.fields import AutoCreatedField, AutoLastModifiedField
+from centurion_erp.access.models.tenancy import TenancyObject
 
-from centurion.lib.decorators import depreciate
+from centurion_erp.centurion.lib.decorators import depreciate
 
-from core import exceptions as centurion_exceptions
-from core.lib.feature_not_used import FeatureNotUsed
-from core.lib.slash_commands import SlashCommands
-from core.middleware.get_request import get_request
-from core.models.ticket.ticket_category import TicketCategory
+from centurion_erp.core import exceptions as centurion_exceptions
+from centurion_erp.core.lib.feature_not_used import FeatureNotUsed
+from centurion_erp.core.lib.slash_commands import SlashCommands
+from centurion_erp.core.middleware.get_request import get_request
+from centurion_erp.core.models.ticket.ticket_category import TicketCategory
 
-from project_management.models.project_milestone import Project, ProjectMilestone
+from centurion_erp.project_management.models.project_milestone import Project, ProjectMilestone
 
 
 
@@ -50,7 +50,7 @@ class TicketCommonFields(models.Model):    # pragma: no cover
 @depreciate(
     depreciated_in = '1.16.0',
     removed_in = '2.0',
-    replacement = 'core.models.ticket_base',
+    replacement = 'centurion_erp.core.models.ticket_base',
     skip_tests = True,
 )
 class Ticket(
@@ -691,7 +691,7 @@ class Ticket(
 
             return self._ticket_comments
 
-        from core.models.ticket.ticket_comment import TicketComment
+        from centurion_erp.core.models.ticket.ticket_comment import TicketComment
 
         self._ticket_comments = TicketComment.objects.filter(
             ticket = self.id,
@@ -753,7 +753,7 @@ class Ticket(
 
         if self.pk:
 
-            from core.models.ticket.ticket_linked_items import TicketLinkedItem
+            from centurion_erp.core.models.ticket.ticket_linked_items import TicketLinkedItem
 
             items = TicketLinkedItem.objects.filter(
                 ticket = self
@@ -908,7 +908,7 @@ class Ticket(
 
         request = get_request()
 
-        from core.models.ticket.ticket_comment import TicketComment
+        from centurion_erp.core.models.ticket.ticket_comment import TicketComment
 
         for field in changed_fields:
 
@@ -1119,7 +1119,7 @@ class Ticket(
     @property
     def impact_badge(self):
 
-        from core.classes.badge import Badge
+        from centurion_erp.core.classes.badge import Badge
 
         text:str = '-'
 
@@ -1157,7 +1157,7 @@ class Ticket(
     @property
     def priority_badge(self):
 
-        from core.classes.badge import Badge
+        from centurion_erp.core.classes.badge import Badge
 
         text:str = '-'
 
@@ -1195,7 +1195,7 @@ class Ticket(
     @property
     def status_badge(self):
 
-        from core.classes.badge import Badge
+        from centurion_erp.core.classes.badge import Badge
 
         text:str = 'Add'
 
@@ -1217,7 +1217,7 @@ class Ticket(
     @property
     def urgency_badge(self):
 
-        from core.classes.badge import Badge
+        from centurion_erp.core.classes.badge import Badge
 
         text:str = '-'
 
@@ -1336,7 +1336,7 @@ class Ticket(
 
             if comment_field_value:
 
-                from core.models.ticket.ticket_comment import TicketComment
+                from centurion_erp.core.models.ticket.ticket_comment import TicketComment
 
                 if request:
 
@@ -1413,7 +1413,7 @@ class Ticket(
 
             if comment_field_value:
 
-                from core.models.ticket.ticket_comment import TicketComment
+                from centurion_erp.core.models.ticket.ticket_comment import TicketComment
 
                 if request:
 
@@ -1583,7 +1583,7 @@ class RelatedTickets(TenancyObject):    # pragma: no cover
             comment_user = None
 
 
-        from core.models.ticket.ticket_comment import TicketComment
+        from centurion_erp.core.models.ticket.ticket_comment import TicketComment
 
         if comment_field_value_from:
 

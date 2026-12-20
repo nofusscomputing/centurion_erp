@@ -7,8 +7,8 @@ from django.db import models
 from rest_framework.exceptions import ValidationError
 
 
-from core.models.ticket_comment_base import TicketCommentBase, TicketBase
-from core.tests.unit.centurion_abstract.test_unit_centurion_abstract_model import (
+from centurion_erp.core.models.ticket_comment_base import TicketCommentBase, TicketBase
+from centurion_erp.core.tests.unit.centurion_abstract.test_unit_centurion_abstract_model import (
     CenturionAbstractTenancyModelInheritedCases
 )
 
@@ -427,7 +427,7 @@ class TicketCommentBaseModelTestCases(
     ):
 
         mocker.patch(
-            'core.models.centurion.CenturionModel.delete', return_value = None
+            'centurion_erp.core.models.centurion.CenturionModel.delete', return_value = None
         )
 
         kwargs = model_kwargs()
@@ -516,7 +516,7 @@ class TicketCommentBaseModelInheritedCases(
         )
 
         mocker.patch(
-            'core.mixins.centurion.Centurion.get_audit_values',
+            'centurion_erp.core.mixins.centurion.Centurion.get_audit_values',
             return_value = {'key': 'value'}
         )
 

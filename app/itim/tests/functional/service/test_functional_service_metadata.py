@@ -2,11 +2,11 @@ import pytest
 
 from django.test import TestCase
 
-from api.tests.abstract.test_metadata_functional import MetadataAttributesFunctional, MetaDataNavigationEntriesFunctional
+from centurion_erp.api.tests.abstract.test_metadata_functional import MetadataAttributesFunctional, MetaDataNavigationEntriesFunctional
 
-from itam.models import ITAsset
+from centurion_erp.itam.models import ITAsset
 
-from itim.models.services import Service, Port
+from centurion_erp.itim.models.services import Service, Port
 
 
 

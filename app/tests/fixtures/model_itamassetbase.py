@@ -1,9 +1,9 @@
 
 import pytest
 
-from itam.models.itam_asset_base import ITAMAssetBase
+from centurion_erp.itam.models.itam_asset_base import ITAMAssetBase
 
-from itam.serializers.assetbase_itamassetbase import (
+from centurion_erp.itam.serializers.assetbase_itamassetbase import (
     BaseSerializer,
     ModelSerializer,
     ViewSerializer,

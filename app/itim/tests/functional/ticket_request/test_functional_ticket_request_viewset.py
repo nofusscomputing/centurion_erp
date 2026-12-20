@@ -1,6 +1,6 @@
 import pytest
 
-from itim.tests.functional.ticket_slm.test_functional_ticket_slm_viewset import (
+from centurion_erp.itim.tests.functional.ticket_slm.test_functional_ticket_slm_viewset import (
     SLMTicketViewsetInheritedCases
 )
 

@@ -2,7 +2,7 @@ import pytest
 
 from django.db import models
 
-from core.tests.unit.centurion_abstract.test_unit_centurion_abstract_model import (
+from centurion_erp.core.tests.unit.centurion_abstract.test_unit_centurion_abstract_model import (
     CenturionAbstractTenancyModelInheritedCases
 )
 
@@ -142,7 +142,7 @@ class ITAssetModelModelTestCases(
             manufacturer_is_global = True
 
 
-        app_settings = mocker.patch('settings.models.app_settings.AppSettings.objects', return_value=MockAppSettings() )
+        app_settings = mocker.patch('centurion_erp.settings.models.app_settings.AppSettings.objects', return_value=MockAppSettings() )
         app_settings.get.return_value=MockAppSettings()
 
         kwargs = model_kwargs()

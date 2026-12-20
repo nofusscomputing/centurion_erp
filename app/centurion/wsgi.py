@@ -14,7 +14,7 @@ from django.core.wsgi import get_wsgi_application
 from prometheus_client import multiprocess, REGISTRY
 from pathlib import Path
 
-os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'centurion.settings')
+os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'centurion_erp.centurion.settings')
 
 
 try:

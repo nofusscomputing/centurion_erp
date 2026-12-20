@@ -2,8 +2,8 @@ import pytest
 
 from datetime import datetime
 
-from access.models.role import Role
-from access.serializers.role import (
+from centurion_erp.access.models.role import Role
+from centurion_erp.access.serializers.role import (
     BaseSerializer,
     ModelSerializer,
     ViewSerializer

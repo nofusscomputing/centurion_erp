@@ -2,9 +2,9 @@ import pytest
 
 from django.db import models
 
-from core.tests.unit.ticket_base.test_unit_ticket_base_model import TicketBaseModelInheritedCases
+from centurion_erp.core.tests.unit.ticket_base.test_unit_ticket_base_model import TicketBaseModelInheritedCases
 
-from itim.models.slm_ticket_base import SLMTicket
+from centurion_erp.itim.models.slm_ticket_base import SLMTicket
 
 
 

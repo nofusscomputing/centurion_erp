@@ -3,11 +3,11 @@ import pytest
 
 from django.apps import apps
 
-from api.tests.functional.viewset.test_functional_tenancy_viewset import (
+from centurion_erp.api.tests.functional.viewset.test_functional_tenancy_viewset import (
     SubModelViewSetInheritedCases
 )
 
-from core.viewsets.ticket import (
+from centurion_erp.core.viewsets.ticket import (
     ViewSet,
 )
 

@@ -2,12 +2,12 @@ import pytest
 
 from django.core.exceptions import ValidationError
 
-from access.tests.functional.entity.test_functional_entity_model import (
+from centurion_erp.access.tests.functional.entity.test_functional_entity_model import (
     EntityModelInheritedCases,
     TicketSubscriberEntityTestCases
 )
 
-from settings.models.app_settings import (
+from centurion_erp.settings.models.app_settings import (
     AppSettings
 )
 

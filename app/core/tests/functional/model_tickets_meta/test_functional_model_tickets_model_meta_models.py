@@ -8,10 +8,10 @@ from django.core.exceptions import (
 from django.db import models
 from django.utils.module_loading import import_string
 
-from centurion.tests.helpers import get_models
+from centurion_erp.centurion.tests.helpers import get_models
 
-from core.models.model_tickets import ModelTicketMetaModel
-from core.tests.functional.model_tickets.test_functional_model_tickets_model import (
+from centurion_erp.core.models.model_tickets import ModelTicketMetaModel
+from centurion_erp.core.tests.functional.model_tickets.test_functional_model_tickets_model import (
     ModelTicketModelInheritedCases
 )
 
@@ -200,7 +200,7 @@ for centurion_model in get_models(
     try:
 
         additional_testcases = import_string(
-            centurion_model._meta.app_label + '.tests.functional.additional_' +
+            dotted_path = 'centurion_erp.' + centurion_model._meta.app_label + '.tests.functional.additional_' +
             centurion_model._meta.model_name + '_model_tickets_model.AdditionalTestCases'
         )
 
@@ -214,7 +214,7 @@ for centurion_model in get_models(
         cls_name,
         inc_classes,
         {
-            '__module__': 'api.tests.functional.test_functional_meta_permissions_api',
+            '__module__': 'centurion_erp.api.tests.functional.test_functional_meta_permissions_api',
             '__qualname__': cls_name,
             'model': make_fixture_with_args(
                 arg_names = ['model_modelticketmetamodel' ],

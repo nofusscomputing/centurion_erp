@@ -2,8 +2,8 @@ import pytest
 
 from django.db import models
 
-from access.models.person import Person
-from access.tests.unit.entity.test_unit_entity_model import (
+from centurion_erp.access.models.person import Person
+from centurion_erp.access.tests.unit.entity.test_unit_entity_model import (
     EntityModelInheritedCases
 )
 

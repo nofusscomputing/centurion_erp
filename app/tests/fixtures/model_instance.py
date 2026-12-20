@@ -2,7 +2,7 @@ import pytest
 
 from django.apps import apps
 
-from access.models.tenant import Tenant
+from centurion_erp.access.models.tenant import Tenant
 
 
 

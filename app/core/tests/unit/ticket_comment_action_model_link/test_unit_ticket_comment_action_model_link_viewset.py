@@ -1,7 +1,7 @@
 import pytest
 
-from core.models.ticket_comment_action_model_link import TicketCommentActionModelLink
-from core.tests.unit.ticket_comment_action.test_unit_ticket_comment_action_viewset import (
+from centurion_erp.core.models.ticket_comment_action_model_link import TicketCommentActionModelLink
+from centurion_erp.core.tests.unit.ticket_comment_action.test_unit_ticket_comment_action_viewset import (
     TicketCommentActionViewsetInheritedCases
 )
 

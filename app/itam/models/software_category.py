@@ -1,12 +1,12 @@
 from django.db import models
 
-from access.fields import AutoLastModifiedField
-from access.models.company_base import Company
+from centurion_erp.access.fields import AutoLastModifiedField
+from centurion_erp.access.models.company_base import Company
 
 
-from core.models.centurion import CenturionModel
+from centurion_erp.core.models.centurion import CenturionModel
 
-from settings.models.app_settings import AppSettings
+from centurion_erp.settings.models.app_settings import AppSettings
 
 
 

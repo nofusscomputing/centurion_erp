@@ -5,8 +5,8 @@ import pytest
 
 from django.apps import apps
 
-from core.models.ticket_comment_task import TicketCommentTask
-from core.tests.unit.ticket_comment_base.test_unit_ticket_comment_base_viewset import (
+from centurion_erp.core.models.ticket_comment_task import TicketCommentTask
+from centurion_erp.core.tests.unit.ticket_comment_base.test_unit_ticket_comment_base_viewset import (
     TicketCommentBaseViewsetInheritedCases,
     TicketBase
 )

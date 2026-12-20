@@ -3,12 +3,12 @@ import re
 
 from rest_framework import serializers
 
-from access.serializers.organization import TenantBaseSerializer
+from centurion_erp.access.serializers.organization import TenantBaseSerializer
 
-from api.models.tokens import AuthToken
-from api.serializers import common
+from centurion_erp.api.models.tokens import AuthToken
+from centurion_erp.api.serializers import common
 
-from core import exceptions as centurion_exception
+from centurion_erp.core import exceptions as centurion_exception
 
 
 

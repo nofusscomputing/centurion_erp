@@ -1,9 +1,9 @@
 import pytest
 
 from django.db import models
-from core.models.ticket_comment_action import TicketCommentAction
+from centurion_erp.core.models.ticket_comment_action import TicketCommentAction
 
-from core.tests.unit.ticket_comment_action.test_unit_ticket_comment_action_model import (
+from centurion_erp.core.tests.unit.ticket_comment_action.test_unit_ticket_comment_action_model import (
     TicketCommentActionModelInheritedCases
 )
 

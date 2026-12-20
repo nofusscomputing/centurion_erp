@@ -3,7 +3,7 @@ import pytest
 from unittest.mock import PropertyMock
 
 
-from api.tests.unit.permissions.test_unit_common_model_permission import (
+from centurion_erp.api.tests.unit.permissions.test_unit_common_model_permission import (
     CenturionModelPermissionInheritedCases,
     MockLogger,
     MockObj,
@@ -11,7 +11,7 @@ from api.tests.unit.permissions.test_unit_common_model_permission import (
     MyMockView
 )
 
-from api.permissions.common import (
+from centurion_erp.api.permissions.common import (
     CenturionObjectPermissions,
 )
 

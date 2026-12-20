@@ -1,12 +1,12 @@
 from drf_spectacular.utils import extend_schema_serializer
 
-from access.serializers.organization import TenantBaseSerializer
+from centurion_erp.access.serializers.organization import TenantBaseSerializer
 
-from centurion.models.meta import (    # pylint: disable=E0401:import-error disable=E0611:no-name-in-module
+from centurion_erp.centurion.models.meta import (    # pylint: disable=E0401:import-error disable=E0611:no-name-in-module
     ClusterTypeTicket as ModelLinkedtoTicket
 )
 
-from core.serializers.modelticket import (    # pylint: disable=W0611:unused-import
+from centurion_erp.core.serializers.modelticket import (    # pylint: disable=W0611:unused-import
     BaseSerializer,
     ModelSerializer as ModelTicketModelSerializer,
     ViewSerializer as ModelTicketViewSerializer,

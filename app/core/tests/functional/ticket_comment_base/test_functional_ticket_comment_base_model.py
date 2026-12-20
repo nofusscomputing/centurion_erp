@@ -5,8 +5,8 @@ from django.core.exceptions import (
     ValidationError
 )
 
-from core.models.ticket_comment_base import TicketBase
-from core.tests.functional.slash_commands.test_slash_command_related import SlashCommandsTicketCommentInheritedTestCases
+from centurion_erp.core.models.ticket_comment_base import TicketBase
+from centurion_erp.core.tests.functional.slash_commands.test_slash_command_related import SlashCommandsTicketCommentInheritedTestCases
 
 
 
@@ -25,7 +25,7 @@ class TicketCommentBaseModelTestCases:
         before use.
         """
 
-        from core.models.ticket_comment_base import TicketBase
+        from centurion_erp.core.models.ticket_comment_base import TicketBase
 
         with django_db_blocker.unblock():
 

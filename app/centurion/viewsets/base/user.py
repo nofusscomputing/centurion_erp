@@ -1,9 +1,9 @@
 from django.contrib.auth import get_user_model
 from drf_spectacular.utils import extend_schema, extend_schema_view, OpenApiResponse
 
-from api.viewsets.common.authenticated import AuthUserReadOnlyModelViewSet
+from centurion_erp.api.viewsets.common.authenticated import AuthUserReadOnlyModelViewSet
 
-from centurion.serializers.user import (
+from centurion_erp.centurion.serializers.user import (
     UserBaseSerializer
 )
 

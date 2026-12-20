@@ -2,11 +2,11 @@ import json
 
 from django.db import models
 
-from access.fields import AutoLastModifiedField
+from centurion_erp.access.fields import AutoLastModifiedField
 
-from core.models.centurion import CenturionModel
+from centurion_erp.core.models.centurion import CenturionModel
 
-from itam.models.device import Device
+from centurion_erp.itam.models.device import Device
 
 
 
@@ -319,7 +319,7 @@ class Cluster(
     @property
     def rendered_config(self):
 
-        from itim.models.services import Service
+        from centurion_erp.itim.models.services import Service
 
         rendered_config: dict = {}
 
