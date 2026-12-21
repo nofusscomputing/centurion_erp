@@ -38,6 +38,10 @@ Basic installation steps are as follows:
 
     - Kubernetes `kubectl exec -ti -n <namespace> deploy/<deployment-name> -- python manage.py migrate`
 
+1. Create super user that will act as the "web master"
+
+1. log into the admin panel `/admin` as the web master and setup user(s), group(s) and role(s)
+
 Deploying Centurion ERP is intended to be done behind a reverse proxy that conducts the TLS termination. This is by design and due to the following reasons:
 
 - wsgi has been setup to serve Centurion ERP via a websocket within the API container. The local Nginx installation proxies directly to this.
