@@ -23,7 +23,6 @@ worker = Celery('centurion_erp')
 
 worker.config_from_object(f'django.conf:settings', namespace='CELERY')
 
-worker.autodiscover_tasks()
 
 
 class DebugTask(CenturionTask):
