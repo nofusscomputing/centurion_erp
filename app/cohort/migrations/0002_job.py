@@ -144,6 +144,7 @@ class Migration(migrations.Migration):
                 ),
             ],
             options={
+                "ordering": ("id",),
                 "verbose_name": "Cohort Job",
                 "verbose_name_plural": "Cohort Jobs",
             },
