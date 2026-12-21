@@ -202,8 +202,6 @@ for further information.
 
     ``` bash
 
-    cd app
-
     docker build . --tag centurion-erp:dev
 
     docker run -d --rm -v ${PWD}/db.sqlite3:/app/db.sqlite3 -p 8002:8000 --name app centurion-erp:dev
@@ -233,9 +231,9 @@ for further information.
 - Starting celery worker
 
     ``` sh
-    cd app;
 
     PROMETHEUS_MULTIPROC_DIR=prometheus celery -A centurion_erp.centurion worker -l INFO
+
     ```
 
 - Launch rabbitMQ container for dev / testing
