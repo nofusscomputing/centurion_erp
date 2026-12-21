@@ -18,13 +18,11 @@ os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'centurion_erp.centurion.setting
 # This is required due to src dir mappped to module name `centurion_erp`
 # Without this `chdir` code needs to be updated to import from module
 # namespace. in addition src dir would also need to be renamed.
-os.chdir(path=f'{os.path.dirname(__file__)}/../')
 
 worker = Celery('centurion_erp')
 
 worker.config_from_object(f'django.conf:settings', namespace='CELERY')
 
-worker.autodiscover_tasks()
 
 
 class DebugTask(CenturionTask):

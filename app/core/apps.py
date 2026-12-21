@@ -19,14 +19,3 @@ class CoreConfig(AppConfig):
         from centurion_erp.core.signal.ticketbase_validation_m2m_assigned_to import (
             ticketbase_validation_m2m_assigned_to
         )
-
-        from django.conf import settings
-        from centurion import celery_app
-
-        celery_app.autodiscover_tasks(
-            packages = [
-                AppConfig.create(app).name
-                for app in settings.INSTALLED_APPS
-            ],
-            force=True
-        )

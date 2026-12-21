@@ -147,6 +147,7 @@ urlpatterns += [
     path(route = "/access", view = include("centurion_erp.access.urls_api")),
     path(route = "/accounting", view = include("centurion_erp.accounting.urls")),
     path(route = "/assistance", view = include("centurion_erp.assistance.urls_api")),
+    path(route = "/cohort", view = include("centurion_erp.cohort.urls_api")),
     path(route = "/config_management", view = include("centurion_erp.config_management.urls_api")),
     path(route = "/core", view = include("centurion_erp.core.urls_api")),
     path(route = "/devops", view = include("centurion_erp.devops.urls")),
@@ -155,5 +156,5 @@ urlpatterns += [
     path(route = "/itim", view = include("centurion_erp.itim.urls_api")),
     path(route = "/project_management", view = include("centurion_erp.project_management.urls_api")),
     path(route = "/settings", view = include("centurion_erp.settings.urls_api")),
-    path(route = '/public', view = include('api.urls_public')),
+    path(route = '/public', view = include('centurion_erp.api.urls_public')),
 ]

@@ -47,6 +47,7 @@ CELERY_BROKER_URL = 'amqp://admin:admin@127.0.0.1:5672/itsm'
 # CELERY_BROKER_URL = 'redis://127.0.0.1:6379/0'
 
 CELERY_BROKER_TRANSPORT_OPTIONS = {
+
     "polling_interval": 1,
 }
 
@@ -79,6 +80,7 @@ CELERY_TASK_DEFAULT_ROUTING_KEY = 'default'
 
 CELERY_TASK_QUEUES = (
     Queue( name = "default", exchange = 'CENTURION' ),
+
 )
 
 CELERY_TASK_SEND_SENT_EVENT = True
@@ -326,6 +328,7 @@ INSTALLED_APPS = [
     'centurion_erp.human_resources',
     'centurion_erp.itops',
     'centurion_erp.accounting',
+    'centurion_erp.cohort',
 ]
 
 MIDDLEWARE = [
@@ -449,7 +452,7 @@ if API_ENABLED:
             'rest_framework.permissions.IsAuthenticated',
         ),
         'DEFAULT_AUTHENTICATION_CLASSES': [
-            'api.auth.TokenAuthentication',
+            'centurion_erp.api.auth.TokenAuthentication',
             'rest_framework.authentication.SessionAuthentication',
         ],
         'DEFAULT_PAGINATION_CLASS':
