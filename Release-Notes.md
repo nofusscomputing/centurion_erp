@@ -2,7 +2,7 @@
 
 - Updated development environment. Only effects those whom develop Centurion. Of particular note, the commands have changed for launching and "manage" command.
 
-- Added new module **Cohort**
+- Added new module **Cohort**. Cohort module will remain behind feature-flag 2026-00045 until it is production ready.
 
 
 ## Version v1.39.0

@@ -792,7 +792,16 @@ if FEATURE_FLAGGING_ENABLED:
                     "created": "",
                     "modified": ""
                 }
-            }
+            },
+            {
+                "2026-00045": {
+                    "name": "module cohort",
+                    "description": "see https://github.com/nofusscomputing/centurion_erp/issues/1302",
+                    "enabled": True,
+                    "created": "",
+                    "modified": ""
+                }
+            },
         ]
 
         feature_flag.update({
