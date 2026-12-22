@@ -1,6 +1,10 @@
 from django.apps import apps
 from django.urls import include, path
 
+from centurion_erp.centurion_feature_flag.urls.django import (
+    path,
+)
+
 from drf_spectacular.views import SpectacularAPIView, SpectacularSwaggerView
 
 from centurion_erp.centurion_feature_flag.urls.routers import DefaultRouter
@@ -147,7 +151,7 @@ urlpatterns += [
     path(route = "/access", view = include("centurion_erp.access.urls_api")),
     path(route = "/accounting", view = include("centurion_erp.accounting.urls")),
     path(route = "/assistance", view = include("centurion_erp.assistance.urls_api")),
-    path(route = "/cohort", view = include("centurion_erp.cohort.urls_api")),
+    path(route = "/cohort", view = include("centurion_erp.cohort.urls_api"), feature_flag = '2026-00045'),
     path(route = "/config_management", view = include("centurion_erp.config_management.urls_api")),
     path(route = "/core", view = include("centurion_erp.core.urls_api")),
     path(route = "/devops", view = include("centurion_erp.devops.urls")),
