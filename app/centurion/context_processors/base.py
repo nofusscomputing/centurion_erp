@@ -1,13 +1,8 @@
-import re
-
-from centurion.urls import urlpatterns
-
 from django.conf import settings
 from django.urls import URLPattern, URLResolver
 
-from access.models.tenant import Tenant as Organization
 
-from settings.models.user_settings import UserSettings
+from centurion_erp.settings.models.user_settings import UserSettings
 
 
 def build_details(context) -> dict:
