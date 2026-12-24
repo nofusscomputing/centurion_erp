@@ -246,7 +246,7 @@ class CohortRunnerTestCases(
             cohort._build_private_data()
 
 
-        update_call.called_once_with( status = model_job.StatusChoices.SETUP )
+        update_call.assert_called_once_with( status = model_job.StatusChoices.SETUP )
 
         mocker.stop(open_file_call)
 
