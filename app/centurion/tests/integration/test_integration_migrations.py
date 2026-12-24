@@ -12,27 +12,42 @@ class MigrationsTestCases:
     @pytest.fixture
     def run_command(self):
 
-        def command(command: str, description: str = ''):
+        def command(
+            command: str,
+            description: str = '',
+            timeout: int | float = 3600
+        ):
             """
             Runs a specified shell command and returns (exit_code, stdout, stderr).
+            timeout in secs
             """
-            result = subprocess.run(
-                command,
-                shell=True,              # run through the shell
-                capture_output=True,     # capture stdout and stderr
-                text=True                # return strings instead of bytes
-            )
+            try:
+                result = subprocess.run(
+                    command,
+                    shell=True,
+                    capture_output=True,
+                    text=True,
+                    timeout=timeout
+                )
 
-            return {
-                'command': command,
-                'description': description,
-                'returncode': result.returncode,
-                'stdout': result.stdout,
-                'stderr': result.stderr
-            }
+                return {
+                    'command': command,
+                    'description': description,
+                    'returncode': result.returncode,
+                    'stdout': result.stdout,
+                    'stderr': result.stderr
+                }
+
+            except subprocess.TimeoutExpired as e:
+                return {
+                    'command': command,
+                    'description': description,
+                    'returncode': -1,
+                    'stdout': e.stdout or '',
+                    'stderr': e.stderr or f'Command timed out after {timeout} seconds'
+                }
 
         yield command
-
 
 
     @pytest.fixture( scope = 'function' )
