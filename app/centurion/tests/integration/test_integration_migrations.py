@@ -212,7 +212,6 @@ class MigrationsTestCases:
         result = run_command(
             command = (
                 "sh -c '"
-                "cd ..; "
                 "ls -la; "
                 'echo "1******************************${PWD}******************************"; '
                 f'echo "1******************************${str(sys.argv)}******************************"; '
@@ -323,7 +322,6 @@ class MigrationsTestCases:
         result = run_command(
             command = (
                 "sh -c '"
-                "cd ..; "
                 "ls -la; "
                 'echo "2******************************${PWD}******************************"; '
                 f'echo "2******************************${str(sys.argv)}******************************"; '
