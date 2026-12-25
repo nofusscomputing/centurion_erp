@@ -2,12 +2,12 @@ import pytest
 
 from django.db import models
 
-from accounting.tests.unit.asset_base.test_unit_asset_base_model import (
+from centurion_erp.accounting.tests.unit.asset_base.test_unit_asset_base_model import (
     AssetBaseModelInheritedCases,
     AssetBase
 )
 
-from itam.models.itam_asset_base import ITAMAssetBase
+from centurion_erp.itam.models.itam_asset_base import ITAMAssetBase
 
 
 

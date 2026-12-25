@@ -6,19 +6,19 @@ from django.core.exceptions import ValidationError
 
 from drf_spectacular.utils import extend_schema_serializer
 
-from api.serializers import common
+from centurion_erp.api.serializers import common
 
-from access.serializers.organization import TenantBaseSerializer
+from centurion_erp.access.serializers.organization import TenantBaseSerializer
 
-from centurion.serializers.content_type import (
+from centurion_erp.centurion.serializers.content_type import (
     ContentTypeBaseSerializer
 )
-from core import fields as centurion_field
-from core.serializers.ticketbase import (
+from centurion_erp.core import fields as centurion_field
+from centurion_erp.core.serializers.ticketbase import (
     BaseSerializer as TicketBaseSerializer
 )
 
-from core.models.model_tickets import ModelTicket
+from centurion_erp.core.models.model_tickets import ModelTicket
 
 
 
@@ -115,6 +115,7 @@ class ModelSerializer(
         ):    # Sub-model does not match serializer model
 
             serializer_module = (
+                    'centurion_erp.' +
                     f'{serializer_model.model._meta.app_label}.serializers.'
                     f'{serializer_model._base_model._meta.model_name}_'
                     f'{serializer_model.model._meta.model_name}'

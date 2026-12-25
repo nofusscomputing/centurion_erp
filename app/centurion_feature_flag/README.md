@@ -46,7 +46,7 @@ Any location within your django project where you can access the `request` objec
 
 MIDDLEWARE = [
     ...
-    'centurion_feature_flag.middleware.feature_flag.FeatureFlagMiddleware',
+    'centurion_erp.centurion_feature_flag.middleware.feature_flag.FeatureFlagMiddleware',
 ]
 
 ```
@@ -71,7 +71,7 @@ class MyView:
 
 ## Django URLs
 
-To enable feature flagging for urls, substitute `from django.urls import path, re_path` with `from centurion_feature_flag.urls.django import path, re_path`. Then optionally, whilst calling the `path` function include attribute `feature_flag` with a string value of the feature flag id. Once enabled if an attempt to navigate to the url is made and for a disabled feature flag, a `HTTP/404` will be returned.
+To enable feature flagging for urls, substitute `from django.urls import path, re_path` with `from centurion_erp.centurion_feature_flag.urls.django import path, re_path`. Then optionally, whilst calling the `path` function include attribute `feature_flag` with a string value of the feature flag id. Once enabled if an attempt to navigate to the url is made and for a disabled feature flag, a `HTTP/404` will be returned.
 
 ``` py
 
@@ -79,7 +79,7 @@ To enable feature flagging for urls, substitute `from django.urls import path, r
 
 from django.contrib import admin
 
-from centurion_feature_flag.urls.django import (
+from centurion_erp.centurion_feature_flag.urls.django import (
     include,
     path,
     re_path
@@ -109,11 +109,11 @@ urlpatterns = [
 
 ## DRF Router
 
-Enabling feature flagging for Django DRF Routers is as simple as substituting `from rest_framework.routers import <router name>` with `from centurion_feature_flag.urls.routers import <router name>` then optionally updating the route register method with the feature flag to use. for example, using feature flag `2025-00001`
+Enabling feature flagging for Django DRF Routers is as simple as substituting `from rest_framework.routers import <router name>` with `from centurion_erp.centurion_feature_flag.urls.routers import <router name>` then optionally updating the route register method with the feature flag to use. for example, using feature flag `2025-00001`
 
 ``` py
 
-from centurion_feature_flag.urls.routers import DefaultRouter
+from centurion_erp.centurion_feature_flag.urls.routers import DefaultRouter
 
 from some_app.viewsets import my_viewset
 

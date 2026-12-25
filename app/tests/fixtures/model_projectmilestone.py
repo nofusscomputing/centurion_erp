@@ -5,8 +5,8 @@ from datetime import datetime
 
 from django.db import models
 
-from project_management.models.project_milestone import ProjectMilestone
-from project_management.serializers.project_milestone import (
+from centurion_erp.project_management.models.project_milestone import ProjectMilestone
+from centurion_erp.project_management.serializers.project_milestone import (
     ProjectMilestoneBaseSerializer,
     ProjectMilestoneModelSerializer,
     ProjectMilestoneViewSerializer,

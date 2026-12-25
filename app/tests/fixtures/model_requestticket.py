@@ -1,7 +1,7 @@
 import pytest
 
-from itim.models.request_ticket import RequestTicket
-from itim.serializers.ticketbase_requestticket import (
+from centurion_erp.itim.models.request_ticket import RequestTicket
+from centurion_erp.itim.serializers.ticketbase_requestticket import (
     BaseSerializer,
     ModelSerializer,
     ViewSerializer

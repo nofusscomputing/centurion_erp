@@ -8,13 +8,13 @@ from django.core.exceptions import (
 from django.db import models
 from django.utils.timezone import make_aware
 
-from accounting.tests.unit.asset_base.test_unit_asset_base_model import (
+from centurion_erp.accounting.tests.unit.asset_base.test_unit_asset_base_model import (
     AssetBaseModelInheritedCases,
     AssetBase
 )
 
-from itam.models import ITAsset
-from itam.tests.unit.itam_asset_base.test_unit_itam_asset_base_model  import (
+from centurion_erp.itam.models import ITAsset
+from centurion_erp.itam.tests.unit.itam_asset_base.test_unit_itam_asset_base_model  import (
     ITAMAssetModelInheritedCases
 )
 

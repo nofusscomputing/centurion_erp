@@ -3,7 +3,7 @@ from django.urls import include, path
 from rest_framework.routers import DefaultRouter
 
 
-from api.viewsets import (
+from centurion_erp.api.viewsets import (
     public
 )
 
@@ -17,5 +17,5 @@ router.register('', public.Index, basename='_public_api_v2')
 urlpatterns = router.urls
 
 urlpatterns += [
-    path('', include('devops.urls_public')),
+    path('', include('centurion_erp.devops.urls_public')),
 ]

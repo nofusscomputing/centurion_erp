@@ -2,13 +2,13 @@ from drf_spectacular.utils import extend_schema, extend_schema_view, OpenApiResp
 
 from rest_framework.reverse import reverse
 
-from core.serializers.celery_log import (    # pylint: disable=W0611:unused-import
+from centurion_erp.core.serializers.celery_log import (    # pylint: disable=W0611:unused-import
     TaskResult,
     TaskResultModelSerializer,
     TaskResultViewSerializer
 )
 
-from api.viewsets.common.authenticated import AuthUserReadOnlyModelViewSet
+from centurion_erp.api.viewsets.common.authenticated import AuthUserReadOnlyModelViewSet
 
 
 

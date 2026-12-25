@@ -2,8 +2,8 @@ import pytest
 
 from datetime import datetime
 
-from itim.models.clusters import ClusterType
-from itim.serializers.cluster_type import (
+from centurion_erp.itim.models.clusters import ClusterType
+from centurion_erp.itim.serializers.cluster_type import (
     ClusterTypeBaseSerializer,
     ClusterTypeModelSerializer,
     ClusterTypeViewSerializer

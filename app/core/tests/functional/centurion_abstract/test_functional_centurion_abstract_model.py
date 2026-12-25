@@ -2,17 +2,17 @@ import pytest
 
 from django.apps import apps
 
-from access.tests.functional.tenancy_abstract.test_functional_tenancy_abstract_model import (
+from centurion_erp.access.tests.functional.tenancy_abstract.test_functional_tenancy_abstract_model import (
     TenancyAbstractModelInheritedCases
 )
 
-from core.tests.functional.field_markdown.test_functional_markdown_field import (
+from centurion_erp.core.tests.functional.field_markdown.test_functional_markdown_field import (
     MarkdownFieldModelTestCases
 )
-from core.tests.functional.mixin_centurion.test_functional_centurion_mixin import (
+from centurion_erp.core.tests.functional.mixin_centurion.test_functional_centurion_mixin import (
     CenturionAbstractMixinInheritedCases,
 )
-from core.tests.functional.slash_commands.test_linked_model import (
+from centurion_erp.core.tests.functional.slash_commands.test_linked_model import (
     LinkedModelTicketCommentInheritedTestCases
 )
 

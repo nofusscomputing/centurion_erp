@@ -3,11 +3,11 @@ import pytest
 from rest_framework.reverse import reverse
 from rest_framework.test import APIClient
 
-from api.tests.functional.viewset.test_functional_tenancy_viewset import (
+from centurion_erp.api.tests.functional.viewset.test_functional_tenancy_viewset import (
     ModelViewSetInheritedCases
 )
 
-from core.viewsets.ticket_model_link import (
+from centurion_erp.core.viewsets.ticket_model_link import (
     ViewSet,
 )
 

@@ -127,6 +127,10 @@ jobs:
     if: >-
       !startsWith(github.ref, 'refs/tags/')
         &&
+      github.ref_name != 'development'
+        &&
+      github.ref_name != 'master'
+        &&
       (
         github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name != github.event.pull_request.base.repo.full_name
           ||
@@ -137,10 +141,12 @@ jobs:
     uses: nofusscomputing/action_docker/.github/workflows/docker.yaml@development
     with:
       DOCKER_BUILD_IMAGE_NAME: "nofusscomputing/centurion-erp"
+      DOCKER_BUILD_IMAGE_TAG: |
+        ${{ github.sha }}
       DOCKER_PUBLISH_REGISTRY: "docker.io"
       DOCKER_PUBLISH_IMAGE_NAME: "nofusscomputing/centurion-erp"
+      DOCKER_PUBLISH_USERNAME: ${{ vars.NFC_DOCKERHUB_USERNAME }}
     secrets:
-      DOCKER_PUBLISH_USERNAME: ${{ secrets.NFC_DOCKERHUB_USERNAME }}
       DOCKER_PUBLISH_PASSWORD: ${{ secrets.NFC_DOCKERHUB_TOKEN }}
 
 
@@ -157,10 +163,15 @@ jobs:
     uses: nofusscomputing/action_docker/.github/workflows/docker.yaml@development
     with:
       DOCKER_BUILD_IMAGE_NAME: "nofusscomputing/centurion-erp"
+      DOCKER_BUILD_IMAGE_TAG: |
+        dev
+        ${{ github.sha }}
+        ${{ github.ref_name }}
+        latest
       DOCKER_PUBLISH_REGISTRY: "docker.io"
       DOCKER_PUBLISH_IMAGE_NAME: "nofusscomputing/centurion-erp"
+      DOCKER_PUBLISH_USERNAME: ${{ vars.NFC_DOCKERHUB_USERNAME }}
     secrets:
-      DOCKER_PUBLISH_USERNAME: ${{ secrets.NFC_DOCKERHUB_USERNAME }}
       DOCKER_PUBLISH_PASSWORD: ${{ secrets.NFC_DOCKERHUB_TOKEN }}
 
 

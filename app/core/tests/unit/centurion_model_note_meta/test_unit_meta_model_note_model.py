@@ -6,12 +6,12 @@ from django.apps import apps
 from django.conf import settings
 from django.db import models
 
-from centurion.tests.helpers import get_models
+from centurion_erp.centurion.tests.helpers import get_models
 
-from core.models.audit import CenturionAudit
-from core.models.centurion_notes import CenturionModelNote
-from core.models.model_tickets import ModelTicket
-from core.tests.unit.centurion_model_note_meta.test_unit_centurion_model_note_meta_model import (
+from centurion_erp.core.models.audit import CenturionAudit
+from centurion_erp.core.models.centurion_notes import CenturionModelNote
+from centurion_erp.core.models.model_tickets import ModelTicket
+from centurion_erp.core.tests.unit.centurion_model_note_meta.test_unit_centurion_model_note_meta_model import (
     MetaAbstractModelInheritedCases
 )
 
@@ -136,7 +136,7 @@ class ModelNotesMetaModelTestCases(
         serializer_name: str =  'centurionmodelnote_' + str(model._meta.model_name).replace('centurionmodelnote', '')
 
         serializer_module = importlib.import_module(
-                    name = model._meta.app_label + '.serializers.' + str(
+                    name = 'centurion_erp.' + model._meta.app_label + '.serializers.' + str(
                         serializer_name
                     )
                 )

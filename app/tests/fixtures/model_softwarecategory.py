@@ -1,8 +1,8 @@
 import pytest
 import random
 
-from itam.models import SoftwareCategory
-from itam.serializers.software_category import (
+from centurion_erp.itam.models import SoftwareCategory
+from centurion_erp.itam.serializers.software_category import (
     SoftwareCategoryBaseSerializer,
     SoftwareCategoryModelSerializer,
     SoftwareCategoryViewSerializer

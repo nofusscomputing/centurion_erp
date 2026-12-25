@@ -1,8 +1,8 @@
 import pytest
 
-from core.tests.functional.ticket_base.test_functional_ticket_base_metadata import TicketBaseMetadataInheritedCases
+from centurion_erp.core.tests.functional.ticket_base.test_functional_ticket_base_metadata import TicketBaseMetadataInheritedCases
 
-from itim.models.slm_ticket_base import SLMTicket
+from centurion_erp.itim.models.slm_ticket_base import SLMTicket
 
 
 

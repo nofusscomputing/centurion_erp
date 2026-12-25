@@ -3,11 +3,11 @@ import pytest
 
 from pytest_simplified import NOT_USED
 
-from access.tests.unit.mixin_tenancy.test_unit_tenancy_permission_mixin import (
+from centurion_erp.access.tests.unit.mixin_tenancy.test_unit_tenancy_permission_mixin import (
     TenancyMixinInheritedCases
 )
 
-from api.tests.unit.test_unit_common_viewset import (
+from centurion_erp.api.tests.unit.test_unit_common_viewset import (
     CommonModelViewSetInheritedCases,
     CommonModelCreateViewSetInheritedCases,
     CommonModelListRetrieveDeleteViewSetInheritedCases,
@@ -18,7 +18,7 @@ from api.tests.unit.test_unit_common_viewset import (
     CommonReadOnlyListModelViewSetInheritedCases,
 
 )
-from api.viewsets.common.tenancy import (
+from centurion_erp.api.viewsets.common.tenancy import (
     ModelViewSet,
     ModelCreateViewSet,
     ModelListRetrieveDeleteViewSet,

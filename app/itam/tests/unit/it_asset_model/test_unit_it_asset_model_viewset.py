@@ -1,11 +1,11 @@
 import pytest
 
-from api.tests.unit.viewset.test_unit_tenancy_viewset import (
+from centurion_erp.api.tests.unit.viewset.test_unit_tenancy_viewset import (
     ModelViewSetInheritedCases
 )
 
-from itam.models import ITAssetModel
-from itam.viewsets.asset_model import (
+from centurion_erp.itam.models import ITAssetModel
+from centurion_erp.itam.viewsets.asset_model import (
     ViewSet,
 )
 

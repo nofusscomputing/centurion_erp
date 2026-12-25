@@ -3,17 +3,17 @@ import datetime
 from django.apps import apps
 from django.db import models
 
-from access.fields import AutoLastModifiedField
-from access.models.entity import Entity
+from centurion_erp.access.fields import AutoLastModifiedField
+from centurion_erp.access.models.entity import Entity
 
-from core import exceptions as centurion_exceptions
-from core.classes.badge import Badge
-from core.lib.slash_commands import SlashCommands
-from core.models.centurion import CenturionModel
-from core.models.ticket.ticket_category import TicketCategory
-from core.models.ticket.ticket_enum_values import TicketValues
+from centurion_erp.core import exceptions as centurion_exceptions
+from centurion_erp.core.classes.badge import Badge
+from centurion_erp.core.lib.slash_commands import SlashCommands
+from centurion_erp.core.models.centurion import CenturionModel
+from centurion_erp.core.models.ticket.ticket_category import TicketCategory
+from centurion_erp.core.models.ticket.ticket_enum_values import TicketValues
 
-from project_management.models.project_milestone import Project, ProjectMilestone
+from centurion_erp.project_management.models.project_milestone import Project, ProjectMilestone
 
 
 
@@ -693,7 +693,7 @@ class TicketBase(
 
             return self._ticket_comments
 
-        from core.models.ticket_comment_base import TicketCommentBase
+        from centurion_erp.core.models.ticket_comment_base import TicketCommentBase
 
         if include_threads:
 

@@ -1,6 +1,6 @@
 import pytest
 
-from access.mixins.tenancy import TenancyMixin
+from centurion_erp.access.mixins.tenancy import TenancyMixin
 
 
 

@@ -3,9 +3,9 @@ import pytest
 from django.shortcuts import reverse
 from django.test import Client, TestCase
 
-from api.tests.unit.viewset.test_unit_authenticated_viewset import IndexViewsetInheritedCases
+from centurion_erp.api.tests.unit.viewset.test_unit_authenticated_viewset import IndexViewsetInheritedCases
 
-from itim.viewsets.index import Index
+from centurion_erp.itim.viewsets.index import Index
 
 
 @pytest.mark.skip(reason = 'see #895, tests being refactored')

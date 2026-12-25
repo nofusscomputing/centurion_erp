@@ -4,7 +4,7 @@ from django.core.exceptions import (
     ValidationError
 )
 
-from core.tests.functional.centurion_abstract.test_functional_centurion_abstract_model import (
+from centurion_erp.core.tests.functional.centurion_abstract.test_functional_centurion_abstract_model import (
     CenturionAbstractTenancyModelInheritedCases
 )
 

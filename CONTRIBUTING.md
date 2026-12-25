@@ -66,7 +66,7 @@ This section details how to setup your development environment.
     cd centurion-erp
 
     # Setup python
-    make prepare-python
+    make pip
 
     ```
 
@@ -91,19 +91,21 @@ This section details how to setup your development environment.
     # Activate the python venv
     source .venv/bin/activate
 
-    # Enter the app dir
-    cd app
-
     # Start the dev server, viewable at http://127.0.0.1:8002
-    python manage.py runserver 8002
+    DJANGO_SETTINGS_MODULE=centurion_erp.centurion.settings manage runserver 8002
 
     # Run any migrations, if required
-    python manage.py migrate
+    DJANGO_SETTINGS_MODULE=centurion_erp.centurion.settings manage migrate
 
     # Create a super user, if required
-    python manage.py createsuperuser
+    DJANGO_SETTINGS_MODULE=centurion_erp.centurion.settings manage createsuperuser
 
     ```
+
+- Navigate to `http://127.0.0.1:8002/admin` and login with the super user created earlier.
+
+- From the admin panel, setup the user(s), group(s) and role(s) with permissions so that you can use Centurion.
+
 
 ## Notes
 
@@ -193,7 +195,7 @@ for further information.
 ## Tips / Handy info
 
 - To obtain a list of models _(in the same order as the file system)_ using the
-    db shell `python3 manage.py dbshell`, run the following SQL command:
+    db shell `DJANGO_SETTINGS_MODULE=centurion_erp.centurion.settings manage dbshell`, run the following SQL command:
 
     ``` sql
 
@@ -204,8 +206,6 @@ for further information.
 - To build and run a single Centurion image:
 
     ``` bash
-
-    cd app
 
     docker build . --tag centurion-erp:dev
 
@@ -236,9 +236,13 @@ for further information.
 - Starting celery worker
 
     ``` sh
-    cd app;
 
-    PROMETHEUS_MULTIPROC_DIR=prometheus celery -A centurion worker -l INFO
+    PROMETHEUS_MULTIPROC_DIR=prometheus celery -A centurion_erp.centurion worker -l INFO
+
+
+    docker run -d -p 5555:5555 --network host --name flower --restart always harbor.earth.nww/docker/mher/flower:2.2.0 \
+       celery --broker amqp://admin:admin@127.0.0.1:5672/itsm flower
+
     ```
 
 - Launch rabbitMQ container for dev / testing

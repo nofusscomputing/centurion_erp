@@ -6,15 +6,15 @@ from django.urls.exceptions import NoReverseMatch
 
 from pytest_simplified import NOT_USED
 
-from access.tests.unit.managers.test_unit_user_manager import (
+from centurion_erp.access.tests.unit.managers.test_unit_user_manager import (
     UserManagerInheritedCases
 )
 
-from core.tests.unit.centurion_abstract.test_unit_centurion_abstract_model import (
+from centurion_erp.core.tests.unit.centurion_abstract.test_unit_centurion_abstract_model import (
     CenturionAbstractTenancyModelInheritedCases
 )
 
-from settings.models.user_settings import UserSettings
+from centurion_erp.settings.models.user_settings import UserSettings
 
 
 

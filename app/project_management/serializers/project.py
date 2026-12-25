@@ -1,18 +1,18 @@
 from rest_framework import serializers
 from rest_framework.reverse import reverse
 
-from access.serializers.organization import TenantBaseSerializer
+from centurion_erp.access.serializers.organization import TenantBaseSerializer
 
-from api.serializers import common
-from centurion.serializers.user import UserBaseSerializer
+from centurion_erp.api.serializers import common
+from centurion_erp.centurion.serializers.user import UserBaseSerializer
 
-from centurion.serializers.group import GroupBaseSerializer
+from centurion_erp.centurion.serializers.group import GroupBaseSerializer
 
-from core import fields as centurion_field
+from centurion_erp.core import fields as centurion_field
 
-from project_management.models.projects import Project
-from project_management.serializers.project_states import ProjectStateBaseSerializer
-from project_management.serializers.project_type import ProjectTypeBaseSerializer
+from centurion_erp.project_management.models.projects import Project
+from centurion_erp.project_management.serializers.project_states import ProjectStateBaseSerializer
+from centurion_erp.project_management.serializers.project_type import ProjectTypeBaseSerializer
 
 
 

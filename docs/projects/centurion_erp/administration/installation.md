@@ -3,20 +3,20 @@ title: Installation
 description: Installation documentation for Centurion ERP by No Fuss Computing
 date: 2024-07-19
 template: project.html
-about: https://gitlab.com/nofusscomputing/infrastructure/configuration-management/centurion_erp
+about: https://github.com/nofusscomputing/centurion_erp
 ---
 
-Centurion ERP is a simple application to deploy with the only additional requirements being that you have already deployed a database server and a RabbitMQ server. Centurion ERP is container based and is deployable via Docker or upon Kubernetes. Our images are available on [Docker Hub](https://hub.docker.com/r/nofusscomputing/centurion-erp).
-
-Deployment of Centurion ERP is recommended to be behind a reverse proxy. This is required as the method used to setup the containers does not include any SSL setup. Due to this the reverse proxy will be required to conduct the SSL termination.
+Centurion ERP has multiple components that depend upon other services being deployed to use it to its full potential. Our images are available on [Docker Hub](https://hub.docker.com/r/nofusscomputing/centurion-erp).
 
 !!! note "TL;DR"
     `docker pull nofusscomputing/centurion-erp:latest`.
 
+Whilst it would be possible to deploy Centurion on any container engine, Kubernetes is the **only** one supported. Deployment of Centurion ERP is recommended to be behind a reverse proxy. This is required as the method used to setup the containers does not include any SSL setup, this is by design. Due to this the reverse proxy will be required to conduct the SSL termination.
+
 
 ## Deploying Centurion
 
-Centurion ERP is a container base application. You can deploy it with any container engine, like Docker and Kubernetes. Although its design is for kubernetes, you dont require a cluster to deploy it. With K3s you can deploy a [single node (single machine) with Kubernetes](../../ansible/collection/kubernetes/index.md) and deploy Centurion ERP upon it. This option provides the opportunity to quickly extend the size of the cluster should you require it.
+Centurion ERP is a container based application. Currently it's a monolithic application, meaning the Centurion ERP container has **all** of the components in a single container. You dont require a cluster to deploy it. With K3s you can deploy a [single node (single machine) with Kubernetes](../../ansible/collection/kubernetes/index.md) and deploy Centurion ERP upon it. This option provides the opportunity to quickly extend the size of the cluster should you require it.
 
 Basic installation steps are as follows:
 
@@ -36,9 +36,11 @@ Basic installation steps are as follows:
 
 1. Run migrations
 
-    - Docker `docker exec -ti <container name or id> -- python manage.py migrate`
-
     - Kubernetes `kubectl exec -ti -n <namespace> deploy/<deployment-name> -- python manage.py migrate`
+
+1. Create super user that will act as the "web master"
+
+1. log into the admin panel `/admin` as the web master and setup user(s), group(s) and role(s)
 
 Deploying Centurion ERP is intended to be done behind a reverse proxy that conducts the TLS termination. This is by design and due to the following reasons:
 
@@ -62,9 +64,24 @@ With the above in mind there your reverse proxy must be setup with the following
     Failing to sanitize proxy headers, especially `X-Forwarded-For`, `X-Forwarded-Proto` and `X-Real-IP` has the potential for your deployment to be compromised. As the setup of the reverse proxy is outside of the scope of this documentation, you should refer to the documentation of the proxy you are implementing.
 
 
+### Scaling Centurion ERP
+
+To scale any component of Centurion ERP, you can just increase the replica count for that components deployment.
+
+There may be a use case where you may have an api path that has a lot of traffic. It is possible to add replicas just for this path. To do this, you must:
+
+- create an additional api deployment with the desired replica count.
+
+- create a service for additional api deployment.
+
+- Update the ingress manifest to include a route for the targetted api path ensuring it points to the "additional api deployment" service.
+
+Doing this, will now have all traffic going to the original api container, except for the new path configured in the ingress that now, points to the "additional api deployment".
+
+
 ## Centurion Components
 
-Centurion ERP is not a monolithic application. ALL components have been broken into smaller modules so they can be scaled to meet demands as required. The components that make up a Centurion ERP deploymnent are:
+Centurion ERP is not a monolithic application. ALL components have been broken into smaller modules so they can be scaled to meet demands as required. The components that make up a Centurion ERP deployment are:
 
 - Database server
 
@@ -79,7 +96,7 @@ Centurion ERP is not a monolithic application. ALL components have been broken i
 
 ### Database Server
 
-As Centurion ERP is uses the Django Framework, Theoretically Every Django supported database is available. The reality is however, that we only develop for PostgreSQL Server with Centurion ERP. By default if no database is configured a SQLite database will be used. This allows [tests](../development/testing.md) to function and to quickly spin up a deployment for testing.
+As Centurion ERP uses the Django Framework, Theoretically Every Django supported database is available. The reality is however, that we only develop for PostgreSQL Server with Centurion ERP. By default if no database is configured a SQLite database will be used. This allows [tests](../development/testing.md) to function and to quickly spin up a deployment for testing.
 
 
 ### RabbitMQ Server
@@ -118,7 +135,11 @@ This container requires that the reverse proxy be setup to path the following pa
 
 ### Background Worker Container
 
-The [Background Worker container](https://hub.docker.com/r/nofusscomputing/centurion-erp) is a worker that waits for tasks sent to the RabbitMQ server. The worker is based upon [Celery](https://docs.celeryq.dev/en/stable/index.html). On the worker not being busy, it'll pickup and run the task. This container is scalable with nil additional requirements for launching additional workers. If deploying to Kubernetes the setting the deployment `replicas` to the number of desired containers is the simplest method to scale. There is no container start command, however you will need to set environmental variable `IS_WORKER` to value `'True'` within the container.
+The [Background Worker container](https://hub.docker.com/r/nofusscomputing/centurion-erp) is a worker that waits for tasks sent to the RabbitMQ server. The worker is based upon [Celery](https://docs.celeryq.dev/en/stable/index.html). On the worker not being busy, it'll pickup and run the task. This container is scalable with nil additional requirements for launching additional workers. If deploying to Kubernetes the setting the deployment `replicas` to the number of desired containers is the simplest method to scale. There is no container start command, however you will need to set environmental variable `IS_WORKER` to value `'True'` within the container. Other settings available for the worker are set via environmental variables when launching the container, they are:
+
+- `WORKER_LOG_LEVEL` The logging level for the worker. valid values are: `[DEBUG|INFO|WARNING|ERROR|CRITICAL|FATAL]`. Defaults to `INFO`
+
+- `WORKER_QUEUE` The RabbitMQ queue to listen on. Defaults to all.
 
 Configuration for the worker resides in directory `/etc/itsm/` within the container. see below for the `CELERY_` configuration.
 

@@ -13,7 +13,7 @@ from django.utils.deprecation import MiddlewareMixin
 
 from rest_framework import serializers
 
-from centurion.logging import CenturionLogger
+from centurion_erp.centurion.logging import CenturionLogger
 
 
 class TraceCallsMiddleware(MiddlewareMixin):

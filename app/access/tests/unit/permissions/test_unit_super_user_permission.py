@@ -4,11 +4,11 @@ from rest_framework.exceptions import (
     NotAuthenticated,
 )
 
-from access.permissions.super_user import (
+from centurion_erp.access.permissions.super_user import (
     SuperUserPermissions,
 )
 
-from api.tests.unit.permissions.test_unit_common_object_permission import (
+from centurion_erp.api.tests.unit.permissions.test_unit_common_object_permission import (
     CenturionObjectPermissionInheritedCases,
     MockObj,
     MockLogger,

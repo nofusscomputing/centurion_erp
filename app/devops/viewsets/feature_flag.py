@@ -1,12 +1,12 @@
 from drf_spectacular.utils import extend_schema, extend_schema_view, OpenApiResponse
 
-from devops.serializers.feature_flag import (
+from centurion_erp.devops.serializers.feature_flag import (
     FeatureFlag,
     ModelSerializer,
     ViewSerializer,
 )
 
-from api.viewsets.common.tenancy import ModelViewSet
+from centurion_erp.api.viewsets.common.tenancy import ModelViewSet
 
 
 

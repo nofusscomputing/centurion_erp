@@ -6,18 +6,18 @@ from rest_framework import serializers
 
 from drf_spectacular.utils import extend_schema_serializer
 
-from access.serializers.entity import BaseSerializer as EntityBaseSerializer
-from access.serializers.organization import TenantBaseSerializer
+from centurion_erp.access.serializers.entity import BaseSerializer as EntityBaseSerializer
+from centurion_erp.access.serializers.organization import TenantBaseSerializer
 
-from api.serializers import common
-from api.exceptions import UnknownTicketType
+from centurion_erp.api.serializers import common
+from centurion_erp.api.exceptions import UnknownTicketType
 
 
-from core import exceptions as centurion_exceptions
-from core import fields as centurion_field
-from core.models.ticket_comment_base import TicketCommentBase
-from core.serializers.ticketbase import BaseSerializer as TicketBaseBaseSerializer
-from core.serializers.ticket_comment_category import TicketCommentCategoryBaseSerializer
+from centurion_erp.core import exceptions as centurion_exceptions
+from centurion_erp.core import fields as centurion_field
+from centurion_erp.core.models.ticket_comment_base import TicketCommentBase
+from centurion_erp.core.serializers.ticketbase import BaseSerializer as TicketBaseBaseSerializer
+from centurion_erp.core.serializers.ticket_comment_category import TicketCommentCategoryBaseSerializer
 
 
 
@@ -286,6 +286,7 @@ class ModelSerializer(
         ):    # Sub-model does not match serializer model
 
             serializer_module = (
+                    'centurion_erp.' + 
                     f'{serializer_model._meta.app_label}.serializers.'
                     f'{serializer_model._base_model._meta.model_name}_'
                     f'{serializer_model._meta.model_name}'

@@ -1,6 +1,6 @@
 import pytest
 
-from core.tests.unit.model_tickets.test_unit_model_tickets_model import (
+from centurion_erp.core.tests.unit.model_tickets.test_unit_model_tickets_model import (
     ModelTicketModelInheritedCases
 )
 

@@ -1,6 +1,6 @@
-from centurion_feature_flag.urls.routers import DefaultRouter
+from centurion_erp.centurion_feature_flag.urls.routers import DefaultRouter
 
-from devops.viewsets import (
+from centurion_erp.devops.viewsets import (
     feature_flag,
     git_group,
     git_repository,

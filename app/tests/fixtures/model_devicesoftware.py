@@ -1,6 +1,6 @@
 import pytest
 
-from itam.models.device import DeviceSoftware
+from centurion_erp.itam.models.device import DeviceSoftware
 
 
 

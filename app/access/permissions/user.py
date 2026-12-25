@@ -3,7 +3,7 @@ from rest_framework.exceptions import (
     NotAuthenticated,
 )
 
-from api.permissions.common import (
+from centurion_erp.api.permissions.common import (
     CenturionObjectPermissions
 )
 

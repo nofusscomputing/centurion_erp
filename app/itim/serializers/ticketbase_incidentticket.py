@@ -1,12 +1,12 @@
 from drf_spectacular.utils import extend_schema_serializer
 
-from itim.serializers.ticketbase_slmticket import (
+from centurion_erp.itim.serializers.ticketbase_slmticket import (
     BaseSerializer as SLMTicketBaseSerializer,
     ModelSerializer as SLMTicketModelSerializer,
     ViewSerializer as SLMTicketViewSerializer
 )
 
-from itim.models.ticket_incident import IncidentTicket
+from centurion_erp.itim.models.ticket_incident import IncidentTicket
 
 
 

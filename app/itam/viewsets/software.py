@@ -2,16 +2,16 @@ import importlib
 
 from drf_spectacular.utils import extend_schema, extend_schema_view, OpenApiResponse
 
-from itam.serializers.itassetsoftware import (
+from centurion_erp.itam.serializers.itassetsoftware import (
     ModelSerializer as ITAssetSoftwareModelSerializer,
     ViewSerializer as ITAssetSoftwareViewSerializer
 )
-from itam.serializers.software import (
+from centurion_erp.itam.serializers.software import (
     Software,
     ModelSerializer as SoftwareModelSerializer,
     ViewSerializer as SoftwareViewSerializer
 )
-from api.viewsets.common.tenancy import ModelViewSet
+from centurion_erp.api.viewsets.common.tenancy import ModelViewSet
 
 
 
@@ -135,7 +135,7 @@ class ViewSet( ModelViewSet ):
         serializer_name = self.model._meta.model_name
 
         serializer_module = importlib.import_module(
-            self.model._meta.app_label + '.serializers.' + str(
+            'centurion_erp.' + self.model._meta.app_label + '.serializers.' + str(
                 serializer_name
             )
         )

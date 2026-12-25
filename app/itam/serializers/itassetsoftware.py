@@ -2,26 +2,26 @@ from drf_spectacular.utils import extend_schema_serializer
 
 from rest_framework import serializers
 
-from access.serializers.organization import TenantBaseSerializer
+from centurion_erp.access.serializers.organization import TenantBaseSerializer
 
-from api.serializers import common
+from centurion_erp.api.serializers import common
 
-from core import exceptions as centurion_exception
-from core.fields.badge import BadgeField
+from centurion_erp.core import exceptions as centurion_exception
+from centurion_erp.core.fields.badge import BadgeField
 
-from itam.models import (
+from centurion_erp.itam.models import (
     ITAsset,
     ITAssetSoftware
 )
-from itam.serializers.assetbase_itasset import (
+from centurion_erp.itam.serializers.assetbase_itasset import (
     BaseSerializer as ITAssetBaseSerializer
 )
-from itam.serializers.software import (    # pylint: disable=W0611:unused-import
+from centurion_erp.itam.serializers.software import (    # pylint: disable=W0611:unused-import
     Software,
     BaseSerializer as SoftwareBaseSerializer
 )
-from itam.serializers.software_category import SoftwareCategoryBaseSerializer
-from itam.serializers.softwareversion import (
+from centurion_erp.itam.serializers.software_category import SoftwareCategoryBaseSerializer
+from centurion_erp.itam.serializers.softwareversion import (
     BaseSerializer as SoftwareVersionBaseSerializer
 )
 

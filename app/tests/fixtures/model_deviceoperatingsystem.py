@@ -2,7 +2,7 @@ import pytest
 
 from datetime import datetime
 
-from itam.models.device import DeviceOperatingSystem
+from centurion_erp.itam.models.device import DeviceOperatingSystem
 
 
 

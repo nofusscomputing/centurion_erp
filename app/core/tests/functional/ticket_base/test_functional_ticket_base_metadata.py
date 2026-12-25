@@ -2,13 +2,13 @@ import pytest
 
 from django.test import TestCase
 
-from human_resources.models.employee import (
+from centurion_erp.human_resources.models.employee import (
     Employee
 )
 
-from api.tests.abstract.test_metadata_functional import MetadataAttributesFunctional
+from centurion_erp.api.tests.abstract.test_metadata_functional import MetadataAttributesFunctional
 
-from core.models.ticket_base import TicketBase
+from centurion_erp.core.models.ticket_base import TicketBase
 
 
 

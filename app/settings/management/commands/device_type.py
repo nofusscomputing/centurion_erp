@@ -1,9 +1,9 @@
 from django.core.management.base import BaseCommand
 from django.db.models import Q
 
-from itam.models import DeviceType
+from centurion_erp.itam.models import DeviceType
 
-from settings.models.app_settings import AppSettings
+from centurion_erp.settings.models.app_settings import AppSettings
 
 
 

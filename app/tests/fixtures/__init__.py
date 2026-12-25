@@ -160,6 +160,12 @@ from .model_entity import (
     serializer_entity,
 )
 
+from .model_event import (
+    model_event,
+    kwargs_event,
+    serializer_event,
+)
+
 from .model_externallink import (
     kwargs_externallink,
     model_externallink,
@@ -245,6 +251,12 @@ from .model_itassetrelationships import (
     kwargs_itassetrelationships,
     model_itassetrelationships,
     serializer_itassetrelationships,
+)
+
+from .model_job import (
+    model_job,
+    kwargs_job,
+    serializer_job,
 )
 
 from .model_knowledgebase import (

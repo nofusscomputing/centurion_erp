@@ -1,8 +1,8 @@
 import pytest
 
-from itim.tests.unit.ticket_slm.test_unit_ticket_slm_model import SLMTicketModelInheritedCases
+from centurion_erp.itim.tests.unit.ticket_slm.test_unit_ticket_slm_model import SLMTicketModelInheritedCases
 
-from itim.models.ticket_incident import IncidentTicket
+from centurion_erp.itim.models.ticket_incident import IncidentTicket
 
 
 

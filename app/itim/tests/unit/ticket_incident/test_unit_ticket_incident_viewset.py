@@ -1,7 +1,7 @@
 import pytest
 
-from itim.models.ticket_incident import IncidentTicket
-from itim.tests.unit.ticket_slm.test_unit_ticket_slm_viewset import (
+from centurion_erp.itim.models.ticket_incident import IncidentTicket
+from centurion_erp.itim.tests.unit.ticket_slm.test_unit_ticket_slm_viewset import (
     SLMTicketBaseViewsetInheritedCases
 )
 

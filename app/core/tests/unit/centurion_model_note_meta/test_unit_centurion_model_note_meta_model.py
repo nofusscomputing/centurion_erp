@@ -5,10 +5,10 @@ from django.core.exceptions import (
     ValidationError
 )
 
-from core.tests.unit.centurion_sub_abstract.test_unit_centurion_sub_abstract_model import (
+from centurion_erp.core.tests.unit.centurion_sub_abstract.test_unit_centurion_sub_abstract_model import (
     CenturionSubAbstractModelInheritedCases,
 )
-from core.tests.unit.centurion_model_note.test_unit_centurion_model_note_model import (
+from centurion_erp.core.tests.unit.centurion_model_note.test_unit_centurion_model_note_model import (
     CenturionNoteModelInheritedCases,
 )
 
@@ -29,7 +29,7 @@ class MetaAbstractModelTestCases(
         when `model.delete()` is called.
         """
 
-        clean_fields = mocker.patch('core.models.centurion_notes.NoteMetaModel.clean_fields', return_value = None)
+        clean_fields = mocker.patch('centurion_erp.core.models.centurion_notes.NoteMetaModel.clean_fields', return_value = None)
 
         model_instance.clean_fields()
 
@@ -175,7 +175,7 @@ class MetaAbstractModelInheritedCases(
         when called.
         """
 
-        clean_fields = mocker.patch('core.models.centurion_notes.CenturionModelNote.clean_fields', return_value = None)
+        clean_fields = mocker.patch('centurion_erp.core.models.centurion_notes.CenturionModelNote.clean_fields', return_value = None)
 
         instance = note_model()
         instance.id = 1

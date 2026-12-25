@@ -1,7 +1,7 @@
 import pytest
 
-from devops.models.feature_flag import FeatureFlag
-from devops.serializers.feature_flag import (
+from centurion_erp.devops.models.feature_flag import FeatureFlag
+from centurion_erp.devops.serializers.feature_flag import (
     BaseSerializer,
     ModelSerializer,
     ViewSerializer

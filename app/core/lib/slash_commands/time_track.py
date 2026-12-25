@@ -70,7 +70,7 @@ For this command to process the following conditions must be met:
 
         if str(self._base_model._meta.verbose_name).lower() == 'ticket':
 
-            from core.models.ticket_comment_action import TicketCommentAction
+            from centurion_erp.core.models.ticket_comment_action import TicketCommentAction
 
             TicketCommentAction.objects.create(
                 ticket = self,

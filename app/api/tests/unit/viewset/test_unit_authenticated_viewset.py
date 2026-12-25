@@ -4,12 +4,12 @@ from rest_framework.permissions import (
     IsAuthenticated,
 )
 
-from api.tests.unit.test_unit_common_viewset import (
+from centurion_erp.api.tests.unit.test_unit_common_viewset import (
     CommonReadOnlyModelViewSetInheritedCases,
     ModelViewSetBaseCases,
 )
 
-from api.viewsets.common.authenticated import (
+from centurion_erp.api.viewsets.common.authenticated import (
     AuthUserReadOnlyModelViewSet,
     IndexViewset,
 

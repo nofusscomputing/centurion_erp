@@ -6,16 +6,16 @@ from drf_spectacular.utils import extend_schema, extend_schema_view, OpenApiResp
 
 from rest_framework.response import Response
 
-from api.viewsets.common.tenancy import ModelCreateViewSet
+from centurion_erp.api.viewsets.common.tenancy import ModelCreateViewSet
 
-from core import exceptions as centurion_exception
-from core.http.common import Http
+from centurion_erp.core import exceptions as centurion_exception
+from centurion_erp.core.http.common import Http
 
-from itam.models.device import Device
-from itam.serializers.inventory import InventorySerializer
-from itam.tasks.inventory import process_inventory
+from centurion_erp.itam.models.device import Device
+from centurion_erp.itam.serializers.inventory import InventorySerializer
+from centurion_erp.itam.tasks.inventory import process_inventory
 
-from settings.models.user_settings import UserSettings
+from centurion_erp.settings.models.user_settings import UserSettings
 
 
 

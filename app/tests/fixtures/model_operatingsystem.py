@@ -2,8 +2,8 @@ import pytest
 
 from datetime import datetime
 
-from itam.models import OperatingSystem
-from itam.serializers.operatingsystem import (
+from centurion_erp.itam.models import OperatingSystem
+from centurion_erp.itam.serializers.operatingsystem import (
     BaseSerializer,
     ModelSerializer,
     ViewSerializer,

@@ -5,7 +5,7 @@ from django.db.models import Q
 from django.db.models.query import QuerySet
 
 
-from access.tests.unit.managers.test_unit_common_manager import (
+from centurion_erp.access.tests.unit.managers.test_unit_common_manager import (
     CommonManagerInheritedCases
 )
 

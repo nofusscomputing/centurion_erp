@@ -3,8 +3,8 @@ import pytest
 from django.contrib.contenttypes.models import ContentType
 from django.db import models
 
-from core.models.centurion_notes import CenturionModelNote
-from core.tests.unit.centurion_abstract.test_unit_centurion_abstract_model import (
+from centurion_erp.core.models.centurion_notes import CenturionModelNote
+from centurion_erp.core.tests.unit.centurion_abstract.test_unit_centurion_abstract_model import (
     CenturionAbstractTenancyModelInheritedCases
 )
 

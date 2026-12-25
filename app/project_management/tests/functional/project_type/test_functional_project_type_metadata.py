@@ -2,9 +2,9 @@ import pytest
 
 from django.test import TestCase
 
-from api.tests.abstract.test_metadata_functional import MetadataAttributesFunctional
+from centurion_erp.api.tests.abstract.test_metadata_functional import MetadataAttributesFunctional
 
-from project_management.models.project_types import ProjectType
+from centurion_erp.project_management.models.project_types import ProjectType
 
 
 

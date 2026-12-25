@@ -2,8 +2,8 @@ import pytest
 
 from datetime import datetime
 
-from assistance.models.knowledge_base_category import KnowledgeBaseCategory
-from assistance.serializers.knowledge_base_category import (
+from centurion_erp.assistance.models.knowledge_base_category import KnowledgeBaseCategory
+from centurion_erp.assistance.serializers.knowledge_base_category import (
     KnowledgeBaseCategoryBaseSerializer,
     KnowledgeBaseCategoryModelSerializer,
     KnowledgeBaseCategoryViewSerializer

@@ -12,11 +12,11 @@ from rest_framework.response import Response
 from rest_framework.reverse import reverse
 from rest_framework import viewsets
 
-from centurion.logging import CenturionLogger
-from core.mixins.centurion import Centurion
+from centurion_erp.centurion.logging import CenturionLogger
+from centurion_erp.core.mixins.centurion import Centurion
 
-from api.permissions.default import DefaultDenyPermission
-from api.react_ui_metadata import ReactUIMetadata
+from centurion_erp.api.permissions.default import DefaultDenyPermission
+from centurion_erp.api.react_ui_metadata import ReactUIMetadata
 
 
 
@@ -676,7 +676,7 @@ class CommonViewSet(
         {
             HTTP_METHOD: [ 'permission string' ]
         }
-        i.e. { 'GET': [ 'core.view_ticketbase' ] }
+        i.e. { 'GET': [ 'centurion_erp.core.view_ticketbase' ] }
 
     Permissions in this map will be added in addition to the common CRUD
     permissions. This will force the user to require **ALL** permissions.
@@ -1081,7 +1081,7 @@ class ModelViewSetBase(
         serializer_name = self.model._meta.model_name
 
         serializer_module = importlib.import_module(
-            self.model._meta.app_label + '.serializers.' + str(
+            'centurion_erp.' + self.model._meta.app_label + '.serializers.' + str(
                 serializer_name
             )
         )
@@ -1278,7 +1278,7 @@ class CommonSubModelViewSet_ReWrite(
 
 
         serializer_module = importlib.import_module(
-            self.model._meta.app_label + '.serializers.' + str(
+            'centurion_erp.' + self.model._meta.app_label + '.serializers.' + str(
                 serializer_name
             )
         )
@@ -1343,7 +1343,22 @@ class CommonReadOnlyModelViewSet(
 ):
 
 
-    pass
+
+    def get_serializer_class(self):
+
+        serializer_name = self.model._meta.model_name
+
+        serializer_module = importlib.import_module(
+            self.model._meta.app_label + '.serializers.' + str(
+                serializer_name
+            )
+        )
+
+        self.serializer_class = getattr(serializer_module, 'ViewSerializer')
+
+
+        return self.serializer_class
+
 
 
 

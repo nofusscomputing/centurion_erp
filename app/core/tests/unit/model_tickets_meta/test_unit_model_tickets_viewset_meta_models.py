@@ -5,12 +5,12 @@ from django.apps import apps
 from django.conf import settings
 from django.db import models
 
-from centurion.tests.helpers import get_models
+from centurion_erp.centurion.tests.helpers import get_models
 
-from core.models.audit import CenturionAudit
-from core.models.centurion_notes import CenturionModelNote
-from core.models.model_tickets import ModelTicket
-from core.tests.unit.model_tickets_meta.test_unit_model_tickets_viewset_meta import (
+from centurion_erp.core.models.audit import CenturionAudit
+from centurion_erp.core.models.centurion_notes import CenturionModelNote
+from centurion_erp.core.models.model_tickets import ModelTicket
+from centurion_erp.core.tests.unit.model_tickets_meta.test_unit_model_tickets_viewset_meta import (
     ModelTicketViewsetMetaInheritedCases
 )
 
@@ -127,7 +127,7 @@ class ModelTicketMetaModelsViewSetTestCases(
         model = request.cls.ticket_model_class
 
         serializer_module = importlib.import_module(
-            model._meta.app_label + '.serializers.' + str(
+            'centurion_erp.' + model._meta.app_label + '.serializers.' + str(
                 'modelticket' +
                 '_' +
                 model._meta.model_name

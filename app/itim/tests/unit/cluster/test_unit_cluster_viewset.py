@@ -1,8 +1,8 @@
 import pytest
 
-from api.tests.unit.viewset.test_unit_tenancy_viewset import ModelViewSetInheritedCases
+from centurion_erp.api.tests.unit.viewset.test_unit_tenancy_viewset import ModelViewSetInheritedCases
 
-from itim.viewsets.cluster import (
+from centurion_erp.itim.viewsets.cluster import (
     Cluster,
     ViewSet,
 )

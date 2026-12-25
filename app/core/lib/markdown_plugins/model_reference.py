@@ -59,7 +59,7 @@ def plugin(
 
             if item_type == 'cluster':
 
-                from itim.models.clusters import Cluster
+                from centurion_erp.itim.models.clusters import Cluster
 
                 model = Cluster
 
@@ -67,7 +67,7 @@ def plugin(
 
             elif item_type == 'config_group':
 
-                from config_management.models.groups import ConfigGroups
+                from centurion_erp.config_management.models.groups import ConfigGroups
 
                 model = ConfigGroups
 
@@ -75,7 +75,7 @@ def plugin(
 
             elif item_type == 'device':
 
-                from itam.models.device import Device
+                from centurion_erp.itam.models.device import Device
 
                 model = Device
 
@@ -83,7 +83,7 @@ def plugin(
 
             elif  item_type == 'operating_system':
 
-                from itam.models import OperatingSystem
+                from centurion_erp.itam.models import OperatingSystem
 
                 model = OperatingSystem
 
@@ -91,7 +91,7 @@ def plugin(
 
             elif item_type == 'service':
 
-                from itim.models.services import Service
+                from centurion_erp.itim.models.services import Service
 
                 model = Service
 
@@ -99,7 +99,7 @@ def plugin(
 
             elif item_type == 'software':
 
-                from itam.models import Software
+                from centurion_erp.itam.models import Software
 
                 model = Software
 
@@ -107,7 +107,7 @@ def plugin(
 
             elif item_type == 'software_version':
 
-                from itam.models import SoftwareVersion
+                from centurion_erp.itam.models import SoftwareVersion
 
                 model = SoftwareVersion
 

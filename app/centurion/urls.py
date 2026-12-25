@@ -38,16 +38,25 @@ if settings.API_ENABLED:
 
     urlpatterns += [
 
-        path("api", include("api.urls", namespace = 'v1')),
+        path("api", include("centurion_erp.api.urls", namespace = 'v1')),
 
-        path("api/v2", include("api.urls_v2", namespace = 'v2')),
+        path("api/v2", include("centurion_erp.api.urls_v2", namespace = 'v2')),
 
     ]
 
+    auth_urlpatterns = [
+        path(
+            'login',
+            auth_views.LoginView.as_view(
+                template_name='rest_framework/login.html'
+            ),
+            name='login',
+        ),
+    ]
 
     urlpatterns += [
-        path('api/v2/auth/login', auth_views.LoginView.as_view(template_name='rest_framework/login.html'), name='login'),
-        path('api/v2/auth/logout', auth_views.LogoutView.as_view(), name='logout'),
+        path(route = 'api/v2/auth/', view = include((auth_urlpatterns, 'rest_framework'))),
+        path(route = 'api/v2/auth/logout', view = auth_views.LogoutView.as_view(), name='logout'),
     ]
 
 

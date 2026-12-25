@@ -7,8 +7,8 @@ from pathlib import Path
 
 from django.conf import settings
 
-from centurion.logging import CenturionLogger
-from centurion_feature_flag.lib.serializer import FeatureFlag
+from centurion_erp.centurion.logging import CenturionLogger
+from centurion_erp.centurion_feature_flag.lib.serializer import FeatureFlag
 
 
 class CenturionFeatureFlagging:

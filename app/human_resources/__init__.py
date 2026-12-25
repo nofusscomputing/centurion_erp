@@ -1,1 +1,1 @@
-from human_resources.signal import *
+from centurion_erp.human_resources.signal import *

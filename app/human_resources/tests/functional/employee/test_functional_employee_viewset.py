@@ -3,7 +3,7 @@ import random
 
 from rest_framework.test import APIClient
 
-from access.tests.functional.contact.test_functional_contact_viewset import (
+from centurion_erp.access.tests.functional.contact.test_functional_contact_viewset import (
     ContactViewsetInheritedCases
 )
 

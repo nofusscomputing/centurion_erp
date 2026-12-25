@@ -12,7 +12,7 @@ from drf_spectacular.utils import (
 
 from rest_framework.reverse import reverse
 
-from access.models import (    # pylint: disable=W0611:unused-import
+from centurion_erp.access.models import (    # pylint: disable=W0611:unused-import
     contact,
     company_base,
     person,
@@ -20,11 +20,11 @@ from access.models import (    # pylint: disable=W0611:unused-import
 
 )
 
-from access.models.entity import (
+from centurion_erp.access.models.entity import (
     Entity,
 )
 
-from api.viewsets.common.tenancy import (
+from centurion_erp.api.viewsets.common.tenancy import (
     SubModelViewSet_ReWrite,
 )
 
@@ -46,7 +46,7 @@ def spectacular_request_serializers( serializer_type = 'Model'):
                 serializer_name += '_' + model._meta.model_name
 
             serializer_module = importlib.import_module(
-                model._meta.app_label + '.serializers.' + str(
+                'centurion_erp.' + model._meta.app_label + '.serializers.' + str(
                     serializer_name
                 )
             )

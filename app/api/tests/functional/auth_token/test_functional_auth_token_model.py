@@ -1,6 +1,6 @@
 import pytest
 
-from core.tests.functional.centurion_abstract.test_functional_centurion_abstract_model import (
+from centurion_erp.core.tests.functional.centurion_abstract.test_functional_centurion_abstract_model import (
     CenturionAbstractTenancyModelInheritedCases
 )
 

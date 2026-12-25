@@ -1,6 +1,6 @@
 import pytest
 
-from access.tests.functional.contact.test_functional_contact_model import ContactModelInheritedCases
+from centurion_erp.access.tests.functional.contact.test_functional_contact_model import ContactModelInheritedCases
 
 
 

@@ -3,8 +3,8 @@ import random
 
 from datetime import datetime
 
-from assistance.models.knowledge_base import KnowledgeBase
-from assistance.serializers.knowledge_base import (
+from centurion_erp.assistance.models.knowledge_base import KnowledgeBase
+from centurion_erp.assistance.serializers.knowledge_base import (
     KnowledgeBaseBaseSerializer,
     KnowledgeBaseModelSerializer,
     KnowledgeBaseViewSerializer

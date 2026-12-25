@@ -1,14 +1,14 @@
 import pytest
 
-from access.tests.unit.permission_tenancy.test_unit_tenancy_permission import (
+from centurion_erp.access.tests.unit.permission_tenancy.test_unit_tenancy_permission import (
     MyMockView
 )
 
-from api.permissions.default import (
+from centurion_erp.api.permissions.default import (
     DefaultDenyPermission,
 )
 
-from api.tests.unit.permissions.test_unit_common_object_permission import (
+from centurion_erp.api.tests.unit.permissions.test_unit_common_object_permission import (
     CenturionObjectPermissionInheritedCases,
     MockUser,
     MockLogger,

@@ -4,14 +4,14 @@ from rest_framework import serializers
 from rest_framework.exceptions import ValidationError
 
 
-from access.serializers.organization import TenantBaseSerializer
+from centurion_erp.access.serializers.organization import TenantBaseSerializer
 
-from centurion.serializers.group import GroupBaseSerializer
-from centurion.serializers.user import UserBaseSerializer
+from centurion_erp.centurion.serializers.group import GroupBaseSerializer
+from centurion_erp.centurion.serializers.user import UserBaseSerializer
 
-from api.serializers import common
+from centurion_erp.api.serializers import common
 
-from assistance.models.knowledge_base_category import KnowledgeBaseCategory
+from centurion_erp.assistance.models.knowledge_base_category import KnowledgeBaseCategory
 
 
 

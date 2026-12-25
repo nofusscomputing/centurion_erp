@@ -2,12 +2,12 @@ import pytest
 
 from rest_framework.test import APIClient
 
-from access.viewsets.organization import (
+from centurion_erp.access.viewsets.organization import (
     ViewSet,
 )
 
-from api.tests.functional.test_functional_common_viewset import MockRequest
-from api.tests.functional.viewset.test_functional_tenancy_viewset import (
+from centurion_erp.api.tests.functional.test_functional_common_viewset import MockRequest
+from centurion_erp.api.tests.functional.viewset.test_functional_tenancy_viewset import (
     ModelViewSetInheritedCases,
 )
 

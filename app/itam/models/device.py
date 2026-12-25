@@ -13,17 +13,17 @@ from django.core.exceptions import (
 from django.db import models
 from django.utils.timezone import now
 
-from access.fields import AutoLastModifiedField
+from centurion_erp.access.fields import AutoLastModifiedField
 
-from centurion.helpers.merge_software import merge_software
-from centurion.lib.decorators import depreciate
+from centurion_erp.centurion.helpers.merge_software import merge_software
+from centurion_erp.centurion.lib.decorators import depreciate
 
-from core.classes.icon import Icon
-from core.models.centurion import CenturionModel
+from centurion_erp.core.classes.icon import Icon
+from centurion_erp.core.models.centurion import CenturionModel
 
-from itam.models.device_models import DeviceModel
+from centurion_erp.itam.models.device_models import DeviceModel
 
-from settings.models.app_settings import AppSettings
+from centurion_erp.settings.models.app_settings import AppSettings
 
 
 #
@@ -344,7 +344,7 @@ class Device(
                     organization = self.organization,
                 )
 
-        from config_management.models.groups import ConfigGroupHosts
+        from centurion_erp.config_management.models.groups import ConfigGroupHosts
 
         ConfigGroupHosts.objects.filter(
             host = self.id,
@@ -444,7 +444,7 @@ class Device(
 
         config: dict = config
 
-        from config_management.models.groups import ConfigGroupHosts
+        from centurion_erp.config_management.models.groups import ConfigGroupHosts
 
         if self.id:
 
@@ -470,7 +470,7 @@ class Device(
 
                 config.update(self.config)
 
-            from itim.models.services import Service
+            from centurion_erp.itim.models.services import Service
             services = Service.objects.filter(
                 device = self.pk
             )
@@ -956,7 +956,7 @@ class DeviceSoftware(
     @property
     def action_badge(self):
 
-        from core.classes.badge import Badge
+        from centurion_erp.core.classes.badge import Badge
 
         text:str = 'Add'
 

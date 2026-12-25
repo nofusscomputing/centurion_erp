@@ -1,6 +1,6 @@
 import pytest
 
-from accounting.tests.unit.asset_base.test_unit_asset_base_serializer import (
+from centurion_erp.accounting.tests.unit.asset_base.test_unit_asset_base_serializer import (
     AssetBaseSerializerInheritedCases,
 )
 

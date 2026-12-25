@@ -2,13 +2,13 @@ from rest_framework import serializers
 
 from drf_spectacular.utils import extend_schema_serializer
 
-from access.serializers.organization import TenantBaseSerializer
+from centurion_erp.access.serializers.organization import TenantBaseSerializer
 
-from api.serializers import common
+from centurion_erp.api.serializers import common
 
-from centurion.serializers.user import UserBaseSerializer
+from centurion_erp.centurion.serializers.user import UserBaseSerializer
 
-from core.models.centurion_notes import CenturionModelNote
+from centurion_erp.core.models.centurion_notes import CenturionModelNote
 
 
 

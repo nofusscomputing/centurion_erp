@@ -1,6 +1,6 @@
 import pytest
 
-from core.models.centurion import CenturionModel
+from centurion_erp.core.models.centurion import CenturionModel
 
 
 

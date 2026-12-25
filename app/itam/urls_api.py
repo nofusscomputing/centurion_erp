@@ -1,12 +1,12 @@
-from centurion_feature_flag.urls.routers import DefaultRouter
+from centurion_erp.centurion_feature_flag.urls.routers import DefaultRouter
 
-from accounting.viewsets import asset
+from centurion_erp.accounting.viewsets import asset
 
-from devops.viewsets import (
+from centurion_erp.devops.viewsets import (
     software_enable_feature_flag,
 )
 
-from itam.viewsets import (
+from centurion_erp.itam.viewsets import (
     index as itam_index_v2,
     device,
     it_asset_connection,
@@ -18,7 +18,7 @@ from itam.viewsets import (
     software_version,
 )
 
-from itim.viewsets import (
+from centurion_erp.itim.viewsets import (
     service_device as service_device_v2,
 )
 

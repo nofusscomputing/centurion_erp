@@ -4,11 +4,11 @@ from rest_framework.exceptions import (
     ValidationError
 )
 
-from access.tests.unit.person.test_unit_person_serializer import (
+from centurion_erp.access.tests.unit.person.test_unit_person_serializer import (
     PersonSerializerInheritedCases
 )
 
-from centurion.tests.abstract.mock_view import MockView
+from centurion_erp.centurion.tests.abstract.mock_view import MockView
 
 
 

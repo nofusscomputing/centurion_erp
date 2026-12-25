@@ -3,9 +3,9 @@ import pytest
 
 from django.test import TestCase
 
-from access.models.entity import Entity
+from centurion_erp.access.models.entity import Entity
 
-from api.tests.abstract.test_metadata_functional import MetadataAttributesFunctional
+from centurion_erp.api.tests.abstract.test_metadata_functional import MetadataAttributesFunctional
 
 User = django.contrib.auth.get_user_model()
 

@@ -4,11 +4,11 @@ from django.test import Client, TestCase
 
 from rest_framework.reverse import reverse
 
-from api.tests.unit.viewset.test_unit_tenancy_viewset import ModelViewSetInheritedCases
+from centurion_erp.api.tests.unit.viewset.test_unit_tenancy_viewset import ModelViewSetInheritedCases
 
-from assistance.viewsets.model_knowledge_base_article import ViewSet
+from centurion_erp.assistance.viewsets.model_knowledge_base_article import ViewSet
 
-from itam.models.device import Device
+from centurion_erp.itam.models.device import Device
 
 
 @pytest.mark.skip(reason = 'see #895 #903, tests being refactored')

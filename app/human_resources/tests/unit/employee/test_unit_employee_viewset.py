@@ -1,10 +1,10 @@
 import pytest
 
-from access.tests.unit.contact.test_unit_contact_viewset import (
+from centurion_erp.access.tests.unit.contact.test_unit_contact_viewset import (
     ContactViewsetInheritedCases
 )
 
-from human_resources.models.employee import Employee
+from centurion_erp.human_resources.models.employee import Employee
 
 
 

@@ -1,4 +1,4 @@
-from access.permissions.super_user import SuperUserPermissions
+from centurion_erp.access.permissions.super_user import SuperUserPermissions
 
 from .common import (
     CommonModelRetrieveUpdateViewSet

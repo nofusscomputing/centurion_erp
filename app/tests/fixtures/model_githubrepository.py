@@ -1,9 +1,9 @@
 import pytest
 
-from devops.models.git_repository.github import (
+from centurion_erp.devops.models.git_repository.github import (
     GitHubRepository,
 )
-from devops.serializers.git_repository.github import (
+from centurion_erp.devops.serializers.git_repository.github import (
     ModelSerializer,
     ViewSerializer
 )

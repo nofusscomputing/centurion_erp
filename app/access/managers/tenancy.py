@@ -1,6 +1,6 @@
 from django.db import models
 
-from access.managers.common import CommonManager
+from centurion_erp.access.managers.common import CommonManager
 
 
 

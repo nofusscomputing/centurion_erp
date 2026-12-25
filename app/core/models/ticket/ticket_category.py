@@ -1,10 +1,10 @@
 from django.db import models
 
-from access.fields import AutoLastModifiedField
+from centurion_erp.access.fields import AutoLastModifiedField
 
-from assistance.models.knowledge_base import KnowledgeBase
+from centurion_erp.assistance.models.knowledge_base import KnowledgeBase
 
-from core.models.centurion import CenturionModel
+from centurion_erp.core.models.centurion import CenturionModel
 
 
 

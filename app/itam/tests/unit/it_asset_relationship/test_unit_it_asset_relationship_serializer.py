@@ -1,6 +1,6 @@
 import pytest
 
-from api.tests.unit.test_unit_serializer import (
+from centurion_erp.api.tests.unit.test_unit_serializer import (
     SerializerTestCases
 )
 

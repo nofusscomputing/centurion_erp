@@ -176,6 +176,10 @@ nav:
 
       - projects/centurion_erp/user/config_management/index.md
 
+      - Cohort:
+
+        - projects/centurion_erp/user/cohort/index.md
+
       - Core:
 
         - projects/centurion_erp/user/core/index.md

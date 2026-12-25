@@ -1,6 +1,6 @@
 import pytest
 
-# from itam.models import ITAsset
+# from centurion_erp.itam.models import ITAsset
 
 
 

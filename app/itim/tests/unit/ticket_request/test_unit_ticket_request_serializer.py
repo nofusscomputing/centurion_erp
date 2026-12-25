@@ -1,6 +1,6 @@
 import pytest
 
-from itim.tests.unit.ticket_slm.test_unit_ticket_slm_serializer import (
+from centurion_erp.itim.tests.unit.ticket_slm.test_unit_ticket_slm_serializer import (
     SLMTicketSerializerInheritedCases
 )
 

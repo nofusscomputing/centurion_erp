@@ -3,11 +3,11 @@ from rest_framework.reverse import reverse
 
 from drf_spectacular.utils import extend_schema_serializer
 
-from access.serializers.organization import TenantBaseSerializer
+from centurion_erp.access.serializers.organization import TenantBaseSerializer
 
-from accounting.models.asset_base import AssetBase
+from centurion_erp.accounting.models.asset_base import AssetBase
 
-from api.serializers import common
+from centurion_erp.api.serializers import common
 
 
 

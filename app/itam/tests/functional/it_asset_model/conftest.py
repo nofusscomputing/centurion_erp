@@ -1,6 +1,6 @@
 import pytest
 
-from itam.models import ITAsset
+from centurion_erp.itam.models import ITAsset
 
 
 
@@ -15,7 +15,7 @@ def model(model_itassetmodel):
 # @pytest.fixture(scope='function')
 # def create_serializer():
 
-#     from itam.serializers.assetbase_itasset import ModelSerializer
+#     from centurion_erp.itam.serializers.assetbase_itasset import ModelSerializer
 
 
 #     yield ModelSerializer

@@ -1,13 +1,13 @@
 from django.conf import settings
 from django.db import models
 
-from access.fields import (
+from centurion_erp.access.fields import (
     AutoCreatedField,
     AutoLastModifiedField,
 )
-from access.managers.tenancy import TenancyManager
+from centurion_erp.access.managers.tenancy import TenancyManager
 
-from core.mixins.centurion import Centurion
+from centurion_erp.core.mixins.centurion import Centurion
 
 
 

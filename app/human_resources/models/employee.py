@@ -1,7 +1,7 @@
 from django.conf import settings
 from django.db import models
 
-from access.models.contact import Contact
+from centurion_erp.access.models.contact import Contact
 
 
 

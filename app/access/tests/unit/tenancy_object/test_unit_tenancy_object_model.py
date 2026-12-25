@@ -7,14 +7,14 @@ from django.core.exceptions import ObjectDoesNotExist
 from django.test import TestCase
 from django.urls.exceptions import NoReverseMatch
 
-from access.models.tenant import Tenant as Organization
-from access.models.tenancy import TenancyManager
-from access.models.tenancy import (
+from centurion_erp.access.models.tenant import Tenant as Organization
+from centurion_erp.access.models.tenancy import TenancyManager
+from centurion_erp.access.models.tenancy import (
     TenancyObject,
 )
 
-from core.lib.feature_not_used import FeatureNotUsed
-from core.tests.unit.mixin.test_unit_history_save import (
+from centurion_erp.core.lib.feature_not_used import FeatureNotUsed
+from centurion_erp.core.tests.unit.mixin.test_unit_history_save import (
     SaveHistory,
     SaveHistoryMixinInheritedCases
 )
@@ -83,7 +83,7 @@ class TenancyObjectTestCases(
     ModelManagerTestCases,
     SaveHistoryMixinInheritedCases,
 ):
-    """Test Cases for access.models.tenancy.TenancyObject"""
+    """Test Cases for centurion_erp.access.models.tenancy.TenancyObject"""
 
 
     model = TenancyObject
@@ -601,7 +601,7 @@ class TenancyObjectInheritedCases(
     **Note:** dont use these test cases use 
     `centurion.tests.unit.test_unit_models.TenancyObjectInheritedCases` instead
     
-    access.models.tenancy.TenancyObject"""
+    centurion_erp.access.models.tenancy.TenancyObject"""
 
     item = None
 

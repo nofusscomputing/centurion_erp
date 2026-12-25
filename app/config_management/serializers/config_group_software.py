@@ -1,17 +1,17 @@
 from rest_framework import serializers
 from rest_framework.reverse import reverse
 
-from access.serializers.organization import TenantBaseSerializer
+from centurion_erp.access.serializers.organization import TenantBaseSerializer
 
-from api.serializers import common
+from centurion_erp.api.serializers import common
 
-from config_management.models.groups import ConfigGroupSoftware
-from config_management.serializers.config_group import ConfigGroups, ConfigGroupBaseSerializer
+from centurion_erp.config_management.models.groups import ConfigGroupSoftware
+from centurion_erp.config_management.serializers.config_group import ConfigGroups, ConfigGroupBaseSerializer
 
-from itam.serializers.software import (
+from centurion_erp.itam.serializers.software import (
     BaseSerializer as SoftwareBaseSerializer
 )
-from itam.serializers.softwareversion import (
+from centurion_erp.itam.serializers.softwareversion import (
     SoftwareVersion,
     BaseSerializer as SoftwareVersionBaseSerializer
 )

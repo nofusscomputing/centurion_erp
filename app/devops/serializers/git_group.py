@@ -2,14 +2,14 @@ from drf_spectacular.utils import extend_schema_serializer
 
 from rest_framework import serializers
 
-from access.serializers.organization import TenantBaseSerializer
+from centurion_erp.access.serializers.organization import TenantBaseSerializer
 
-from api.serializers import common
+from centurion_erp.api.serializers import common
 
-from core import exceptions as centurion_exceptions
-from core.fields.badge import BadgeField
+from centurion_erp.core import exceptions as centurion_exceptions
+from centurion_erp.core.fields.badge import BadgeField
 
-from devops.models.git_group import GitGroup
+from centurion_erp.devops.models.git_group import GitGroup
 
 
 @extend_schema_serializer(component_name = 'GitGroupBaseSerializer')

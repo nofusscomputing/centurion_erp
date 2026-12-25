@@ -3,7 +3,7 @@ import re
 
 from django.core.exceptions import ValidationError
 
-from itam.tests.functional.itamasset_base.test_functional_itam_asset_base_model import (
+from centurion_erp.itam.tests.functional.itamasset_base.test_functional_itam_asset_base_model import (
     ITAMAssetBaseModelInheritedCases
 )
 

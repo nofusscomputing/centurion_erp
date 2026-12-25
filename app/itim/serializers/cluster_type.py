@@ -1,10 +1,10 @@
 from rest_framework import serializers
 
-from access.serializers.organization import TenantBaseSerializer
+from centurion_erp.access.serializers.organization import TenantBaseSerializer
 
-from api.serializers import common
+from centurion_erp.api.serializers import common
 
-from itim.models.clusters import ClusterType
+from centurion_erp.itim.models.clusters import ClusterType
 
 
 

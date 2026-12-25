@@ -1,11 +1,11 @@
 from drf_spectacular.utils import extend_schema, extend_schema_view, OpenApiResponse
 
-from itam.serializers.software_category import (    # pylint: disable=W0611:unused-import
+from centurion_erp.itam.serializers.software_category import (    # pylint: disable=W0611:unused-import
     SoftwareCategory,
     SoftwareCategoryModelSerializer,
     SoftwareCategoryViewSerializer
 )
-from api.viewsets.common.tenancy import ModelViewSet
+from centurion_erp.api.viewsets.common.tenancy import ModelViewSet
 
 
 

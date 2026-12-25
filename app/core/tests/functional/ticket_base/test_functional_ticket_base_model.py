@@ -9,10 +9,10 @@ import pytest
 from django.apps import apps
 from django.db import models
 
-from core.models.ticket_base import (
+from centurion_erp.core.models.ticket_base import (
     TicketBase
 )
-from core.tests.functional.slash_commands.test_slash_command_related import (
+from centurion_erp.core.tests.functional.slash_commands.test_slash_command_related import (
     SlashCommandsTicketInheritedTestCases
 )
 
@@ -142,7 +142,7 @@ class TicketBaseModelTestCases(
 
         ticket.save()
 
-        mocker.patch('core.mixins.centurion.Centurion.context', {
+        mocker.patch('centurion_erp.core.mixins.centurion.Centurion.context', {
             'logger': None,
             ticket._meta.model_name + 'ddd': ticket.opened_by.user
         })
@@ -189,7 +189,7 @@ class TicketBaseModelTestCases(
 
         ticket.save()
 
-        mocker.patch('core.mixins.centurion.Centurion.context', {
+        mocker.patch('centurion_erp.core.mixins.centurion.Centurion.context', {
             'logger': None,
             ticket._meta.model_name + 'ddd': ticket.opened_by.user
         })
@@ -246,7 +246,7 @@ class TicketBaseModelTestCases(
 
         ticket.save()
 
-        mocker.patch('core.mixins.centurion.Centurion.context', {
+        mocker.patch('centurion_erp.core.mixins.centurion.Centurion.context', {
             'logger': None,
             ticket._meta.model_name + 'ddd': ticket.opened_by.user
         })
@@ -293,7 +293,7 @@ class TicketBaseModelTestCases(
 
         ticket.save()
 
-        mocker.patch('core.mixins.centurion.Centurion.context', {
+        mocker.patch('centurion_erp.core.mixins.centurion.Centurion.context', {
             'logger': None,
             ticket._meta.model_name + 'ddd': ticket.opened_by.user
         })
@@ -471,7 +471,7 @@ class TicketBaseModelTestCases(
 
         ticket.save()
 
-        mocker.patch('core.mixins.centurion.Centurion.context', {
+        mocker.patch('centurion_erp.core.mixins.centurion.Centurion.context', {
             'logger': None,
             ticket._meta.model_name: ticket.opened_by.user
         })

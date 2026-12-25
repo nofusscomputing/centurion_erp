@@ -2,7 +2,7 @@ from django.apps import apps
 from django.db import models
 from django.test import TestCase
 
-from core.mixins.history_save import SaveHistory
+from centurion_erp.core.mixins.history_save import SaveHistory
 
 
 
