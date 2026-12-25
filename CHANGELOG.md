@@ -1,3 +1,78 @@
+## 1.40.0 (2026-12-25)
+
+### Features
+
+- **cohort**: Place Cohort module behind feature-flag 2026-00045 until ready.
+- **cohort**: Add api docs to cohort.Job ViewSet
+- **cohort**: Add api docs to cohort.Event ViewSet
+- **core**:  Remove loading of celery tasks
+- **cohort**:  Add celery task for cohort runner debug
+- **cohort**:  Add celery task for cohort debug
+- **base**: Remove celery task auto-discover
+- **cohort**: Add default ordering to cohort.Job
+- **access**: Added cohort app to permissions queryset filter
+- **cohort**: Added ViewSet for model cohort.Job
+- **cohort**: Added ViewSet for model cohort.Event
+- **cohort**: Added URL Route for model cohort.Job
+- **cohort**: Added URL Route for model cohort.Event
+- **cohort**: Added Serializer for model cohort.Job
+- **cohort**: Added Serializer for model cohort.Event
+- **api**: Corrected CommonReadOnlyModelViewSet to only use ViewSerializer
+- **api**: Added common ReadOnly Serializer
+- **container**: Added ability to set logging level and queue for worker
+- **base**: Add Cohort task queue when app ready
+- **base**: Add Cohort to installed apps
+- **base**: Add logging to centurion task base
+- **cohort**: Add Cohort runner task base
+- **cohort**: Add Cohort task base
+- **cohort**: Migrations model cohort.Job
+- **cohort**: Migrations for model cohort.Event
+- **cohort**: Add Cohort Runner
+- **cohort**: Add Cohort Work
+- **cohort**: Add new model cohort.Job
+- **cohort**: Add new model cohort.Event
+- Add new module Cohort
+
+### Fixes
+
+- **centurion_feature_flag**: correct import to include package name
+- **access**: Grant permissions to admin for super-user (webmaster)
+- Correct docker entrypoint var
+- correct logging import
+
+### Refactoring
+
+- **cohort**: Update imports to include package name
+- **cohort**: Add cleanup to exit magic var for CohortRunner
+- **cohort**: Add cleanup to exit magic var for CohortWork
+- **cohort**: Move job finished from separate celery task to finished callback
+- **api**: `CommonReadOnlyModelSerializer` must inherit from `CommonModelSerializer`
+- **base**: Update test cases for Centurion base task for logging
+- **cohort**: Move job migration to own migration files
+- **base**: Update imports to include package name
+- **api**: Rename app to include package name
+- **accounting**: Rename app to include package name
+- **itops**: Rename app to include package name
+- **human_resources**: Rename app to include package name
+- **centurion_feature_flag**: Rename app to include package name
+- Specify ns for drf url
+- **devops**: Rename app to include package name
+- **project_management**: Rename app to include package name
+- **config_management**: Rename app to include package name
+- **settings**: Rename app to include package name
+- **assistance**: Rename app to include package name
+- **itim**: Rename app to include package name
+- **itam**: Rename app to include package name
+- **core**: Rename app to include package name
+- Update ViewSet dynamic import serializer to include package name
+- **access**: Rename app to include package name
+
+### Tests
+
+- **cohort**: Initial Unit test suite for CohortRunner lib
+- **cohort**: Initial Unit test suite for CohortWork lib
+- **cohort**: Add empty functional test suite for Centurion Base celery task
+
 ## 1.39.0 (2026-12-11)
 
 ### Features
