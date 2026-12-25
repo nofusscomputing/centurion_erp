@@ -1,13 +1,13 @@
 from drf_spectacular.utils import extend_schema, extend_schema_view, OpenApiResponse
 
 # THis import only exists so that the migrations can be created
-from access.serializers.organization import (    # pylint: disable=W0611:unused-import
+from centurion_erp.access.serializers.organization import (    # pylint: disable=W0611:unused-import
     Tenant,
     TenantModelSerializer,
     TenantViewSerializer
 )
 
-from api.viewsets.common.tenancy import ModelViewSet
+from centurion_erp.api.viewsets.common.tenancy import ModelViewSet
 
 
 

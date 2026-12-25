@@ -1,6 +1,6 @@
 from django.db import models
 
-from devops.models.git_repository.base import GitRepository
+from centurion_erp.devops.models.git_repository.base import GitRepository
 
 
 

@@ -1,16 +1,16 @@
 from rest_framework.reverse import reverse
 from rest_framework import serializers
 
-from access.serializers.organization import TenantBaseSerializer
+from centurion_erp.access.serializers.organization import TenantBaseSerializer
 
-from api.serializers import common
+from centurion_erp.api.serializers import common
 
-from itam.serializers.assetbase_itasset import (
+from centurion_erp.itam.serializers.assetbase_itasset import (
     BaseSerializer as DeviceBaseSerializer
 )
 
-from itim.serializers.cluster_type import ClusterTypeBaseSerializer
-from itim.models.clusters import Cluster
+from centurion_erp.itim.serializers.cluster_type import ClusterTypeBaseSerializer
+from centurion_erp.itim.models.clusters import Cluster
 
 
 

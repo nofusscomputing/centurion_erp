@@ -3,8 +3,8 @@ import datetime
 from django.core.exceptions import (
     ValidationError
 )
-from core import exceptions as centurion_exception
-from core.models.ticket_comment_base import TicketCommentBase
+from centurion_erp.core import exceptions as centurion_exception
+from centurion_erp.core.models.ticket_comment_base import TicketCommentBase
 
 
 

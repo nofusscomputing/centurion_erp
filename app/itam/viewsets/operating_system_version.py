@@ -2,13 +2,13 @@ from rest_framework.reverse import reverse
 
 from drf_spectacular.utils import extend_schema, extend_schema_view, OpenApiParameter, OpenApiResponse
 
-from itam.serializers.operatingsystemversion import (    # pylint: disable=W0611:unused-import
+from centurion_erp.itam.serializers.operatingsystemversion import (    # pylint: disable=W0611:unused-import
     OperatingSystem,
     OperatingSystemVersion,
     ModelSerializer as OperatingSystemVersionModelSerializer,
     ViewSerializer as OperatingSystemVersionViewSerializer
 )
-from api.viewsets.common.tenancy import ModelViewSet
+from centurion_erp.api.viewsets.common.tenancy import ModelViewSet
 
 
 

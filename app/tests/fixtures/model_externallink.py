@@ -2,8 +2,8 @@ import pytest
 
 from datetime import datetime
 
-from settings.models.external_link import ExternalLink
-from settings.serializers.external_links import (
+from centurion_erp.settings.models.external_link import ExternalLink
+from centurion_erp.settings.serializers.external_links import (
     ExternalLinkBaseSerializer,
     ExternalLinkModelSerializer,
     ExternalLinkViewSerializer,

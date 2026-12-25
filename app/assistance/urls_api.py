@@ -1,10 +1,10 @@
-from assistance.viewsets import (
+from centurion_erp.assistance.viewsets import (
     index as assistance_index_v2,
     knowledge_base as knowledge_base_v2,
     model_knowledge_base_article,
 )
 
-from centurion_feature_flag.urls.routers import DefaultRouter
+from centurion_erp.centurion_feature_flag.urls.routers import DefaultRouter
 
 
 

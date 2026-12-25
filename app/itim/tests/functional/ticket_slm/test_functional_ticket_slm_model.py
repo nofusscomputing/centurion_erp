@@ -1,6 +1,6 @@
 import pytest
 
-from core.tests.functional.ticket_base.test_functional_ticket_base_model import (
+from centurion_erp.core.tests.functional.ticket_base.test_functional_ticket_base_model import (
     TicketBaseModelInheritedTestCases
 )
 

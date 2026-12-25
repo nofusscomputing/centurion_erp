@@ -1,6 +1,6 @@
 import pytest
 
-from devops.models.check_ins import CheckIn
+from centurion_erp.devops.models.check_ins import CheckIn
 
 
 

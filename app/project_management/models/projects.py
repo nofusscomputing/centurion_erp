@@ -3,10 +3,10 @@ from django.contrib.auth.models import Group
 from django.core.exceptions import ValidationError
 from django.db import models
 
-from access.fields import AutoLastModifiedField
+from centurion_erp.access.fields import AutoLastModifiedField
 
-from core.models.centurion import CenturionModel
-from core.models.ticket.ticket_enum_values import TicketValues
+from centurion_erp.core.models.centurion import CenturionModel
+from centurion_erp.core.models.ticket.ticket_enum_values import TicketValues
 
 from .project_states import ProjectState
 from .project_types import ProjectType
@@ -387,7 +387,7 @@ class Project(
 
         duration_project: int = 0
 
-        from core.models.ticket_base import TicketBase
+        from centurion_erp.core.models.ticket_base import TicketBase
 
         tickets = TicketBase.objects.filter(
             project = self.id
@@ -425,7 +425,7 @@ class Project(
 
         estimation_project: int = 0
 
-        from core.models.ticket_base import TicketBase
+        from centurion_erp.core.models.ticket_base import TicketBase
 
         tickets = TicketBase.objects.filter(
             project = self.id
@@ -474,7 +474,7 @@ class Project(
             str: Calculated percentage of project completion.
         """
 
-        from core.models.ticket_base import TicketBase
+        from centurion_erp.core.models.ticket_base import TicketBase
 
         ticket_status_closed = [
             TicketValues._CANCELLED_INT,

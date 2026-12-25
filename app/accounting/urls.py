@@ -1,8 +1,8 @@
 from django.apps import apps
 
-from centurion_feature_flag.urls.routers import APIRootView, DefaultRouter
+from centurion_erp.centurion_feature_flag.urls.routers import APIRootView, DefaultRouter
 
-from accounting.viewsets import (
+from centurion_erp.accounting.viewsets import (
     asset,
 )
 

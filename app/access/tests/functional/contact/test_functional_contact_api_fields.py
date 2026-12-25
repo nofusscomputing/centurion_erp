@@ -1,6 +1,6 @@
 import pytest
 
-from access.tests.functional.person.test_functional_person_api_fields import (
+from centurion_erp.access.tests.functional.person.test_functional_person_api_fields import (
     PersonAPIInheritedCases
 )
 

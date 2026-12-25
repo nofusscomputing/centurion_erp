@@ -2,11 +2,11 @@ import pytest
 
 from django.db import models
 
-from core.tests.unit.centurion_sub_abstract.test_unit_centurion_sub_abstract_model import (
+from centurion_erp.core.tests.unit.centurion_sub_abstract.test_unit_centurion_sub_abstract_model import (
     CenturionSubAbstractModelInheritedCases
 )
 
-from devops.tests.unit.git_repository.test_unit_git_repository_model import (
+from centurion_erp.devops.tests.unit.git_repository.test_unit_git_repository_model import (
     GitRepositoryBaseModelInheritedCases
 )
 

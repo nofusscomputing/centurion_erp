@@ -35,7 +35,7 @@ class AdditionalTestCases:
             kwargs_create['organization'] = api_request_permissions['tenancy']['user'].id
 
             mocker.patch(
-                "access.managers.tenancy.TenancyManager.create",
+                "centurion_erp.access.managers.tenancy.TenancyManager.create",
                 side_effect = param_exception("an integrity error occured....")
             )
 
@@ -101,7 +101,7 @@ class AdditionalTestCases:
         kwargs_create['organization'] = api_request_permissions['tenancy']['user'].id
 
         mocker.patch(
-            "access.managers.tenancy.TenancyManager.create",
+            "centurion_erp.access.managers.tenancy.TenancyManager.create",
             side_effect = param_exception("an integrity error occured....")
         )
 

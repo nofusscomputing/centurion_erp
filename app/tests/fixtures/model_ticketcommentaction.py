@@ -1,7 +1,7 @@
 import pytest
 
-from core.models.ticket_comment_action import TicketCommentAction
-from core.serializers.ticketcommentbase_ticketcommentaction import (
+from centurion_erp.core.models.ticket_comment_action import TicketCommentAction
+from centurion_erp.core.serializers.ticketcommentbase_ticketcommentaction import (
     BaseSerializer,
     ModelSerializer,
     ViewSerializer,

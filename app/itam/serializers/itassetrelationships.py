@@ -3,16 +3,16 @@ from drf_spectacular.utils import extend_schema_serializer
 
 from rest_framework import serializers
 
-from access.serializers.organization import TenantBaseSerializer
-from access.serializers.entity_company import (
+from centurion_erp.access.serializers.organization import TenantBaseSerializer
+from centurion_erp.access.serializers.entity_company import (
     BaseSerializer as CompanyBaseSerializer,
 )
 
-from api.serializers import common
+from centurion_erp.api.serializers import common
 
-from itam.models import ITAssetRelationships
+from centurion_erp.itam.models import ITAssetRelationships
 
-from itam.serializers.itassetmodel import (
+from centurion_erp.itam.serializers.itassetmodel import (
     BaseSerializer as DeviceModelBaseSerializer
 )
 from .assetbase_itasset import (

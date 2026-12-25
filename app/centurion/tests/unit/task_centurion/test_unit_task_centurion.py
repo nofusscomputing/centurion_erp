@@ -9,8 +9,8 @@ from pytest_simplified.suites.functions import (
     ClassFunctionsTestCases
 )
 
-from centurion import celery_app
-from centurion.tasks import CenturionTask
+from centurion_erp.centurion import celery_app
+from centurion_erp.centurion.tasks import CenturionTask
 
 
 
@@ -214,7 +214,7 @@ class CenturionTaskPyTest(
     def test_task_exists_debug(self):
         """ Ensure debug task exists"""
 
-        assert 'centurion.celery.DebugTask' in celery_app.tasks
+        assert 'centurion_erp.centurion.celery.DebugTask' in celery_app.tasks
 
 
 
@@ -265,7 +265,15 @@ class CenturionTaskPyTest(
 
         parent = mocker.patch.object(Task, 'on_success')
 
-        test_class().on_success(
+        task_class = test_class()
+
+        task_class.before_start(
+            task_id = None,
+            args = None,
+            kwargs = None
+        )
+
+        task_class.on_success(
             retval = None,
             task_id = None,
             args = None,
@@ -285,7 +293,15 @@ class CenturionTaskPyTest(
 
         parent = mocker.patch.object(Task, 'on_retry')
 
-        test_class().on_retry(
+        task_class = test_class()
+
+        task_class.before_start(
+            task_id = None,
+            args = None,
+            kwargs = None
+        )
+
+        task_class.on_retry(
             exc = None,
             task_id = None,
             einfo = None,
@@ -306,7 +322,15 @@ class CenturionTaskPyTest(
 
         parent = mocker.patch.object(Task, 'on_failure')
 
-        test_class().on_failure(
+        task_class = test_class()
+
+        task_class.before_start(
+            task_id = None,
+            args = None,
+            kwargs = None
+        )
+
+        task_class.on_failure(
             exc = None,
             task_id = None,
             einfo = None,
@@ -327,7 +351,15 @@ class CenturionTaskPyTest(
 
         parent = mocker.patch.object(Task, 'after_return')
 
-        test_class().after_return(
+        task_class = test_class()
+
+        task_class.before_start(
+            task_id = None,
+            args = None,
+            kwargs = None
+        )
+
+        task_class.after_return(
             status = None,
             retval = None,
             task_id = None,

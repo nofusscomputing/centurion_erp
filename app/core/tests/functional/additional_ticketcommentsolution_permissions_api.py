@@ -3,7 +3,7 @@ import random
 
 from django.test import Client
 
-from centurion_feature_flag.lib.feature_flag import CenturionFeatureFlagging
+from centurion_erp.centurion_feature_flag.lib.feature_flag import CenturionFeatureFlagging
 
 
 

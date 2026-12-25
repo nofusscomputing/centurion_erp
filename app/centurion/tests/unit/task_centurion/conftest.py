@@ -1,6 +1,6 @@
 import pytest
 
-from centurion.tasks import CenturionTask
+from centurion_erp.centurion.tasks import CenturionTask
 
 
 

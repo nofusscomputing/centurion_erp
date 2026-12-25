@@ -2,9 +2,9 @@ from drf_spectacular.utils import extend_schema_serializer
 
 from rest_framework import serializers
 
-from devops.models.git_group import GitGroup
-from devops.models.git_repository.gitlab import GitLabRepository
-from devops.serializers.git_repository.base import (    # pylint: disable=W0611:unused-import
+from centurion_erp.devops.models.git_group import GitGroup
+from centurion_erp.devops.models.git_repository.gitlab import GitLabRepository
+from centurion_erp.devops.serializers.git_repository.base import (    # pylint: disable=W0611:unused-import
     BaseSerializer,
     ModelSerializer as GitModelSerializer,
     ViewSerializer as GitViewSerializer

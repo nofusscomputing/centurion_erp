@@ -2,7 +2,7 @@ import pytest
 
 from django.apps import apps
 
-from core.tests.functional.slash_commands.test_slash_command_related import SlashCommandsCommon
+from centurion_erp.core.tests.functional.slash_commands.test_slash_command_related import SlashCommandsCommon
 
 
 
@@ -170,7 +170,7 @@ class LinkedModelTicketCommentTestCases(
             )
         )
 
-        context = mocker.patch('core.mixins.centurion.Centurion.context', {
+        context = mocker.patch('centurion_erp.core.mixins.centurion.Centurion.context', {
             'logger': None,
             model_ticketcommentbase._meta.model_name: ticket_comment.user.user,
             created_model._meta.model_name: ticket_comment.user.user,
@@ -220,7 +220,7 @@ class LinkedModelTicketCommentTestCases(
             )
         )
 
-        context = mocker.patch('core.mixins.centurion.Centurion.context', {
+        context = mocker.patch('centurion_erp.core.mixins.centurion.Centurion.context', {
             'logger': None,
             model_ticketbase._meta.model_name: ticket.opened_by.user,
             created_model._meta.model_name: ticket.opened_by.user,
@@ -262,7 +262,7 @@ class LinkedModelTicketCommentTestCases(
             pytest.xfail( reason = 'slash command is invalid. Test is N/A.' )
 
 
-        context = mocker.patch('core.mixins.centurion.Centurion.context', {
+        context = mocker.patch('centurion_erp.core.mixins.centurion.Centurion.context', {
             'logger': None,
             model_ticketcommentbase._meta.model_name: ticket_comment.user.user,
         })
@@ -321,7 +321,7 @@ class LinkedModelTicketCommentTestCases(
             pytest.xfail( reason = 'slash command is invalid. Test is N/A.' )
 
 
-        context = mocker.patch('core.mixins.centurion.Centurion.context', {
+        context = mocker.patch('centurion_erp.core.mixins.centurion.Centurion.context', {
             'logger': None,
             model_ticketcommentbase._meta.model_name: ticket_comment.user.user,
         })

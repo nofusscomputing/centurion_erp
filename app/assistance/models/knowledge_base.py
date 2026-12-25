@@ -2,11 +2,11 @@ from django.conf import settings
 from django.contrib.auth.models import Group
 from django.db import models
 
-from access.fields import *
+from centurion_erp.access.fields import *
 
-from assistance.models.knowledge_base_category import KnowledgeBaseCategory
+from centurion_erp.assistance.models.knowledge_base_category import KnowledgeBaseCategory
 
-from core.models.centurion import CenturionModel
+from centurion_erp.core.models.centurion import CenturionModel
 
 
 

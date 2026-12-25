@@ -4,7 +4,7 @@ from django.db import models
 
 from rest_framework.reverse import reverse
 
-from accounting.models.asset_base import AssetBase
+from centurion_erp.accounting.models.asset_base import AssetBase
 
 
 

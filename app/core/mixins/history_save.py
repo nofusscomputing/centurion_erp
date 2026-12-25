@@ -1,14 +1,14 @@
 # from django.contrib.auth.models import ContentType
 from django.db import models
 
-from centurion.lib.decorators import depreciate
+from centurion_erp.centurion.lib.decorators import depreciate
 
 
 
 @depreciate(
     depreciated_in = '1.19.0',
     removed_in = '2.0',
-    replacement = 'core.models.CenturionAudit',
+    replacement = 'centurion_erp.core.models.CenturionAudit',
     skip_tests = True,
 )
 class SaveHistory(models.Model):    # pragma: no cover
@@ -67,7 +67,7 @@ class SaveHistory(models.Model):    # pragma: no cover
         # ]
 
 
-        # from core.models.model_history import ModelHistory
+        # from centurion_erp.core.models.model_history import ModelHistory
 
         # clean = {}
         # for entry in before:

@@ -3,14 +3,14 @@ import pytest
 
 from rest_framework.reverse import reverse
 
-from api.tests.functional.viewset.test_functional_tenancy_viewset import SubModelViewSetInheritedCases
+from centurion_erp.api.tests.functional.viewset.test_functional_tenancy_viewset import SubModelViewSetInheritedCases
 
-from accounting.viewsets.asset import (
+from centurion_erp.accounting.viewsets.asset import (
     NoDocsViewSet,
     ViewSet,
 )
 
-from api.tests.abstract.api_serializer_viewset import SerializersTestCases
+from centurion_erp.api.tests.abstract.api_serializer_viewset import SerializersTestCases
 
 
 

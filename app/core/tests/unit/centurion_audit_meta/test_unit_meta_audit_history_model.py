@@ -6,10 +6,10 @@ from django.apps import apps
 from django.conf import settings
 from django.db import models
 
-from centurion.tests.helpers import get_models
+from centurion_erp.centurion.tests.helpers import get_models
 
-from core.models.audit import CenturionAudit
-from core.tests.unit.centurion_audit_meta.test_unit_centurion_audit_meta_model import (
+from centurion_erp.core.models.audit import CenturionAudit
+from centurion_erp.core.tests.unit.centurion_audit_meta.test_unit_centurion_audit_meta_model import (
     MetaAbstractModelInheritedCases
 )
 
@@ -130,7 +130,7 @@ class AuditHistoryMetaModelTestCases(
         serializer_name: str =  'centurionaudit_' + str(model._meta.model_name)[0:( len(model._meta.model_name) - len('audithistory') )]
 
         serializer_module = importlib.import_module(
-                    name = model._meta.app_label + '.serializers.' + str(
+                    name = 'centurion_erp.' + model._meta.app_label + '.serializers.' + str(
                         serializer_name
                     )
                 )

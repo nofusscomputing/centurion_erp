@@ -1,5 +1,9 @@
 from celery import Task
 
+from django.conf import settings
+
+from ..logging import CenturionLogger
+
 
 
 class CenturionTask(
@@ -12,6 +16,9 @@ class CenturionTask(
     Args:
         Task: Celery Task
     """
+
+
+    _log: CenturionLogger
 
     priority = 5
 
@@ -34,20 +41,32 @@ class CenturionTask(
     #
 
     def before_start(self, task_id, args, kwargs):
-        print(f"Hook before_start for Task {task_id} starting with args {args}, and kwargs {kwargs}")
-        # This blocks - run() won't start until this returns
+
+        self._log = settings.CENTURION_LOG.getChild(
+            suffix = 'celery'
+        )
+
+        self._log.info( msg = f'{task_id} Task {self.__class__.__name__} starting')
+
+
 
     def on_success(self, retval, task_id, args, kwargs):
-        print(f"Hook on_success for Task {task_id} succeeded with result: {retval}")
-        # Result is already visible to clients at this point
+
+        self._log.info( msg = f'{task_id} Task completed Successfully')
+
+
 
     def on_retry(self, exc, task_id, einfo, args, kwargs):
-        print(f"Hook on_retry for Task {task_id} retied: {exc}")
+        self._log.info( msg = f'{task_id} Task retry')
+
+
 
     def on_failure(self, exc, task_id, einfo, args, kwargs):
-        print(f"Hook on_failure for Task {task_id} failed: {exc}")
-        # Task state is already FAILURE in backend
+
+        self._log.error( msg = f'{task_id} Task Failed')
+
+
 
     def after_return(self, status, retval, task_id, einfo, args, kwargs):
-        print(f"Hook after_return for Task {task_id} finished with status: {status}")
-        # Always runs last
+
+        self._log.info( msg = f'{task_id} Task return.')

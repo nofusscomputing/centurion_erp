@@ -6,13 +6,13 @@ from django.conf import settings
 from django.db import models
 from django.forms import ValidationError
 
-from access.fields import (
+from centurion_erp.access.fields import (
     AutoCreatedField,
     AutoLastModifiedField
 )
-from access.managers.user import UserManager
+from centurion_erp.access.managers.user import UserManager
 
-from core.mixins.centurion import Centurion
+from centurion_erp.core.mixins.centurion import Centurion
 
 
 class AuthToken(
@@ -44,7 +44,7 @@ class AuthToken(
     def validate_note_no_token(self, note, token, raise_exception = True) -> bool:
         """ Ensure plaintext token cant be saved to notes field.
 
-        called from centurion.settings.views.user_settings.TokenAdd.form_valid()
+        called from centurion_erp.centurion.settings.views.user_settings.TokenAdd.form_valid()
 
         Args:
             note (Field): _Note field_

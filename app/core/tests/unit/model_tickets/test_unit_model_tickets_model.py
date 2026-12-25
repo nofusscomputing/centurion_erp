@@ -2,11 +2,11 @@ import pytest
 
 from django.db import models
 
-from core.models.model_tickets import ModelTicket, TicketBase
-from core.tests.unit.centurion_abstract.test_unit_centurion_abstract_model import (
+from centurion_erp.core.models.model_tickets import ModelTicket, TicketBase
+from centurion_erp.core.tests.unit.centurion_abstract.test_unit_centurion_abstract_model import (
     CenturionAbstractBaseModelInheritedCases
 )
-from core.tests.unit.manager_ticketmodel.test_unit_ticket_model_manager import (
+from centurion_erp.core.tests.unit.manager_ticketmodel.test_unit_ticket_model_manager import (
     TicketModelManagerInheritedCases
 )
 

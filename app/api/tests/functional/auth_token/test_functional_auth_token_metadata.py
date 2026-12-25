@@ -2,9 +2,9 @@ import pytest
 
 from django.test import TestCase
 
-from api.models.tokens import AuthToken
+from centurion_erp.api.models.tokens import AuthToken
 
-from api.tests.abstract.test_metadata_functional import (
+from centurion_erp.api.tests.abstract.test_metadata_functional import (
     MetadataAttributesFunctionalEndpoint,
     MetadataAttributesFunctionalBase,
 )

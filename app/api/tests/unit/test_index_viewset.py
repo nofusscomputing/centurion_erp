@@ -4,11 +4,11 @@ import pytest
 from django.shortcuts import reverse
 from django.test import Client, TestCase
 
-from access.models.tenant import Tenant as Organization
+from centurion_erp.access.models.tenant import Tenant as Organization
 
-from api.tests.unit.viewset.test_unit_authenticated_viewset import IndexViewsetInheritedCases
+from centurion_erp.api.tests.unit.viewset.test_unit_authenticated_viewset import IndexViewsetInheritedCases
 
-from api.viewsets.index import Index
+from centurion_erp.api.viewsets.index import Index
 
 User = django.contrib.auth.get_user_model()
 

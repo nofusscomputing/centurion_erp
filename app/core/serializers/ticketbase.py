@@ -3,19 +3,19 @@ from rest_framework.reverse import reverse
 
 from drf_spectacular.utils import extend_schema_serializer
 
-from access.serializers.entity import BaseSerializer as EntityBaseSerializer
-from access.serializers.organization import TenantBaseSerializer
+from centurion_erp.access.serializers.entity import BaseSerializer as EntityBaseSerializer
+from centurion_erp.access.serializers.organization import TenantBaseSerializer
 
-from api.serializers import common
+from centurion_erp.api.serializers import common
 
-from core import exceptions as centurion_exception
-from core import fields as centurion_field
-from core.fields.badge import BadgeField
-from core.models.ticket_base import TicketBase
-from core.serializers.ticket_category import TicketCategoryBaseSerializer
+from centurion_erp.core import exceptions as centurion_exception
+from centurion_erp.core import fields as centurion_field
+from centurion_erp.core.fields.badge import BadgeField
+from centurion_erp.core.models.ticket_base import TicketBase
+from centurion_erp.core.serializers.ticket_category import TicketCategoryBaseSerializer
 
-from project_management.serializers.project import ProjectBaseSerializer
-from project_management.serializers.project_milestone import ProjectMilestoneBaseSerializer
+from centurion_erp.project_management.serializers.project import ProjectBaseSerializer
+from centurion_erp.project_management.serializers.project_milestone import ProjectMilestoneBaseSerializer
 
 
 

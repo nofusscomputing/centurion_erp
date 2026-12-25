@@ -7,7 +7,7 @@ from rest_framework.permissions import (
     IsAuthenticatedOrReadOnly
 )
 
-from api.tests.functional.test_functional_permissions_api import (
+from centurion_erp.api.tests.functional.test_functional_permissions_api import (
     APIPermissionAddInheritedCases,
     APIPermissionChangeInheritedCases,
     APIPermissionDeleteInheritedCases,
@@ -730,7 +730,7 @@ class AdditionalTestCases:
         )
 
         mocker.patch(
-            "access.managers.tenancy.TenancyManager.create",
+            "centurion_erp.access.managers.tenancy.TenancyManager.create",
             side_effect = param_exception("an integrity error occured....")
         )
 
@@ -1501,7 +1501,7 @@ class AdditionalTestCases:
         )
 
         mocker.patch(
-            "access.managers.tenancy.TenancyManager.create",
+            "centurion_erp.access.managers.tenancy.TenancyManager.create",
             side_effect = param_exception("an integrity error occured....")
         )
 

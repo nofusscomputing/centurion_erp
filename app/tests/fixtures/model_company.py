@@ -2,8 +2,8 @@ import pytest
 
 from datetime import datetime
 
-from access.models.company_base import Company
-from access.serializers.entity_company import (
+from centurion_erp.access.models.company_base import Company
+from centurion_erp.access.serializers.entity_company import (
     BaseSerializer,
     ModelSerializer,
     ViewSerializer

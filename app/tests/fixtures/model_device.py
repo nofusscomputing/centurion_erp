@@ -3,8 +3,8 @@ import random
 
 from datetime import datetime
 
-from itam.models.device import Device
-from itam.serializers.device import (
+from centurion_erp.itam.models.device import Device
+from centurion_erp.itam.serializers.device import (
     DeviceBaseSerializer,
     DeviceModelSerializer,
     DeviceViewSerializer,

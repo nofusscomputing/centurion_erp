@@ -1,12 +1,12 @@
 from drf_spectacular.utils import extend_schema_serializer
 
-from core.serializers.ticketbase import (
+from centurion_erp.core.serializers.ticketbase import (
     BaseSerializer as TicketBaseSerializer,
     ModelSerializer as TicketModelSerializer,
     ViewSerializer as TicketViewSerializer
 )
 
-from itim.models.ticket_change import ChangeTicket
+from centurion_erp.itim.models.ticket_change import ChangeTicket
 
 
 

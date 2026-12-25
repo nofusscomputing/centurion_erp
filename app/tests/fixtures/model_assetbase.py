@@ -2,8 +2,8 @@ import pytest
 
 from datetime import datetime
 
-from accounting.models.asset_base import AssetBase
-from accounting.serializers.assetbase import (
+from centurion_erp.accounting.models.asset_base import AssetBase
+from centurion_erp.accounting.serializers.assetbase import (
     BaseSerializer,
     ModelSerializer,
     ViewSerializer

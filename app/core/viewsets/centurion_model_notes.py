@@ -11,9 +11,9 @@ from drf_spectacular.utils import (
     PolymorphicProxySerializer
 )
 
-from api.viewsets.common.tenancy import SubModelViewSet_ReWrite
+from centurion_erp.api.viewsets.common.tenancy import SubModelViewSet_ReWrite
 
-from core.models.centurion_notes import CenturionModelNote
+from centurion_erp.core.models.centurion_notes import CenturionModelNote
 
 
 
@@ -33,7 +33,7 @@ def spectacular_request_serializers( serializer_type = 'Model'):
                 serializer_name += '_' + str(model._meta.model_name).replace('centurionmodelnote', '')
 
                 serializer_module = importlib.import_module(
-                    model._meta.app_label + '.serializers.' + str(
+                    'centurion_erp.' + model._meta.app_label + '.serializers.' + str(
                         serializer_name
                     )
                 )
@@ -304,7 +304,7 @@ class ViewSet(
 
 
         serializer_module = importlib.import_module(
-            self.model._meta.app_label + '.serializers.' + str(
+            'centurion_erp.' + self.model._meta.app_label + '.serializers.' + str(
                 serializer_name
             )
         )

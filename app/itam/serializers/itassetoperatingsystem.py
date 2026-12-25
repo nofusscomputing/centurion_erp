@@ -10,9 +10,9 @@ from .operatingsystemversion import (
     BaseSerializer as OperatingSystemVersionBaseSerializer
 )
 
-from api.serializers import common
+from centurion_erp.api.serializers import common
 
-from itam.models import ITAssetOperatingSystem
+from centurion_erp.itam.models import ITAssetOperatingSystem
 from .assetbase_itasset import (
     BaseSerializer as ITAssetBaseSerializer
 )

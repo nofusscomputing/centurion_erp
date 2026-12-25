@@ -2,8 +2,8 @@ import pytest
 
 from datetime import datetime
 
-from itim.models.services import Service
-from itim.serializers.service import (
+from centurion_erp.itim.models.services import Service
+from centurion_erp.itim.serializers.service import (
     ServiceBaseSerializer,
     ServiceModelSerializer,
     ServiceViewSerializer,

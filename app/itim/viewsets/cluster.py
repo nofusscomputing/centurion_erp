@@ -1,8 +1,8 @@
 from drf_spectacular.utils import extend_schema, extend_schema_view, OpenApiResponse
 
-from api.viewsets.common.tenancy import ModelViewSet
+from centurion_erp.api.viewsets.common.tenancy import ModelViewSet
 
-from itim.serializers.cluster import (    # pylint: disable=W0611:unused-import
+from centurion_erp.itim.serializers.cluster import (    # pylint: disable=W0611:unused-import
     Cluster,
     ClusterModelSerializer,
     ClusterViewSerializer

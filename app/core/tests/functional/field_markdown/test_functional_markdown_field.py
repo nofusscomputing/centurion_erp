@@ -2,7 +2,7 @@ import pytest
 
 from rest_framework import serializers
 
-from core.fields.markdown import MarkdownField
+from centurion_erp.core.fields.markdown import MarkdownField
 
 
 

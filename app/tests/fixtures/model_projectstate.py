@@ -2,8 +2,8 @@ import pytest
 
 from datetime import datetime
 
-from project_management.models.project_states import ProjectState
-from project_management.serializers.project_states import (
+from centurion_erp.project_management.models.project_states import ProjectState
+from centurion_erp.project_management.serializers.project_states import (
     ProjectStateBaseSerializer,
     ProjectStateModelSerializer,
     ProjectStateViewSerializer,

@@ -6,10 +6,10 @@ from django.urls.conf import (    # pylint: disable=W0611:unused-import
     RoutePattern as DjangoRoutePattern,
 )
 
-from centurion import settings
+from centurion_erp.centurion import settings
 
-from centurion_feature_flag.lib.feature_flag import CenturionFeatureFlagging
-from centurion_feature_flag.views.disabled import FeatureFlagView
+from centurion_erp.centurion_feature_flag.lib.feature_flag import CenturionFeatureFlagging
+from centurion_erp.centurion_feature_flag.views.disabled import FeatureFlagView
 
 
 

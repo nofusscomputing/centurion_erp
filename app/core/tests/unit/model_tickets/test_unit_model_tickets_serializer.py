@@ -3,16 +3,16 @@ import pytest
 # from django.core.exceptions import ValidationError
 from rest_framework.serializers import ValidationError
 
-from api.tests.unit.test_unit_serializer import (
+from centurion_erp.api.tests.unit.test_unit_serializer import (
     SerializerTestCases
 )
 
-from centurion.tests.abstract.mock_view import MockView
+from centurion_erp.centurion.tests.abstract.mock_view import MockView
 
-from core.models.model_tickets import (
+from centurion_erp.core.models.model_tickets import (
     ModelTicket
 )
-from core.serializers.modelticket import (
+from centurion_erp.core.serializers.modelticket import (
     BaseSerializer as _BaseSerializer,
     ModelSerializer as _ModelSerializer,
     ViewSerializer as _ViewSerializer,

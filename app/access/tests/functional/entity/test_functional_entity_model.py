@@ -1,6 +1,6 @@
 import pytest
 
-from core.tests.functional.centurion_abstract.test_functional_centurion_abstract_model import (
+from centurion_erp.core.tests.functional.centurion_abstract.test_functional_centurion_abstract_model import (
     CenturionAbstractTenancyModelInheritedCases
 )
 
@@ -33,7 +33,7 @@ class TicketAssigneeEntityTestCases:
         is created.
         """
 
-        context = mocker.patch('core.mixins.centurion.Centurion.context', {
+        context = mocker.patch('centurion_erp.core.mixins.centurion.Centurion.context', {
             'logger': None,
             model_ticketbase._meta.model_name: ticket.opened_by.user,
             created_model._meta.model_name: ticket.opened_by.user,
@@ -69,7 +69,7 @@ class TicketAssigneeEntityTestCases:
         is created.
         """
 
-        context = mocker.patch('core.mixins.centurion.Centurion.context', {
+        context = mocker.patch('centurion_erp.core.mixins.centurion.Centurion.context', {
             'logger': None,
             model_ticketbase._meta.model_name: ticket.opened_by.user,
             created_model._meta.model_name: ticket.opened_by.user,
@@ -113,7 +113,7 @@ class TicketSubscriberEntityTestCases:
         is created.
         """
 
-        context = mocker.patch('core.mixins.centurion.Centurion.context', {
+        context = mocker.patch('centurion_erp.core.mixins.centurion.Centurion.context', {
             'logger': None,
             model_ticketbase._meta.model_name: ticket.opened_by.user,
             created_model._meta.model_name: ticket.opened_by.user,
@@ -148,7 +148,7 @@ class TicketSubscriberEntityTestCases:
         is created.
         """
 
-        context = mocker.patch('core.mixins.centurion.Centurion.context', {
+        context = mocker.patch('centurion_erp.core.mixins.centurion.Centurion.context', {
             'logger': None,
             model_ticketbase._meta.model_name: ticket.opened_by.user,
             created_model._meta.model_name: ticket.opened_by.user,

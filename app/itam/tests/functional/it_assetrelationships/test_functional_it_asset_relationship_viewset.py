@@ -2,14 +2,14 @@ import pytest
 
 from django.db import models
 
-from itam.tests.functional.it_asset_related_viewset.test_functional_it_asset_related_viewset import (
+from centurion_erp.itam.tests.functional.it_asset_related_viewset.test_functional_it_asset_related_viewset import (
     ITAssetRelatedViewsetInheritedCases
 )
-from itam.viewsets.it_asset_connection import (
+from centurion_erp.itam.viewsets.it_asset_connection import (
     ViewSet
 )
 
-from itam.viewsets.it_asset_related import ViewSet as RelatedViewSet
+from centurion_erp.itam.viewsets.it_asset_related import ViewSet as RelatedViewSet
 
 
 

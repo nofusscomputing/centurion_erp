@@ -1,10 +1,10 @@
 import pytest
 
-from api.tests.functional.viewset.test_functional_super_user_viewset import (
+from centurion_erp.api.tests.functional.viewset.test_functional_super_user_viewset import (
     ModelRetrieveUpdateViewSetInheritedCases
 )
 
-from settings.viewsets.app_settings import (
+from centurion_erp.settings.viewsets.app_settings import (
     ViewSet,
 )
 

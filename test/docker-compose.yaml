@@ -93,8 +93,32 @@ services:
       - rabbitmq
       - centurion
 
+
+  worker-cohort:
+    <<: *centurion
+    container_name: cohort-worker
+    restart: always
+    environment:
+      - IS_WORKER=true
+      - WORKER_QUEUE=cohort
+      - WORKER_LOG_LEVEL=DEBUG
+      - PROMETHEUS_MULTIPROC_DIR=/data/prometheus
+    hostname: worker-cohort
+    volumes:
+      - ./volumes/log-worker-cohort:/var/log:rw
+      - ./volumes/data-worker-cohort:/data:rw
+      - ./docker/settings.py:/etc/itsm/settings.py:ro
+    ports:
+      - "8082:8080"
+    depends_on:
+      - postgres
+      - rabbitmq
+      - centurion
+
+
+
   centurion-ui:
-    image: ${CENTURION_UI_IMAGE:-ghcr.io/nofusscomputing/centurion-erp-ui}:${CENTURION_UI_IMAGE_TAG:-dev}
+    image: ${CENTURION_UI_IMAGE:-ghcr.io/nofusscomputing/centurion-ui}:${CENTURION_UI_IMAGE_TAG:-dev}
     container_name: centurion-ui
     restart: always
     environment:

@@ -4,7 +4,7 @@ from django.http import HttpResponseForbidden
 
 from social_core.backends.oauth import OAuthAuth
 
-from centurion.auth.oauth import required_claim
+from centurion_erp.centurion.auth.oauth import required_claim
 
 
 
@@ -94,7 +94,7 @@ class RequiredClaimOAuthPipelinePyTest:
 
         assert not hasattr(pipeline_settings, settings_key), 'Setting must be removed for test to work.'
 
-        logout = mocker.patch("centurion.auth.oauth.logout")
+        logout = mocker.patch("centurion_erp.centurion.auth.oauth.logout")
 
         result = required_claim(
             backend=backend,
@@ -151,7 +151,7 @@ class RequiredClaimOAuthPipelinePyTest:
 
         assert not hasattr(pipeline_settings, settings_key), 'Setting must be removed for test to work.'
 
-        logout = mocker.patch("centurion.auth.oauth.logout")
+        logout = mocker.patch("centurion_erp.centurion.auth.oauth.logout")
 
         result = required_claim(
             backend=backend,
@@ -235,7 +235,7 @@ class RequiredClaimOAuthPipelinePyTest:
         call logout.
         """
 
-        logout = mocker.patch("centurion.auth.oauth.logout")
+        logout = mocker.patch("centurion_erp.centurion.auth.oauth.logout")
 
         result = required_claim(
             backend=backend,
@@ -284,7 +284,7 @@ class RequiredClaimOAuthPipelinePyTest:
     ):
         """Valid list claim → success"""
 
-        logout = mocker.patch("centurion.auth.oauth.logout")
+        logout = mocker.patch("centurion_erp.centurion.auth.oauth.logout")
 
         response = {
             "roles": [ "user" ],
@@ -308,7 +308,7 @@ class RequiredClaimOAuthPipelinePyTest:
     ):
         """Valid string claim → success"""
 
-        logout = mocker.patch("centurion.auth.oauth.logout")
+        logout = mocker.patch("centurion_erp.centurion.auth.oauth.logout")
 
         response = {
             "roles": "user",

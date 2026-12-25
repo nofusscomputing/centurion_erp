@@ -1,12 +1,12 @@
 from rest_framework import serializers
 
-from access.serializers.organization import TenantBaseSerializer
+from centurion_erp.access.serializers.organization import TenantBaseSerializer
 
-from api.serializers import common
+from centurion_erp.api.serializers import common
 
-from assistance.serializers.knowledge_base import KnowledgeBaseBaseSerializer
+from centurion_erp.assistance.serializers.knowledge_base import KnowledgeBaseBaseSerializer
 
-from project_management.models.project_states import ProjectState
+from centurion_erp.project_management.models.project_states import ProjectState
 
 
 

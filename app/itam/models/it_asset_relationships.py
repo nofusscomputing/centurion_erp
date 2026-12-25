@@ -1,7 +1,7 @@
 from django.db import models
 from django.db.models.base import ValidationError
 
-from core.mixins.centurion import Centurion
+from centurion_erp.core.mixins.centurion import Centurion
 
 
 class ITAssetRelationships(Centurion):

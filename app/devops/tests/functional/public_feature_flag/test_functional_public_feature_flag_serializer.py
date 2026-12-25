@@ -4,12 +4,12 @@ from django.test import TestCase
 
 from rest_framework.exceptions import ValidationError
 
-from access.models.tenant import Tenant as Organization
+from centurion_erp.access.models.tenant import Tenant as Organization
 
-from devops.models.software_enable_feature_flag import SoftwareEnableFeatureFlag
-from devops.serializers.public_feature_flag import FeatureFlag, ViewSerializer
+from centurion_erp.devops.models.software_enable_feature_flag import SoftwareEnableFeatureFlag
+from centurion_erp.devops.serializers.public_feature_flag import FeatureFlag, ViewSerializer
 
-from itam.models import Software
+from centurion_erp.itam.models import Software
 
 
 

@@ -3,15 +3,15 @@ from django.test import TestCase
 
 from rest_framework.exceptions import ValidationError
 
-from access.models.tenant import Tenant as Organization
+from centurion_erp.access.models.tenant import Tenant as Organization
 
-from centurion.tests.unit.test_unit_models import (
+from centurion_erp.centurion.tests.unit.test_unit_models import (
     TenancyObjectInheritedCases
 )
 
-from assistance.models.model_knowledge_base_article import KnowledgeBase, ModelKnowledgeBaseArticle
+from centurion_erp.assistance.models.model_knowledge_base_article import KnowledgeBase, ModelKnowledgeBaseArticle
 
-from itam.models.device import Device
+from centurion_erp.itam.models.device import Device
 
 
 

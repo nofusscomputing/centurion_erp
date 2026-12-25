@@ -2,7 +2,7 @@ import pytest
 
 from datetime import datetime
 
-from core.models.centurion_notes import CenturionModelNote
+from centurion_erp.core.models.centurion_notes import CenturionModelNote
 
 
 

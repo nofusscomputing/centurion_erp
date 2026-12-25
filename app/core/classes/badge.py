@@ -1,4 +1,4 @@
-from core.classes.icon import Icon
+from centurion_erp.core.classes.icon import Icon
 
 
 

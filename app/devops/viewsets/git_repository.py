@@ -8,24 +8,24 @@ from drf_spectacular.utils import (
     PolymorphicProxySerializer,
 )
 
-from devops.models.git_group import GitGroup
-from devops.serializers.git_repository.base import (    # pylint: disable=W0611:unused-import
+from centurion_erp.devops.models.git_group import GitGroup
+from centurion_erp.devops.serializers.git_repository.base import (    # pylint: disable=W0611:unused-import
     GitRepository,
     ModelSerializer,
     ViewSerializer,
 )
-from devops.serializers.git_repository.github import (
+from centurion_erp.devops.serializers.git_repository.github import (
     GitHubRepository,
     ModelSerializer as GitHubModelSerializer,
     ViewSerializer as GitHubViewSerializer,
 )
-from devops.serializers.git_repository.gitlab import (
+from centurion_erp.devops.serializers.git_repository.gitlab import (
     GitLabRepository,
     ModelSerializer as GitLabModelSerializer,
     ViewSerializer as GitLabViewSerializer,
 )
 
-from api.viewsets.common.tenancy import (
+from centurion_erp.api.viewsets.common.tenancy import (
     SubModelViewSet_ReWrite,
 )
 

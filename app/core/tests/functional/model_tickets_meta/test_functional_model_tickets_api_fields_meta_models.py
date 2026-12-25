@@ -5,11 +5,11 @@ from django.apps import apps
 from django.conf import settings
 from django.db import models
 
-from centurion.tests.helpers import get_models
+from centurion_erp.centurion.tests.helpers import get_models
 
-from core.models.model_tickets import ModelTicket
+from centurion_erp.core.models.model_tickets import ModelTicket
 
-from core.tests.functional.model_tickets_meta.test_functional_model_tickets_api_fields_meta import (
+from centurion_erp.core.tests.functional.model_tickets_meta.test_functional_model_tickets_api_fields_meta import (
     ModelTicketMetaAPIInheritedCases
 )
 

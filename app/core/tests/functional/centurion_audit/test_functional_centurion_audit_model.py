@@ -3,13 +3,13 @@ import pytest
 from django.apps import apps
 from django.conf import settings
 
-from centurion.tests.helpers import get_models
+from centurion_erp.centurion.tests.helpers import get_models
 
-from core.models.audit import CenturionAudit
-from core.models.centurion_notes import CenturionModelNote
-from core.models.model_tickets import ModelTicket
+from centurion_erp.core.models.audit import CenturionAudit
+from centurion_erp.core.models.centurion_notes import CenturionModelNote
+from centurion_erp.core.models.model_tickets import ModelTicket
 
-from core.tests.functional.centurion_abstract.test_functional_centurion_abstract_model import (
+from centurion_erp.core.tests.functional.centurion_abstract.test_functional_centurion_abstract_model import (
     CenturionAbstractTenancyModelInheritedCases
 )
 

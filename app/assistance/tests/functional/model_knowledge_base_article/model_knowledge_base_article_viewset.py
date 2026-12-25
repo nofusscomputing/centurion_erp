@@ -11,22 +11,22 @@ from django.test import Client, TestCase
 
 from rest_framework.reverse import reverse
 
-from access.models.tenant import Tenant as Organization
-from access.models.team import Team
-from access.models.team_user import TeamUsers
+from centurion_erp.access.models.tenant import Tenant as Organization
+from centurion_erp.access.models.team import Team
+from centurion_erp.access.models.team_user import TeamUsers
 
-from api.tests.abstract.api_permissions_viewset import (
+from centurion_erp.api.tests.abstract.api_permissions_viewset import (
     APIPermissionAdd,
     APIPermissionDelete,
     APIPermissionView
 )
 
-from api.tests.abstract.api_serializer_viewset import SerializersTestCases
-from api.tests.abstract.test_metadata_functional import MetadataAttributesFunctional, MetaDataNavigationEntriesFunctional
+from centurion_erp.api.tests.abstract.api_serializer_viewset import SerializersTestCases
+from centurion_erp.api.tests.abstract.test_metadata_functional import MetadataAttributesFunctional, MetaDataNavigationEntriesFunctional
 
-from assistance.models.model_knowledge_base_article import KnowledgeBase, ModelKnowledgeBaseArticle
+from centurion_erp.assistance.models.model_knowledge_base_article import KnowledgeBase, ModelKnowledgeBaseArticle
 
-from itam.models.device import Device
+from centurion_erp.itam.models.device import Device
 
 User = django.contrib.auth.get_user_model()
 

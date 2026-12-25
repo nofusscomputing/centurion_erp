@@ -1,6 +1,6 @@
 from django.db import models
 
-from core.models.ticket_base import TicketBase
+from centurion_erp.core.models.ticket_base import TicketBase
 
 
 

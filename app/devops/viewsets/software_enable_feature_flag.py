@@ -1,14 +1,14 @@
 from drf_spectacular.utils import extend_schema, extend_schema_view, OpenApiResponse
 
-from api.viewsets.common.tenancy import ModelViewSet
+from centurion_erp.api.viewsets.common.tenancy import ModelViewSet
 
-from devops.serializers.software_enable_feature_flag import (
+from centurion_erp.devops.serializers.software_enable_feature_flag import (
     SoftwareEnableFeatureFlag,
     ModelSerializer,
     ViewSerializer,
 )
 
-from itam.models import Software
+from centurion_erp.itam.models import Software
 
 
 

@@ -2,13 +2,13 @@ import pytest
 
 from django.test import TestCase
 
-from api.tests.abstract.test_metadata_functional import (
+from centurion_erp.api.tests.abstract.test_metadata_functional import (
     MetadataAttributesFunctionalEndpoint,
     MetadataAttributesFunctionalBase,
 )
 
 
-from settings.models.user_settings import UserSettings
+from centurion_erp.settings.models.user_settings import UserSettings
 
 
 

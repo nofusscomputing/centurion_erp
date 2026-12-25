@@ -2,8 +2,8 @@ import pytest
 
 from datetime import datetime
 
-from config_management.models.groups import ConfigGroups
-from config_management.serializers.config_group import  (
+from centurion_erp.config_management.models.groups import ConfigGroups
+from centurion_erp.config_management.serializers.config_group import  (
     ConfigGroupBaseSerializer,
     ConfigGroupModelSerializer,
     ConfigGroupViewSerializer,

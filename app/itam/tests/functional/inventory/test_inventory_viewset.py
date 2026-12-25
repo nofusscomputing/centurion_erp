@@ -9,21 +9,21 @@ from django.contrib.contenttypes.models import ContentType
 from django.shortcuts import reverse
 from django.test import Client, TestCase
 
-from access.models.tenant import Tenant as Organization
-from access.models.team import Team
-from access.models.team_user import TeamUsers
+from centurion_erp.access.models.tenant import Tenant as Organization
+from centurion_erp.access.models.team import Team
+from centurion_erp.access.models.team_user import TeamUsers
 
-from api.tests.abstract.api_serializer_viewset import SerializersTestCases
-from api.tests.abstract.api_permissions_viewset import (
+from centurion_erp.api.tests.abstract.api_serializer_viewset import SerializersTestCases
+from centurion_erp.api.tests.abstract.api_permissions_viewset import (
     APIPermissionAdd,
     APIPermissionChange
 )
-from api.tests.abstract.test_metadata_functional import MetadataAttributesFunctional, MetaDataNavigationEntriesFunctional
+from centurion_erp.api.tests.abstract.test_metadata_functional import MetadataAttributesFunctional, MetaDataNavigationEntriesFunctional
 
-from itam.models.device import Device
-from itam.tasks.inventory import process_inventory
+from centurion_erp.itam.models.device import Device
+from centurion_erp.itam.tasks.inventory import process_inventory
 
-from settings.models.user_settings import UserSettings
+from centurion_erp.settings.models.user_settings import UserSettings
 
 User = django.contrib.auth.get_user_model()
 

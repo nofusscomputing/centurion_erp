@@ -1,16 +1,16 @@
 from drf_spectacular.utils import extend_schema_serializer
 
-from access.serializers.entity_contact import (
+from centurion_erp.access.serializers.entity_contact import (
     BaseSerializer as ContactBaseSerializer,
     ModelSerializer as ContactModelSerializer,
 )
-from access.serializers.organization import TenantBaseSerializer
+from centurion_erp.access.serializers.organization import TenantBaseSerializer
 
-from centurion.serializers.user import (
+from centurion_erp.centurion.serializers.user import (
     UserBaseSerializer,
 )
 
-from human_resources.models.employee import Employee
+from centurion_erp.human_resources.models.employee import Employee
 
 
 

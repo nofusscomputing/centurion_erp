@@ -12,12 +12,12 @@ from drf_spectacular.utils import (
 
 from rest_framework.reverse import reverse
 
-from access.permissions.super_user import SuperUserPermissions
+from centurion_erp.access.permissions.super_user import SuperUserPermissions
 
-from api.viewsets.common.tenancy import SubModelViewSet
+from centurion_erp.api.viewsets.common.tenancy import SubModelViewSet
 
-from core.permissions.ticket import TicketPermission
-from core.models.ticket_base import TicketBase
+from centurion_erp.core.permissions.ticket import TicketPermission
+from centurion_erp.core.models.ticket_base import TicketBase
 
 
 
@@ -37,7 +37,7 @@ def spectacular_request_serializers( serializer_type = 'Model'):
                 serializer_name += '_' + model._meta.model_name
 
             serializer_module = importlib.import_module(
-                model._meta.app_label + '.serializers.' + str(
+                'centurion_erp.' + model._meta.app_label + '.serializers.' + str(
                     serializer_name
                 )
             )

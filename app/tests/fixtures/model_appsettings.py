@@ -2,8 +2,8 @@ import pytest
 
 from datetime import datetime
 
-from settings.models.app_settings import AppSettings
-from settings.serializers.app_settings import (
+from centurion_erp.settings.models.app_settings import AppSettings
+from centurion_erp.settings.serializers.app_settings import (
     AppSettingsBaseSerializer,
     AppSettingsModelSerializer,
     AppSettingsViewSerializer

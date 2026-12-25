@@ -2,9 +2,9 @@ from django.db.models import Q
 
 from rest_framework import serializers
 
-from core import exceptions as centurion_exceptions
+from centurion_erp.core import exceptions as centurion_exceptions
 
-from itam.models.device import Device
+from centurion_erp.itam.models.device import Device
 
 
 

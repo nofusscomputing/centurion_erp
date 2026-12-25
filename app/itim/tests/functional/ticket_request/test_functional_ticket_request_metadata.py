@@ -2,8 +2,8 @@ import pytest
 
 from django.test import TestCase
 
-from itim.models.request_ticket import RequestTicket
-from itim.tests.functional.ticket_slm.test_functional_ticket_slm_metadata import SLMTicketMetadataInheritedCases
+from centurion_erp.itim.models.request_ticket import RequestTicket
+from centurion_erp.itim.tests.functional.ticket_slm.test_functional_ticket_slm_metadata import SLMTicketMetadataInheritedCases
 
 
 

@@ -4,7 +4,7 @@ from datetime import datetime
 
 from django_celery_results.models import TaskResult
 
-from core.serializers.celery_log import (
+from centurion_erp.core.serializers.celery_log import (
     TaskResultBaseSerializer as BaseSerializer,
     TaskResultModelSerializer as ModelSerializer,
     TaskResultViewSerializer as ViewSerializer

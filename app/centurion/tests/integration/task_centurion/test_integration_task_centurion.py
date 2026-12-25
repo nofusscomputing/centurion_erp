@@ -3,7 +3,7 @@ import pytest
 from django_celery_results.models import TaskResult
 
 from centurion import celery_app
-from centurion.tests.integration.test_integration_common import IntegrationCommon
+from centurion_erp.centurion.tests.integration.test_integration_common import IntegrationCommon
 
 
 

@@ -1,8 +1,8 @@
 import pytest
 import random
 
-from itam.models import SoftwareVersion
-from itam.serializers.softwareversion import (
+from centurion_erp.itam.models import SoftwareVersion
+from centurion_erp.itam.serializers.softwareversion import (
     BaseSerializer,
     ModelSerializer,
     ViewSerializer

@@ -3,8 +3,8 @@ import pytest
 from django.core.exceptions import (
     ValidationError
 )
-from core.models.ticket_comment_base import TicketBase
-from core.tests.functional.ticket_comment_base.test_functional_ticket_comment_base_model import (
+from centurion_erp.core.models.ticket_comment_base import TicketBase
+from centurion_erp.core.tests.functional.ticket_comment_base.test_functional_ticket_comment_base_model import (
     TicketCommentBaseSlashCommandModelTestCases
 )
 

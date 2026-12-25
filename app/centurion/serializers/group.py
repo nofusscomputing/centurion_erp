@@ -2,7 +2,7 @@ from django.contrib.auth.models import Group
 
 from rest_framework import serializers
 
-from centurion.serializers.permission import PermissionBaseSerializer
+from centurion_erp.centurion.serializers.permission import PermissionBaseSerializer
 
 
 

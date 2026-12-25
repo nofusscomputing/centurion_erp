@@ -17,7 +17,7 @@ class TicketCommentBaseSerializerTestCases:
         close.
         """
 
-        mocker.patch('access.models.centurion_user.CenturionUser.has_perm', return_value = True)
+        mocker.patch('centurion_erp.access.models.centurion_user.CenturionUser.has_perm', return_value = True)
 
 
         parent_comment = model_ticketcommentbase.objects.create(
@@ -68,7 +68,7 @@ class TicketCommentBaseSerializerTestCases:
         close.
         """
 
-        mocker.patch('access.models.centurion_user.CenturionUser.has_perm', return_value = True)
+        mocker.patch('centurion_erp.access.models.centurion_user.CenturionUser.has_perm', return_value = True)
 
         parent_comment = model_ticketcommentbase.objects.create(
             **kwargs_ticketcommentbase()
@@ -130,7 +130,7 @@ class TicketCommentBaseSerializerTestCases:
         close.
         """
 
-        mocker.patch('access.models.centurion_user.CenturionUser.has_perm', return_value = True)
+        mocker.patch('centurion_erp.access.models.centurion_user.CenturionUser.has_perm', return_value = True)
 
         parent_comment = model_ticketcommentbase.objects.create(
             **kwargs_ticketcommentbase()

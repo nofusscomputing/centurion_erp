@@ -2,12 +2,12 @@ import pytest
 
 from django.test import TestCase
 
-from api.tests.abstract.test_metadata_functional import MetadataAttributesFunctional
+from centurion_erp.api.tests.abstract.test_metadata_functional import MetadataAttributesFunctional
 
-from devops.models.feature_flag import FeatureFlag
-from devops.models.software_enable_feature_flag import SoftwareEnableFeatureFlag
+from centurion_erp.devops.models.feature_flag import FeatureFlag
+from centurion_erp.devops.models.software_enable_feature_flag import SoftwareEnableFeatureFlag
 
-from itam.models import Software
+from centurion_erp.itam.models import Software
 
 
 

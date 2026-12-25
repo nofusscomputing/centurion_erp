@@ -1,15 +1,15 @@
 from drf_spectacular.utils import extend_schema_serializer
 from rest_framework import serializers
 
-from access.serializers.organization import TenantBaseSerializer
+from centurion_erp.access.serializers.organization import TenantBaseSerializer
 
-from api.serializers import common
+from centurion_erp.api.serializers import common
 
-from itam.models import (
+from centurion_erp.itam.models import (
     OperatingSystem,
 )
-from itam.models import OperatingSystemVersion
-from itam.serializers.operatingsystem import (
+from centurion_erp.itam.models import OperatingSystemVersion
+from centurion_erp.itam.serializers.operatingsystem import (
     BaseSerializer as OperatingSystemBaseSerializer
 )
 

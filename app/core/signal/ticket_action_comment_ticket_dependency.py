@@ -7,10 +7,10 @@ from django.db.models.signals import (
 )
 from django.dispatch import receiver
 
-from core.models.ticket_comment_action_ticket_dependency import (
+from centurion_erp.core.models.ticket_comment_action_ticket_dependency import (
     TicketCommentActionTicketDependency
 )
-from core.models.ticket_dependencies import TicketDependency
+from centurion_erp.core.models.ticket_dependencies import TicketDependency
 
 
 

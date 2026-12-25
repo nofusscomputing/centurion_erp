@@ -47,6 +47,7 @@ CELERY_BROKER_URL = 'amqp://admin:admin@127.0.0.1:5672/itsm'
 # CELERY_BROKER_URL = 'redis://127.0.0.1:6379/0'
 
 CELERY_BROKER_TRANSPORT_OPTIONS = {
+
     "polling_interval": 1,
 }
 
@@ -79,6 +80,7 @@ CELERY_TASK_DEFAULT_ROUTING_KEY = 'default'
 
 CELERY_TASK_QUEUES = (
     Queue( name = "default", exchange = 'CENTURION' ),
+
 )
 
 CELERY_TASK_SEND_SENT_EVENT = True
@@ -311,21 +313,22 @@ INSTALLED_APPS = [
     'django_filters',
     'social_django',
     'django_celery_results',
-    'core.apps.CoreConfig',
-    'access.apps.AccessConfig',
-    'itam.apps.ItamConfig',
-    'itim.apps.ItimConfig',
-    'assistance.apps.AssistanceConfig',
-    'settings.apps.SettingsConfig',
+    'centurion_erp.core',
+    'centurion_erp.access',
+    'centurion_erp.itam',
+    'centurion_erp.itim',
+    'centurion_erp.assistance',
+    'centurion_erp.settings',
     'drf_spectacular',
     'drf_spectacular_sidecar',
-    'config_management.apps.ConfigManagementConfig',
-    'project_management.apps.ProjectManagementConfig',
-    'devops.apps.DevOpsConfig',
-    'centurion_feature_flag.apps.CenturionFeatureFlagConfig',
-    'human_resources.apps.HumanResourcesConfig',
-    'itops.apps.ItOpsConfig',
-    'accounting.apps.AccountingConfig',
+    'centurion_erp.config_management',
+    'centurion_erp.project_management',
+    'centurion_erp.devops',
+    'centurion_erp.centurion_feature_flag',
+    'centurion_erp.human_resources',
+    'centurion_erp.itops',
+    'centurion_erp.accounting',
+    'centurion_erp.cohort',
 ]
 
 MIDDLEWARE = [
@@ -338,15 +341,15 @@ MIDDLEWARE = [
     'django.contrib.messages.middleware.MessageMiddleware',
     'django.middleware.clickjacking.XFrameOptionsMiddleware',
 
-    'centurion.middleware.trace_calls.TraceCallsMiddleware',
-    'access.middleware.request.RequestTenancy',
-    'core.middleware.get_request.RequestMiddleware',
-    'centurion.middleware.timezone.TimezoneMiddleware',
-    'centurion_feature_flag.middleware.feature_flag.FeatureFlagMiddleware',
+    'centurion_erp.centurion.middleware.trace_calls.TraceCallsMiddleware',
+    'centurion_erp.access.middleware.request.RequestTenancy',
+    'centurion_erp.core.middleware.get_request.RequestMiddleware',
+    'centurion_erp.centurion.middleware.timezone.TimezoneMiddleware',
+    'centurion_erp.centurion_feature_flag.middleware.feature_flag.FeatureFlagMiddleware',
 ]
 
 
-ROOT_URLCONF = 'centurion.urls'
+ROOT_URLCONF = 'centurion_erp.centurion.urls'
 
 TEMPLATES = [
     {
@@ -361,12 +364,13 @@ TEMPLATES = [
                 'django.contrib.messages.context_processors.messages',
                 'social_django.context_processors.backends',
                 'social_django.context_processors.login_redirect',
+                'centurion_erp.centurion.context_processors.base.common',
             ],
         },
     },
 ]
 
-WSGI_APPLICATION = 'centurion.wsgi.application'
+WSGI_APPLICATION = 'centurion_erp.centurion.wsgi.application'
 
 
 # Database
@@ -439,7 +443,7 @@ API_ENABLED = True
 if API_ENABLED:
 
     INSTALLED_APPS += [
-    'api.apps.ApiConfig',
+    'centurion_erp.api',
 ]
 
     REST_FRAMEWORK = {
@@ -449,7 +453,7 @@ if API_ENABLED:
             'rest_framework.permissions.IsAuthenticated',
         ),
         'DEFAULT_AUTHENTICATION_CLASSES': [
-            'api.auth.TokenAuthentication',
+            'centurion_erp.api.auth.TokenAuthentication',
             'rest_framework.authentication.SessionAuthentication',
         ],
         'DEFAULT_PAGINATION_CLASS':
@@ -667,7 +671,7 @@ if SSO_ENABLED:
         'social_core.pipeline.social_auth.social_uid',
         'social_core.pipeline.social_auth.auth_allowed',    # added
         'social_core.pipeline.social_auth.social_user',
-        'centurion.auth.oauth.required_claim',
+        'centurion_erp.centurion.auth.oauth.required_claim',
         'social_core.pipeline.user.get_username',
         'social_core.pipeline.social_auth.associate_by_email',
         'social_core.pipeline.user.create_user',
@@ -789,7 +793,16 @@ if FEATURE_FLAGGING_ENABLED:
                     "created": "",
                     "modified": ""
                 }
-            }
+            },
+            {
+                "2026-00045": {
+                    "name": "module cohort",
+                    "description": "see https://github.com/nofusscomputing/centurion_erp/issues/1302",
+                    "enabled": True,
+                    "created": "",
+                    "modified": ""
+                }
+            },
         ]
 
         feature_flag.update({

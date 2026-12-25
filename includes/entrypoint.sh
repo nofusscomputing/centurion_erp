@@ -13,6 +13,9 @@ if [ "$1" == "" ]; then
 
     if [ ${IS_WORKER} == 'True' ] || [ ${IS_WORKER} == 'true' ]; then
 
+        echo "ENV Var values are WORKER_LOG_LEVEL=${WORKER_LOG_LEVEL:-INFO} and WORKER_QUEUE=${WORKER_QUEUE:-default}";
+
+        CELERY_ARGS="-l ${WORKER_LOG_LEVEL:-INFO} -Q ${WORKER_QUEUE:-default}"
 
         echo '[info] Creating worker service config';
 
@@ -27,6 +30,8 @@ if [ "$1" == "" ]; then
             echo '[crit] Worker service config not created';
 
         fi;
+
+        IS_WORKER='true'
 
 
     else
@@ -108,7 +113,19 @@ if [ "$1" == "" ]; then
 
     echo "[info] Starting SupervisorCTL";
 
-    /usr/local/bin/supervisord;
+    if [ ${IS_WORKER} == 'true' ]; then
+
+        echo "Starting Supervisor with CELERY_ARGS=${CELERY_ARGS}";
+
+        CELERY_ARGS="${CELERY_ARGS}" /usr/local/bin/supervisord;
+
+    else
+
+        echo "Starting Supervisor without args.";
+
+        /usr/local/bin/supervisord;
+
+    fi;
 
 
 else

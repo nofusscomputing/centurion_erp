@@ -1,8 +1,8 @@
 from drf_spectacular.utils import extend_schema_serializer
 
-from core import fields as centurion_field
-from core.models.ticket_comment_action_field_edit import TicketCommentActionFieldEdit
-from core.serializers.ticketcommentbase_ticketcommentaction import (
+from centurion_erp.core import fields as centurion_field
+from centurion_erp.core.models.ticket_comment_action_field_edit import TicketCommentActionFieldEdit
+from centurion_erp.core.serializers.ticketcommentbase_ticketcommentaction import (
     BaseSerializer,
     ModelSerializer as TicketCommentBaseModelSerializer,
     ViewSerializer as TicketCommentBaseViewSerializer

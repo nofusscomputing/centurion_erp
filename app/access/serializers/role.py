@@ -9,15 +9,15 @@ from rest_framework.exceptions import ParseError
 
 from drf_spectacular.utils import extend_schema_serializer
 
-from access.functions.permissions import permission_queryset
-from access.models.role import Role
-from access.serializers.organization import TenantBaseSerializer
+from centurion_erp.access.functions.permissions import permission_queryset
+from centurion_erp.access.models.role import Role
+from centurion_erp.access.serializers.organization import TenantBaseSerializer
 
-from api.serializers import common
+from centurion_erp.api.serializers import common
 
-from centurion.serializers.group import GroupBaseSerializer
-from centurion.serializers.permission import PermissionBaseSerializer
-from centurion.serializers.user import UserBaseSerializer
+from centurion_erp.centurion.serializers.group import GroupBaseSerializer
+from centurion_erp.centurion.serializers.permission import PermissionBaseSerializer
+from centurion_erp.centurion.serializers.user import UserBaseSerializer
 
 
 

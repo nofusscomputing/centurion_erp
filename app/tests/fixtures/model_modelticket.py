@@ -2,8 +2,8 @@ import pytest
 
 from datetime import datetime
 
-from core.models.model_tickets import ModelTicket
-from core.serializers.modelticket import (
+from centurion_erp.core.models.model_tickets import ModelTicket
+from centurion_erp.core.serializers.modelticket import (
     BaseSerializer,
     ModelSerializer,
     ViewSerializer

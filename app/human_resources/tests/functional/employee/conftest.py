@@ -1,6 +1,6 @@
 import pytest
 
-from human_resources.models.employee import Employee
+from centurion_erp.human_resources.models.employee import Employee
 
 
 
@@ -18,7 +18,7 @@ def model(request):
 @pytest.fixture(scope='function')
 def create_serializer():
 
-    from human_resources.serializers.entity_employee import ModelSerializer
+    from centurion_erp.human_resources.serializers.entity_employee import ModelSerializer
 
 
     yield ModelSerializer

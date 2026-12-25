@@ -2,8 +2,8 @@ import pytest
 
 from datetime import datetime
 
-from core.models.ticket_dependencies import TicketDependency
-from core.serializers.ticket_dependency import (
+from centurion_erp.core.models.ticket_dependencies import TicketDependency
+from centurion_erp.core.serializers.ticket_dependency import (
     BaseSerializer,
     ModelSerializer,
     ViewSerializer,

@@ -1,8 +1,8 @@
 import pytest
 import random
 
-from itim.models.ticket_problem import ProblemTicket
-from itim.serializers.ticketbase_problemticket import (
+from centurion_erp.itim.models.ticket_problem import ProblemTicket
+from centurion_erp.itim.serializers.ticketbase_problemticket import (
     BaseSerializer,
     ModelSerializer,
     ViewSerializer

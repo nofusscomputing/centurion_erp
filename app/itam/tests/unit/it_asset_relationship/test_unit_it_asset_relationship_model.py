@@ -3,7 +3,7 @@ import pytest
 
 from django.db import models
 
-from core.tests.unit.mixin_centurion.test_unit_centurion_mixin import CenturionMixnInheritedCases
+from centurion_erp.core.tests.unit.mixin_centurion.test_unit_centurion_mixin import CenturionMixnInheritedCases
 
 
 @pytest.mark.model_itassetrelationships

@@ -4,9 +4,9 @@ import random
 
 from datetime import datetime
 
-from itam.models import ITAsset
+from centurion_erp.itam.models import ITAsset
 
-from itam.serializers.assetbase_itasset import (
+from centurion_erp.itam.serializers.assetbase_itasset import (
     BaseSerializer,
     ModelSerializer,
     ViewSerializer,

@@ -244,6 +244,8 @@ prepare-python:
 
 		pip install -r requirements_dev.txt || echo "${RED}Failed to install Python Dependencies in Virtual Environment. ${RESET}";
 
+		pip install -e .;
+
 	else
 
 		echo "    ${GREEN}Python Virtual Environment already setup. Nothing to do.${RESET}";

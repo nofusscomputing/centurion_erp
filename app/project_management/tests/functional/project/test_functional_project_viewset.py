@@ -1,8 +1,8 @@
 import pytest
 
-from api.tests.functional.viewset.test_functional_tenancy_viewset import ModelViewSetInheritedCases
+from centurion_erp.api.tests.functional.viewset.test_functional_tenancy_viewset import ModelViewSetInheritedCases
 
-from project_management.viewsets.project import (
+from centurion_erp.project_management.viewsets.project import (
     ViewSet,
 )
 

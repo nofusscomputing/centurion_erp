@@ -1,14 +1,14 @@
 import pytest
 
-from core.tests.unit.ticket_base.test_unit_ticket_base_viewset import (
+from centurion_erp.core.tests.unit.ticket_base.test_unit_ticket_base_viewset import (
     TicketBaseViewsetInheritedCases
 )
-from core.viewsets.ticket import (
+from centurion_erp.core.viewsets.ticket import (
     TicketBase,
     ViewSet,
 )
 
-from itim.models.ticket_problem import (
+from centurion_erp.itim.models.ticket_problem import (
     ProblemTicket
 )
 

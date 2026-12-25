@@ -10,7 +10,7 @@ class DefaultDenyPermission(
 
         view.get_log().getChild('authorization').warn(
             msg = str(
-                'Default deny permissions prevented access. '
+                'Default deny permissions prevented centurion_erp.access. '
                 'This occurs when the developer has not implemented permissions.'
             )
         )
@@ -21,7 +21,7 @@ class DefaultDenyPermission(
 
         view.get_log().getChild('authorization').warn(
             msg = str(
-                'Default deny permissions prevented access. '
+                'Default deny permissions prevented centurion_erp.access. '
                 'This occurs when the developer has not implemented permissions.'
             )
         )

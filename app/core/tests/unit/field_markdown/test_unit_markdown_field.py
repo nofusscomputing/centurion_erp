@@ -5,7 +5,7 @@ from rest_framework import serializers
 from pytest_simplified.suites.attributes import ClassAttributesTestCases
 from pytest_simplified.suites.functions import ClassFunctionsTestCases
 
-from core.fields.markdown import MarkdownField
+from centurion_erp.core.fields.markdown import MarkdownField
 
 
 
