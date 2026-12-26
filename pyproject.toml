@@ -111,12 +111,12 @@ test = "Tests"
 
 
 [tool.setuptools]
-package-dir = {"centurion_erp" = "centurion_erp"}
+package-dir = {"centurion_erp" = "app"}
 
 
 
 [tool.setuptools_scm]
-root = 'centurion_erp'
+root = 'app'
 
 
 [tool.setuptools.dynamic]
