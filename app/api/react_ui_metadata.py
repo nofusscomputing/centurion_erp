@@ -65,7 +65,7 @@ class ReactUIMetadata(OverRideJSONAPIMetadata):
 
         metadata["name"] = view.get_view_name()
 
-        if re.fullmatch(r'v\d{1}', metadata["name"]):
+        if re.fullmatch(r'/api/v\d{1}', request.path):
             metadata["name"] = 'Centurion ERP'
 
         metadata["description"] = view.get_view_description()

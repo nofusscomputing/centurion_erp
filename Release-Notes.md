@@ -1,3 +1,8 @@
+## Version 1.40.1
+
+- Immediate release required to fix missing Centurion Templates. The missing templates effected the login template from showing.
+
+
 ## Version 1.40.0
 
 - Updated development environment. Only effects those whom develop Centurion. Of particular note, the commands have changed for launching and "manage" command.
