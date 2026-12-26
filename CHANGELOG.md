@@ -1,3 +1,10 @@
+## 1.40.1 (2026-12-26)
+
+### Fixes
+
+- Correct logic for root metadata to show app name
+- return app dir to `app` for pyproject
+
 ## 1.40.0 (2026-12-25)
 
 ### Features
